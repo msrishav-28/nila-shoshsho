@@ -1,5 +1,10 @@
 # Release checklist and evidence
 
+## Submission and Android verification on 30 November 2026
+
+- The default Docker Compose launch passed from a clean Git export without an environment file. The original homepage, web bundle, and install files loaded. Local account and advice requests explained that they need server credentials.
+- The Android release package built with Node 24 and the Android Studio SDK. It installed on the x86-64 emulator with the local test signature and opened the Welcome and Login screens. The package used the hosted beta address. A signed-in Android journey and Play Store signing remain pending.
+
 ## Beta verification on 26 November 2026
 
 | Area | Verified | Still open |

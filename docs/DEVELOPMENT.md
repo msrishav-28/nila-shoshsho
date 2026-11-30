@@ -1,6 +1,6 @@
 # Development
 
-Run `docker compose up --build` from the repository root and open `http://localhost:3000` to view the original app without creating an environment file. Docker Compose 2.20 or newer is required. The first build needs internet access for base images and packages. The local web image serves the same screens as the public app and returns a clear error for requests that need private server credentials. Use the [hosted beta](https://nila-shoshsho-pwa.vercel.app/) to try real sign-in and Ask Nila.
+Run `docker compose up` from the repository root and open `http://localhost:3000` to view the original app without creating an environment file. Docker Compose 2.20 or newer is required. The first build needs internet access for base images and packages. Use `docker compose up --build` to rebuild after changing the source. The local web image serves the same screens as the public app and returns a clear error for requests that need private server credentials. Use the [hosted beta](https://nila-shoshsho-pwa.vercel.app/) to try real sign-in and Ask Nila.
 
 To run the account and advice services for local development, use `docker compose --env-file .env.local --profile backend up account advice`. Use an isolated database and identity environment for tests that save records.
 
