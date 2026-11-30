@@ -26,7 +26,7 @@ If Windows reports that a native filename exceeds 260 characters, build a separa
 
 On a Mac, install the iOS dependencies from the checked-in [Podfile](../MobileApp/ios/Podfile). Open `MobileApp.xcworkspace` in Xcode after CocoaPods finishes. In the app target's Signing & Capabilities settings, select the owner's Apple Developer team and enter the registered bundle identifier. The checked-in project still uses a template identifier. Run on the simulator, then select Product → Archive and upload the signed build to App Store Connect. Add a TestFlight group and verify the build on an iPhone before submitting it for review.
 
-For native builds that use the public beta, set `EXPO_PUBLIC_ACCOUNT_API_URL` to `https://nila-shoshsho-pwa.vercel.app/api` and `EXPO_PUBLIC_ADVICE_API_URL` to `https://nila-shoshsho-pwa.vercel.app/advice`. These addresses are visible to users. Verify a native build against these addresses before distribution. Store private provider credentials on the servers.
+Android and iPhone release builds use the public beta's `/api` and `/advice` addresses by default. Development builds default to local services. To test a different environment, set `EXPO_PUBLIC_ACCOUNT_API_URL` and `EXPO_PUBLIC_ADVICE_API_URL` before building. Verify a native build against the release addresses before distribution. Store private provider credentials on the servers.
 
 Use the [release checklist](../backend/RELEASE.md) before promotion or submission.
 

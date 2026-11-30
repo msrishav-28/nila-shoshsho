@@ -58,3 +58,22 @@ test.each([
   );
   expect(JSON.parse(result)).toEqual([account, advice]);
 });
+
+test.each([
+  ['android', 'development', 'http://10.0.2.2:5001/api', 'http://10.0.2.2:5002'],
+  ['ios', 'development', 'http://localhost:5001/api', 'http://localhost:5002'],
+  ['android', 'production', 'https://nila-shoshsho-pwa.vercel.app/api', 'https://nila-shoshsho-pwa.vercel.app/advice'],
+  ['ios', 'production', 'https://nila-shoshsho-pwa.vercel.app/api', 'https://nila-shoshsho-pwa.vercel.app/advice'],
+])('native %s uses the correct services in %s', (os, mode, account, advice) => {
+  const env = jest.replaceProperty(process, 'env', {NODE_ENV: mode});
+  jest.doMock('react-native', () => ({Platform: {OS: os}}));
+  try {
+    jest.isolateModules(() => {
+      const {BACKEND_URL, AIBACKEND_URL} = require('../backendConfig.js');
+      expect([BACKEND_URL, AIBACKEND_URL]).toEqual([account, advice]);
+    });
+  } finally {
+    jest.dontMock('react-native');
+    env.restore();
+  }
+});
