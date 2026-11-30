@@ -1,8 +1,8 @@
 # Refined 2 design
 
-The approved frontend design is the 37 screens and states under **Refined 2** in Wonder Tarpon, Page 1. [App.js](MobileApp/App.js) loads the shared interface. **Ask Nila Review** is in Refined 2 and lets the user read or correct the transcription before sending it. Use the section heading to distinguish it from artboards in the separate Review and Review study sections.
+The approved frontend design is the 37 screens and states. [App.js](MobileApp/App.js) loads the shared interface. **Ask Nila Review** lets the user read or correct the transcription before sending it. Use the section heading to distinguish it from artboards in the separate Review and Review study sections.
 
-| Area | Refined 2 screens and states | Count |
+| Area | Screens and states | Count |
 | --- | --- | --- |
 | Entry | Welcome, Login, Signup, Startup Loading | 4 |
 | Home and farm | Home, Home Offline, Farm Setup, Farm Monitoring | 4 |
@@ -16,11 +16,11 @@ The approved frontend design is the 37 screens and states under **Refined 2** in
 
 | Home | Crop Care |
 | --- | --- |
-| <img src="README_assets/refined-home.png" width="235" alt="Refined 2 Home"> | <img src="README_assets/refined-crop-care.png" width="235" alt="Refined 2 Crop Care"> |
+| <img src="README_assets/refined-home.png" width="235" alt="Home"> | <img src="README_assets/refined-crop-care.png" width="235" alt="Crop Care"> |
 
 | Market Prices | Farm Monitoring |
 | --- | --- |
-| <img src="README_assets/refined-market-prices.png" width="235" alt="Refined 2 Market Prices"> | <img src="README_assets/refined-farm-monitoring.png" width="235" alt="Refined 2 Farm Monitoring"> |
+| <img src="README_assets/refined-market-prices.png" width="235" alt="Market Prices"> | <img src="README_assets/refined-farm-monitoring.png" width="235" alt="Farm Monitoring"> |
 
 Start with Welcome on the [web beta](https://nila-shoshsho-pwa.vercel.app/) or in the local Docker launch. Use an isolated test account to check signed-in screens. Verify loading, empty, offline, permission and provider-failure messages as actual screens. On 30 November, a fresh Android release showed Welcome and opened Login on the emulator. An earlier emulator check reached PDF selection. Full document upload, signed-in Android journeys and iPhone device checks are still pending. When testing them, repeat the same journeys and check file picking, camera, microphone and session storage on each platform.
 
