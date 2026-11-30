@@ -4,8 +4,6 @@ Install the runtime versions declared by each package. The app declares Node 24.
 
 Prepare a private `.env.local` in the repository root using [.env.example](../.env.example). Both backend services read this file locally. Point the database and identity settings at an isolated environment for tests that create accounts or save records. Use made-up account details. Review the [database setup](../backend/src/db/applySchema.js) before running it on the isolated database.
 
-The default Compose launch serves the keyless Round 2 prototype. To start the existing account and advice containers using a configured local file, run `docker compose --env-file .env.local --profile backend up account advice` from the repository root.
-
 Use the restricted PostgreSQL serving credential for application queries. Keep the migration credential for approved schema changes. Configure Neon Auth issuer, audience, identity endpoints and signing-key URL together. Staff identities come from the server configuration. Configure private file storage, the government ID encryption key, shared rate limits and provider budgets on the backend. Load hosted credentials through each service's private settings.
 
 Test real handlers with controlled provider responses and isolated records. Include invalid inputs, role and ownership denials, retry and concurrent requests, and unavailable providers. Verify recovery in a separate environment. Keep paid-provider checks opt-in, with a bounded budget and synthetic data.
