@@ -1,5 +1,9 @@
+include:
+  - docker-compose.yml
+
 services:
   account:
+    profiles: [backend]
     build: ./backend
     environment:
       OPEN_METEO_API_KEY: ${OPEN_METEO_API_KEY:-}
@@ -36,6 +40,7 @@ services:
       timeout: 3s
       retries: 3
   advice:
+    profiles: [backend]
     build: ./AiBackend
     environment:
       STAGING_ACCESS_KEY: ${STAGING_ACCESS_KEY:-}

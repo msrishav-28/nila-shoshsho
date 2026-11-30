@@ -1,5 +1,9 @@
 # Development
 
+Run `docker compose up --build` from the repository root and open `http://localhost:3000` to view the original app without creating an environment file. Docker Compose 2.20 or newer is required. The first build needs internet access for base images and packages. The local web image serves the same screens as the public app and returns a clear error for requests that need private server credentials. Use the [hosted beta](https://nila-shoshsho-pwa.vercel.app/) to try real sign-in and Ask Nila.
+
+To run the account and advice services for local development, use `docker compose --env-file .env.local --profile backend up account advice`. Use an isolated database and identity environment for tests that save records.
+
 Install the runtime versions declared by each package. The app declares Node 24. The backend verification workflow uses Node 22 and Python 3.11 for the servers. Install dependencies from the checked-in lockfiles and Python constraints.
 
 Prepare a private `.env.local` in the repository root using [.env.example](../.env.example). Both backend services read this file locally. Point the database and identity settings at an isolated environment for tests that create accounts or save records. Use made-up account details. Review the [database setup](../backend/src/db/applySchema.js) before running it on the isolated database.
