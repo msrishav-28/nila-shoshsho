@@ -4,6 +4,8 @@
 
 - The default Docker Compose launch passed from a clean Git export without an environment file. The original homepage, web bundle, and install files loaded. Local account and advice requests explained that they need server credentials.
 - The Android release package built with Node 24 and the Android Studio SDK. It installed on the x86-64 emulator with the local test signature and opened the Welcome and Login screens. The package used the hosted beta address. A signed-in Android journey and Play Store signing remain pending.
+- The shared app built for web, Android and iPhone. App lint, type checking and all 46 app tests passed after the release addresses were aligned. The iPhone app still needs a signed build and device testing.
+- Both production Render services responded. Through Vercel, signed-out requests for private profiles, plots and advice were rejected. A successful public signup and a signed-in voice exchange still need a live check.
 
 ## Beta verification on 26 November 2026
 

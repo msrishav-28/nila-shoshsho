@@ -22,6 +22,6 @@ The approved frontend design is the 37 screens and states under **Refined 2** in
 | --- | --- |
 | <img src="README_assets/refined-market-prices.png" width="235" alt="Refined 2 Market Prices"> | <img src="README_assets/refined-farm-monitoring.png" width="235" alt="Refined 2 Farm Monitoring"> |
 
-Start with Welcome on the [web beta](https://nila-shoshsho-pwa.vercel.app/). Use an isolated test account to check signed-in screens. On Android and iPhone, repeat the same journeys and check platform-specific behavior for file picking, camera, microphone and session storage. Verify loading, empty, offline, permission and provider-failure messages as actual screens. The Android emulator check reached PDF selection. Full document upload and iPhone device checks are still pending.
+Start with Welcome on the [web beta](https://nila-shoshsho-pwa.vercel.app/) or in the local Docker launch. Use an isolated test account to check signed-in screens. Verify loading, empty, offline, permission and provider-failure messages as actual screens. On 30 November, a fresh Android release showed Welcome and opened Login on the emulator. An earlier emulator check reached PDF selection. Full document upload, signed-in Android journeys and iPhone device checks are still pending. When testing them, repeat the same journeys and check file picking, camera, microphone and session storage on each platform.
 
 See the [user guide](docs/USER_GUIDE.md) for common journeys and the [release record](backend/RELEASE.md) for verified platforms and pending checks.

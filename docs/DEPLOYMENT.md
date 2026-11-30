@@ -18,7 +18,11 @@ For a public beta, verify that the public Vercel domain opens in a signed-out br
 
 ## Android
 
-Open `MobileApp/android` in Android Studio. The build selects Android SDK 37 and NDK 27.1.12297006. For local testing, use a booted Android Virtual Device and the app development server. From `MobileApp`, run `npm run android` with the backend running for signed-in tests. The current application ID is `com.mobileapp`. Register the final ID before release. In Android Studio, use Build → Generate Signed Bundle / APK → Android App Bundle with the owner-controlled upload key. Upload the bundle to Google Play Console → Testing → Internal testing and invite testers.
+Open `MobileApp/android` in Android Studio. The build selects Android SDK 37 and NDK 27.1.12297006. For development, use a booted Android Virtual Device and run `npm run android` from `MobileApp` with the development servers running for signed-in tests.
+
+For the release build used to check the x86-64 emulator, run `.\gradlew.bat :app:assembleRelease -PreactNativeArchitectures=x86_64` from `MobileApp/android` in PowerShell with Node 24 and the Android Studio SDK available. A fresh build may need to download React Native's release files. The resulting APK needs a test signature before it can be installed on the emulator.
+
+The current application ID is `com.mobileapp`. Register the final ID before release. In Android Studio, use Build → Generate Signed Bundle / APK → Android App Bundle with the owner-controlled upload key. Upload the bundle to Google Play Console → Testing → Internal testing and invite testers.
 
 If Windows reports that a native filename exceeds 260 characters, build a separate copy at a short physical path. On the Android 17 emulator, allow the debug app local network access when it needs to reach the development server.
 
