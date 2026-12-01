@@ -1,5 +1,11 @@
 # Release checklist and evidence
 
+## Ask Nila reply and context follow-up
+
+- The follow-up update passed 65 app tests, 83 advice tests, and 26 account tests. Coverage includes a second question about a tapped plot, a missing plot, a Romanized weather question, an unavailable forecast, and a mixed answer that takes two speech requests to read aloud.
+- Local checks used synthetic recordings with Gemini and Sarvam in all eight app languages. They verified matching question and answer languages, preservation of English within seven mixed replies, and playable narration. A separate check verified a Tamil override for a Romanized Hindi-English question.
+- The new app and advice server need to be checked together through the intended release addresses. Native device playback and microphone checks are still pending for this follow-up update.
+
 ## Multilingual feature branch verification on 2 December 2026
 
 - On `df60d51`, the web build opened Welcome and Login in Ego and registered its offline service worker. The Android bundle contained all four configured device architectures. The Android test package installed and opened the same screens on the emulator. The shared iPhone code compiled. Signed-in mobile journeys and a signed iPhone build still need verification.

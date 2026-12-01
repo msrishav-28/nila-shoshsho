@@ -1,4 +1,31 @@
 const SENTENCE_END = /[.!?।॥:;,]$/;
+const SPEECH_LIMIT = 2400;
+
+export function speechParts(answer) {
+  const parts = [];
+  let text = cleanSpeechText(answer);
+  while (text.length > SPEECH_LIMIT) {
+    const preview = text.slice(0, SPEECH_LIMIT);
+    const sentences = [...preview.matchAll(/[.!?।॥](?= )/g)];
+    const sentenceEnd = sentences.at(-1)?.index + 1 || 0;
+    const wordEnd = text.lastIndexOf(' ', SPEECH_LIMIT);
+    let end =
+      sentenceEnd >= SPEECH_LIMIT / 2
+        ? sentenceEnd
+        : wordEnd > 0
+        ? wordEnd
+        : SPEECH_LIMIT;
+    if (/[\uD800-\uDBFF]/.test(text[end - 1])) {
+      end -= 1;
+    }
+    parts.push(text.slice(0, end));
+    text = text.slice(end).trimStart();
+  }
+  if (text) {
+    parts.push(text);
+  }
+  return parts;
+}
 
 /**
  * Strip Markdown syntax and decorative symbols so TTS reads natural speech
@@ -41,7 +68,10 @@ export function cleanSpeechText(input) {
     line = line.replace(/^(\d+)[.)]\s+/, '$1. ');
 
     // Replace inline arrows and bullet symbols with natural pauses.
-    line = line.replace(/\s*(?:<->|<-->|-->|->|==>|<--|=?>|<-|→|⇒|←|➜|•|◦|▪)\s*/g, ', ');
+    line = line.replace(
+      /\s*(?:<->|<-->|-->|->|==>|<--|=?>|<-|→|⇒|←|➜|•|◦|▪)\s*/g,
+      ', ',
+    );
 
     // Remove emphasis/strikethrough/table/code symbols.
     line = line.replace(/\*\*|__|~~|[*~`|#^]/g, '');
@@ -59,7 +89,10 @@ export function cleanSpeechText(input) {
     // Collapse mixed adjacent punctuation like ",." or ".,".
     line = line.replace(/([.,!?।॥])\s*[.,;:-]+/g, '$1');
     // Clean extra spaces and leading/trailing stray commas or dashes.
-    line = line.replace(/\s+/g, ' ').replace(/^[\s,;-]+/, '').trim();
+    line = line
+      .replace(/\s+/g, ' ')
+      .replace(/^[\s,;-]+/, '')
+      .trim();
 
     if (!line || /^[-_=*~.,|#\s]+$/.test(line)) {
       continue;

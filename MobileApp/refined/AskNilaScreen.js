@@ -9,9 +9,10 @@ import {
 import {useTranslation} from 'react-i18next';
 import {theme} from '../theme.config';
 import {adviceLang} from '../utils/lang';
-import {cleanSpeechText} from '../utils/markdown';
+import {speechParts} from '../utils/markdown';
 import {readVoicePreference} from './accountPreferences';
 import {appendFile, playVoice, recordVoice} from './device';
+import {farmFromPlot} from './plots';
 import {message, request} from './data';
 import {callbackPilot} from './OperatorScreens';
 import {
@@ -67,60 +68,81 @@ const liveFeedLabels = {market_prices: 'mandi prices', weather: 'weather'};
 function Answer({entry, lang}) {
   const {t} = useTranslation();
   const stopPlayback = useRef(null);
-  const mounted = useRef(true);
+  const playback = useRef(null);
   const [busy, setBusy] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [error, setError] = useState('');
-  useEffect(() => {
-    mounted.current = true;
-    return () => {
-      mounted.current = false;
+  useEffect(
+    () => () => {
+      playback.current?.abort();
       stopPlayback.current?.();
-    };
-  }, []);
+    },
+    [],
+  );
   async function toggle() {
-    if (playing) {
+    if (playback.current) {
+      playback.current.abort();
       stopPlayback.current?.();
       stopPlayback.current = null;
+      playback.current = null;
       setPlaying(false);
+      setBusy(false);
       return;
     }
+    const controller = new AbortController();
+    const {signal} = controller;
+    playback.current = controller;
+    const interrupted = new Promise(resolve =>
+      signal.addEventListener('abort', resolve, {once: true}),
+    );
     setBusy(true);
     setError('');
     try {
-      const spokenText = cleanSpeechText(entry.answer).slice(0, 2400);
-      if (!spokenText) {
+      const parts = speechParts(entry.answer);
+      if (!parts.length) {
         throw new Error('Read-aloud is unavailable for this answer.');
       }
-      const data = await request('advice', '/voice/tts', {
-        method: 'POST',
-        body: {text: spokenText, lang},
-      });
-      if (!data?.audio_base64) {
-        throw new Error('Read-aloud is unavailable for this answer.');
-      }
-      if (!mounted.current) {
-        return;
-      }
-      const stop = await playVoice(data.audio_base64, () => {
-        if (mounted.current) {
-          setPlaying(false);
-          stopPlayback.current = null;
+      for (const text of parts) {
+        const data = await request('advice', '/voice/tts', {
+          method: 'POST',
+          signal,
+          body: {text, lang},
+        });
+        if (signal.aborted) {
+          return;
         }
-      });
-      if (mounted.current) {
+        if (!data?.audio_base64) {
+          throw new Error('Read-aloud is unavailable for this answer.');
+        }
+        let endPart;
+        const finished = new Promise(resolve => {
+          endPart = resolve;
+        });
+        const stop = await playVoice(data.audio_base64, endPart);
+        if (signal.aborted) {
+          stop();
+          return;
+        }
         stopPlayback.current = stop;
         setPlaying(true);
-      } else {
-        stop();
+        setBusy(false);
+        await Promise.race([finished, interrupted]);
+        if (signal.aborted) {
+          return;
+        }
+        stopPlayback.current = null;
       }
     } catch (failure) {
-      if (mounted.current) {
+      if (!signal.aborted) {
         setError(message(failure));
       }
     } finally {
-      if (mounted.current) {
-        setBusy(false);
+      if (playback.current === controller) {
+        playback.current = null;
+        if (!signal.aborted) {
+          setPlaying(false);
+          setBusy(false);
+        }
       }
     }
   }
@@ -171,7 +193,9 @@ function Answer({entry, lang}) {
         icon={playing ? 'square' : 'volume-2'}
         variant="ghost"
         disabled={busy}
-        onPress={toggle}
+        onPress={() => {
+          toggle();
+        }}
       />
       {error ? <Text tone="error">{error}</Text> : null}
     </Card>
@@ -184,6 +208,7 @@ export function AskNilaScreen({
   go,
   user,
   farm,
+  plotState,
   voiceDraft = '',
   setVoiceDraft,
   offline,
@@ -192,7 +217,7 @@ export function AskNilaScreen({
   const [stage, setStage] = useState(
     voiceDraft || params?.question ? 'compose' : 'start',
   );
-  const [lang, setLang] = useState('');
+  const [lang, setLang] = useState(null);
   const [error, setError] = useState('');
   const [busy, setBusy] = useState('');
   const [history, setHistory] = useState([]);
@@ -200,11 +225,15 @@ export function AskNilaScreen({
   const work = useRef(0);
   const sending = useRef(null);
   const retryAt = useRef(0);
-  const [seed, setSeed] = useState(params?.question || '');
-  const draft = seed || voiceDraft;
+  const [toolDraft, setToolDraft] = useState(params?.question || '');
+  const fromTool = Boolean(params?.question);
+  const draft = fromTool ? toolDraft : voiceDraft;
   function editDraft(value) {
-    setSeed('');
-    setVoiceDraft(value);
+    if (fromTool) {
+      setToolDraft(value);
+    } else {
+      setVoiceDraft(value);
+    }
   }
   const speechLanguage = adviceLang(lang, i18n.resolvedLanguage, i18n.language);
 
@@ -213,7 +242,7 @@ export function AskNilaScreen({
     readVoicePreference(user)
       .then(value => {
         if (active) {
-          setLang(value);
+          setLang(selected => selected ?? value);
         }
       })
       .catch(() => {});
@@ -307,10 +336,9 @@ export function AskNilaScreen({
       };
       let data;
       try {
-        data = await transcribe(lang ? speechLanguage : 'auto');
+        data = await transcribe('auto');
       } catch (failure) {
         if (
-          lang ||
           failure?.status !== 400 ||
           failure?.body?.error !== 'Unsupported voice language'
         ) {
@@ -376,30 +404,37 @@ export function AskNilaScreen({
       setStage('connection');
       return;
     }
+    const chosenPlot = params?.plotId
+      ? plotState?.plots?.find(item => item.plotId === params.plotId)
+      : null;
+    if (params?.plotId && !chosenPlot) {
+      setStage('compose');
+      setError(
+        t('refined.copy.goBackAndRefreshYourPlots', {
+          defaultValue: 'Go back and refresh your plots.',
+        }),
+      );
+      return;
+    }
+    const questionFarm = chosenPlot ? farmFromPlot(chosenPlot) : farm;
     const controller = new AbortController();
     sending.current = controller;
     setBusy(t('refined.askNila.sending', {defaultValue: 'Sending question…'}));
     setError('');
     try {
-      const plot = farm
-        ? {
-            ...(farm.crop ? {crop: farm.crop} : {}),
-            ...(Number.isFinite(Number(farm.areaAcres ?? farm.acres)) &&
-            Number(farm.areaAcres ?? farm.acres) > 0
-              ? {area_acres: Number(farm.areaAcres ?? farm.acres)}
-              : {}),
-            ...(farm.sowingDate ? {sowing_date: farm.sowingDate} : {}),
-            ...(Number.isFinite(Number(farm.location?.lat ?? farm.lat)) &&
-            Number.isFinite(Number(farm.location?.lon ?? farm.lon)) &&
-            (Number(farm.location?.lat ?? farm.lat) !== 0 ||
-              Number(farm.location?.lon ?? farm.lon) !== 0)
-              ? {
-                  lat: Number(farm.location?.lat ?? farm.lat),
-                  lon: Number(farm.location?.lon ?? farm.lon),
-                }
-              : {}),
-          }
-        : null;
+      const area = Number(questionFarm?.areaAcres ?? questionFarm?.acres);
+      const lat = Number(questionFarm?.location?.lat ?? questionFarm?.lat);
+      const lon = Number(questionFarm?.location?.lon ?? questionFarm?.lon);
+      const plot = {
+        ...(questionFarm?.crop ? {crop: questionFarm.crop} : {}),
+        ...(Number.isFinite(area) && area > 0 ? {area_acres: area} : {}),
+        ...(questionFarm?.sowingDate
+          ? {sowing_date: questionFarm.sowingDate}
+          : {}),
+        ...(Number.isFinite(lat) && Number.isFinite(lon) && (lat || lon)
+          ? {lat, lon}
+          : {}),
+      };
       const recentHistory = history
         .slice(-4)
         .map(item => ({question: item.question, answer: item.answer}));
@@ -409,11 +444,10 @@ export function AskNilaScreen({
         body: {
           question,
           lang: speechLanguage,
+          answer_style: lang ? 'selected' : 'mirror',
           has_image: false,
-          ...(params?.context && !history.length
-            ? {context: params.context}
-            : {}),
-          ...(plot && Object.keys(plot).length ? {plot} : {}),
+          ...(params?.context ? {context: params.context} : {}),
+          ...(Object.keys(plot).length ? {plot} : {}),
           ...(recentHistory.length ? {history: recentHistory} : {}),
         },
       });
@@ -432,7 +466,9 @@ export function AskNilaScreen({
         {
           question,
           answer: data.answer,
-          lang: speechLanguage,
+          lang: lang
+            ? speechLanguage
+            : adviceLang(data.voice_lang, speechLanguage),
           sources: Array.isArray(data.sources) ? data.sources : [],
         },
       ]);
@@ -484,11 +520,11 @@ export function AskNilaScreen({
       label={t('refined.askNila.answerLanguage', {
         defaultValue: 'Answer language',
       })}
-      value={lang}
+      value={lang || ''}
       options={[
         {
-          label: t('refined.askNila.useAppLanguage', {
-            defaultValue: 'Use app language',
+          label: t('refined.askNila.matchQuestion', {
+            defaultValue: 'Match my question',
           }),
           value: '',
         },

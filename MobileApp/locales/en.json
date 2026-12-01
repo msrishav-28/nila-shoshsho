@@ -768,7 +768,7 @@
       "promptPriceDesc": "Choose a crop and market",
       "promptSchemeTitle": "Which schemes can I apply for?",
       "promptSchemeDesc": "Use your state and farm details",
-      "useAppLanguage": "Use app language",
+      "matchQuestion": "Match my question",
       "answerLanguage": "Answer language",
       "mixedHint": "You can mix languages. Review the words before sending.",
       "backgroundStopped": "Recording stopped while the app was in the background. Try again or type.",

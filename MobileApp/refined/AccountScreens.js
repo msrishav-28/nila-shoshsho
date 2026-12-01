@@ -1140,8 +1140,8 @@ function ChangeLanguage({go, back, user}) {
           onChange={setVoiceLanguage}
           options={[
             {
-              label: t('refined.askNila.useAppLanguage', {
-                defaultValue: 'Use app language',
+              label: t('refined.askNila.matchQuestion', {
+                defaultValue: 'Match my question',
               }),
               value: '',
             },

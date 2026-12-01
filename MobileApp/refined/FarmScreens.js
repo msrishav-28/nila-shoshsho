@@ -402,7 +402,7 @@ export function FarmScreen({
                 icon="message-circle"
                 variant="ghost"
                 onPress={() =>
-                  askAbout(go, translateCopy, 'crop', {crop: plot.crop})
+                  askAbout(go, translateCopy, 'crop', {}, plot.plotId)
                 }
               />
             </Stack>

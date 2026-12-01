@@ -71,6 +71,21 @@ afterEach(async () => {
   jest.resetAllMocks();
 });
 
+test('opens advice for the tapped plot without switching the active plot', async () => {
+  const second = {...plot, plotId: 'another-plot', crop: 'Rice'};
+  request.mockResolvedValueOnce({plots: [plot, second]});
+  await render({screen: 'FarmMonitoring'});
+  const links = app.root
+    .findAllByType('Button')
+    .filter(node => node.props.label === 'Ask Nila about this');
+  await act(async () => links[1].props.onPress());
+  expect(go).toHaveBeenCalledWith(
+    'AskNila',
+    expect.objectContaining({plotId: second.plotId, context: {topic: 'crop'}}),
+  );
+  expect(field('Button', 'Use in farm tools')).toBeDefined();
+});
+
 test('requires explicit save and reuses the creation key when the response was lost', async () => {
   request
     .mockResolvedValueOnce({plots: []})

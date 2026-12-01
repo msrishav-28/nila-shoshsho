@@ -22,6 +22,6 @@ Start both servers for signed-in journeys. Browser development uses account port
 
 The root environment file supplies private credentials to the servers. The beta uses `GEMINI_MODEL=gemini-3.5-flash-lite` and `ADVICE_PRIMARY_PROVIDER=gemini`. OpenAI is an optional fallback when its account can serve requests. The isolated hosted staging services can use `STAGING_ACCESS_KEY`. Production uses the app’s own authentication and permission checks.
 
-Ask Nila uses Saaras v4 for mixed-language speech recognition and Bulbul v3 for read-aloud. Test the shared app and the matching advice server together when checking mixed speech or tool follow-ups. The older advice service supports explicit voice languages and may lack those features.
+Ask Nila uses Saaras v4 for mixed-language speech recognition and Bulbul v3 for read-aloud. Recognition detects the recording's language independently of the selected answer language. The advice server returns a narration language with the answer, and the client sends the visible answer's words to speech synthesis in bounded, separately counted requests. Test the shared app and matching advice server together when checking mixed replies, stopping playback, or tool follow-ups.
 
 See the [deployment guide](DEPLOYMENT.md) for release configuration and the [release record](../backend/RELEASE.md) for evidence standards.

@@ -321,6 +321,7 @@ function MarketPrices({farm, location, go}) {
                         askAbout(go, t, 'market', {
                           crop: submitted.commodity,
                           state: submitted.state,
+                          district: submitted.district,
                         })
                       }
                     />

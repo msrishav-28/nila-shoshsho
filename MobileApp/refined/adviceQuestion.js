@@ -9,11 +9,12 @@ const questions = {
   water: 'What should I check before I irrigate?',
 };
 
-export function askAbout(go, t, topic, details = {}) {
+export function askAbout(go, t, topic, details = {}, plotId) {
   go('AskNila', {
     question: t(`refined.askNila.followUp.${topic}`, {
       defaultValue: questions[topic],
     }),
     context: {topic, ...details},
+    ...(plotId ? {plotId} : {}),
   });
 }
