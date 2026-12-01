@@ -109,3 +109,72 @@ def test_market_follow_up_checks_the_selected_state_and_crop(monkeypatch):
     )
     assert "Tamil Nadu" in facts and "2400" in facts
     assert not unavailable
+
+
+def test_seed_rate_does_not_require_government_prices(monkeypatch):
+    def reject(**_):
+        raise AssertionError("A seeding-rate question is not a market lookup")
+
+    monkeypatch.setattr("app.live_data.fetch_mandi_page", reject)
+    assert live_facts("What seed rates should I use?", {"state": "West Bengal"}) == (
+        "", [], []
+    )
+
+
+def test_romanized_weather_and_short_follow_up_use_daily_data(monkeypatch):
+    calls = []
+
+    def forecast(lat, lon):
+        calls.append((lat, lon))
+        return {"source": "Open-Meteo", "asOf": "2026-12-01"}
+
+    monkeypatch.setattr("app.live_data.fetch_daily_weather", forecast)
+    profile = {"lat": 22, "lon": 88}
+    plot = {"lat": 26, "lon": 81}
+    for question, history in (
+        ("Kal barish hogi?", []),
+        ("What about tomorrow?", [("Will it rain?", "Forecast covers today.")]),
+        ("Next week?", [
+            ("Will it rain?", "Forecast covers today."),
+            ("What about tomorrow?", "Forecast for tomorrow is clear."),
+        ]),
+    ):
+        _, sources, unavailable = live_facts(question, profile, plot=plot, history=history)
+        assert sources == [{"source": "Open-Meteo", "asOf": "2026-12-01"}]
+        assert not unavailable
+    assert calls == [(26, 81)] * 3
+
+
+def test_market_tool_does_not_block_new_questions_when_its_feed_is_down(monkeypatch):
+    def reject(**_):
+        raise AssertionError("A storage follow-up does not require market prices")
+
+    monkeypatch.setattr("app.live_data.fetch_mandi_page", reject)
+    assert live_facts(
+        "How should I store the grain?",
+        {"state": "Gujarat"},
+        context={"topic": "market", "crop": "Rice"},
+        history=[("What is the price?", "Price data.")],
+    ) == ("", [], [])
+
+
+def test_missing_forecast_does_not_use_a_current_observation(monkeypatch):
+    monkeypatch.setattr("app.live_data.fetch_daily_weather", lambda *args: None)
+
+    def reject(*_):
+        raise AssertionError("A current observation cannot answer a forecast question")
+
+    monkeypatch.setattr("app.live_data.fetch_current_weather", reject)
+    assert live_facts("Kal barish hogi?", {"lat": 22, "lon": 88}) == (
+        "", [], ["weather"]
+    )
+
+
+def test_missing_soil_estimate_is_reported_to_model(monkeypatch):
+    monkeypatch.setattr("app.live_data.fetch_soil_summary", lambda *args: None)
+    facts, sources, unavailable = live_facts(
+        "What is my soil pH?", {"lat": 22, "lon": 88}
+    )
+    assert "No plot soil estimate is available" in facts
+    assert "suggest a soil test" in facts
+    assert not (sources or unavailable)

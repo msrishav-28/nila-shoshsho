@@ -15,8 +15,8 @@ TIMEOUT = 20
 FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
 CUSTOMER_FORECAST_URL = "https://customer-api.open-meteo.com/v1/forecast"
 _MARKET_QUESTION = re.compile(
-    r"\b(?:prices?|mandi|market\s*rates?|rates?)\b|"
-    r"मंडी|भाव|बाजार|बाज़ार|दाम|दर|"
+    r"\b(?:prices?|mandi|market\s*rates?|anaj ke bhav|bazaar ke daam)\b|"
+    r"मंडी|भाव|बाजार|बाज़ार|दाम|"
     r"விலை|சந்தை|"
     r"দাম|দর|বাজার|মান্ডি|"
     r"ಬೆಲೆ|ಮಾರುಕಟ್ಟೆ|ಮಂಡಿ|"
@@ -24,7 +24,8 @@ _MARKET_QUESTION = re.compile(
     r"വില|വിപണി|മണ്ടി"
 )
 _WEATHER_QUESTION = re.compile(
-    r"\b(?:weather|forecast|rain|rainfall|temperature|storm|humidity|wind)\b|"
+    r"\b(?:weather|forecast|rain|raining|rainfall|temperature|storm|humidity|wind)\b|"
+    r"\b(?:mausam|mosam|ba[ae]?rish|barasat|baaris|paus|paus padel)\b|"
     r"मौसम|बारिश|वर्षा|बरसात|तापमान|हवामान|पाऊस|"
     r"வானிலை|மழை|வெப்பநிலை|"
     r"আবহাওয়া|বৃষ্টি|তাপমাত্রা|"
@@ -34,11 +35,16 @@ _WEATHER_QUESTION = re.compile(
 )
 _DAILY_QUESTION = re.compile(
     r"\b(?:tomorrow|next week|next \d+ days|this week|will it rain|rain|rainfall|forecast)\b|"
+    r"\b(?:kal|parso[n]?|ba[ae]?rish|barasat|paus)\b|"
     r"कल|बारिश|वर्षा|बरसात|पाऊस|மழை|বৃষ্টি|ಮಳೆ|వర్షం|മഴ"
 )
 _SOIL_QUESTION = re.compile(
     r"\b(?:soil|fertilizer|fertiliser|manure|compost|npk|nitrogen|ph)\b|"
     r"मिट्टी|खाद|उर्वरक|माती|மண்|உரம்|মাটি|সার|ಮಣ್ಣು|ಗೊಬ್ಬರ|నేల|ఎరువు|മണ്ണ്|വളം"
+)
+_SHORT_TIME_FOLLOW_UP = re.compile(
+    r"^(?:(?:and|what about)\s+)?(?:today|tomorrow|this week|next week|kal|parson?|"
+    r"आज|कल|परसों|उद्या|நாளை|আগামীকাল|ನಾಳೆ|రేపు|നാളെ)[?।.! ]*$"
 )
 
 
@@ -233,13 +239,30 @@ def reverse_state(lat, lon):
     return address.get("state") or ""
 
 
-def live_facts(question, profile, plot=None, context=None):
+def live_facts(question, profile, plot=None, context=None, history=None):
     text = (question or "").lower()
     chunks = []
     sources = []
     unavailable = []
     context = context or {}
     topic = context.get("topic")
+    wants_market = bool(_MARKET_QUESTION.search(text))
+    wants_weather = bool(_WEATHER_QUESTION.search(text))
+    wants_soil = bool(_SOIL_QUESTION.search(text))
+    if not history and not (wants_market or wants_weather or wants_soil):
+        wants_market, wants_weather, wants_soil = (
+            topic == "market", topic == "weather", topic == "soil"
+        )
+    elif history and _SHORT_TIME_FOLLOW_UP.fullmatch(text.strip()):
+        for previous_question, _ in reversed(history):
+            previous = previous_question.lower()
+            if not _SHORT_TIME_FOLLOW_UP.fullmatch(previous):
+                wants_market = bool(_MARKET_QUESTION.search(previous))
+                wants_weather = bool(_WEATHER_QUESTION.search(previous))
+                break
+        if not (wants_market or wants_weather):
+            wants_weather = topic == "weather"
+            wants_market = topic == "market"
     state = context.get("state") if topic == "market" else None
     state = state or (profile or {}).get("state") or ""
     lat = (profile or {}).get("lat") or 0
@@ -247,13 +270,13 @@ def live_facts(question, profile, plot=None, context=None):
     if isinstance(plot, dict):
         plot_lat = plot.get("lat") or 0
         plot_lon = plot.get("lon") or 0
-        if plot_lat and plot_lon:
+        if plot_lat or plot_lon:
             lat, lon = plot_lat, plot_lon
-    if topic == "market" or _MARKET_QUESTION.search(text):
+    has_location = bool(lat or lon)
+    if wants_market:
         records = []
         if state:
-            commodity = context.get("crop") if topic == "market" else None
-            commodity = commodity or next(
+            commodity = next(
                 (
                     alias
                     for alias in COMMODITY_ALIASES
@@ -261,14 +284,18 @@ def live_facts(question, profile, plot=None, context=None):
                 ),
                 None,
             )
+            if not commodity and topic == "market":
+                commodity = context.get("crop")
             if not commodity and isinstance(plot, dict):
                 plot_crop = str(plot.get("crop") or "").lower().strip()
                 if plot_crop in COMMODITY_ALIASES:
                     commodity = plot_crop
             try:
-                rows = fetch_mandi_page(commodity=commodity, state=state, limit=8)[
-                    "records"
-                ]
+                rows = fetch_mandi_page(
+                    commodity=commodity, state=state,
+                    district=context.get("district") if topic == "market" else None,
+                    limit=8,
+                )["records"]
                 records = [
                     row
                     for row in rows
@@ -278,7 +305,7 @@ def live_facts(question, profile, plot=None, context=None):
                 log_failure("agmarknet", error)
         if records:
             chunks.append(
-                f"Dated mandi observations for saved state {state}: {records[:8]}"
+                f"Dated mandi observations for {state}: {records[:8]}"
             )
             sources.extend(
                 {"source": "AGMARKNET via data.gov.in", "asOf": day}
@@ -286,10 +313,12 @@ def live_facts(question, profile, plot=None, context=None):
             )
         else:
             unavailable.append("market_prices")
-    if topic == "weather" or _WEATHER_QUESTION.search(text):
+    if wants_weather:
         weather = None
-        if lat and lon:
-            if topic == "weather" or _DAILY_QUESTION.search(text):
+        if has_location:
+            if _DAILY_QUESTION.search(text) or _SHORT_TIME_FOLLOW_UP.fullmatch(text):
+                weather = fetch_daily_weather(lat, lon)
+            elif topic == "weather":
                 weather = fetch_daily_weather(lat, lon) or fetch_current_weather(
                     lat, lon
                 )
@@ -302,9 +331,17 @@ def live_facts(question, profile, plot=None, context=None):
             sources.append({"source": weather["source"], "asOf": weather["asOf"]})
         else:
             unavailable.append("weather")
-    if (topic == "soil" or _SOIL_QUESTION.search(text)) and lat and lon:
-        soil = fetch_soil_summary(lat, lon)
+    if wants_soil:
+        soil = fetch_soil_summary(lat, lon) if has_location else None
         if soil and any(value is not None for value in soil.values()):
-            chunks.append(f"SoilGrids topsoil estimate for saved location: {soil}")
+            chunks.append(
+                f"SoilGrids topsoil estimate for the question location: {soil}. "
+                "This is a map estimate and cannot establish field fertilizer rates."
+            )
             sources.append({"source": "OpenEPI SoilGrids"})
+        else:
+            chunks.append(
+                "No plot soil estimate is available. Clearly state this, never "
+                "infer soil values or fertilizer rates, and suggest a soil test."
+            )
     return "\n".join(chunks), sources, unavailable

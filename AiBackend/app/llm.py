@@ -166,8 +166,20 @@ def ask_gemini_vision(prompt, image_b64, *, schema):
     return data["candidates"][0]["content"]["parts"][0]["text"], "gemini"
 
 
-def route_models(question, lang, prefer_gemini=False):
+def route_models(question, lang, prefer_gemini=False, *, mirror_language=False):
     lang = language_name(lang)
+    if mirror_language:
+        lang = (
+            "the language or natural mix of languages used in the current question. "
+            "Look only at the actual question to decide its language. For a question "
+            "that is entirely in English, reply entirely in English. Apply the same "
+            "rule to a question that is entirely in one other language. Do not add an "
+            "Indian language simply because the subject is farming in India. A name, "
+            "number, or unit alone is not a language switch. For a mixed question, "
+            "retain meaningful words or phrases from both languages. Write English "
+            "in Latin script and Indian-language words in their native script for "
+            f"read-aloud. If the question's language is genuinely unclear, use {lang}"
+        )
     configured = {
         ask_openai: bool(os.getenv("OPENAI_API_KEY", "").strip()),
         ask_perplexity: bool(os.getenv("PERPLEXITY_API_KEY", "").strip()),

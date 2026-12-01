@@ -4,7 +4,7 @@ from app.crop_windows import find_window
 from app.farmer_context import farmer_profile
 from app.live_data import indian_season, live_facts
 from app.llm import AdvisorUnavailable, route_models
-from app.languages import language_name
+from app.languages import language_name, narration_language
 
 chatbot_bp = Blueprint("chatbot", __name__)
 _TOPICS = frozenset(
@@ -22,7 +22,9 @@ def _parse_context(raw):
         "topic": topic,
         **{
             key: value.strip()[:limit]
-            for key, limit in (("crop", 120), ("state", 80), ("observation", 180))
+            for key, limit in (
+                ("crop", 120), ("state", 80), ("district", 100), ("observation", 180)
+            )
             if isinstance(value := raw.get(key), str) and value.strip()
         },
     }
@@ -63,10 +65,9 @@ def _parse_history(raw):
     for item in raw[-4:]:
         if not isinstance(item, dict):
             continue
-        q = str(item.get("question") or "").strip()[:400]
-        a = str(item.get("answer") or "").strip()[:600]
-        if q and a:
-            turns.append((q, a))
+        q, a = item.get("question"), item.get("answer")
+        if isinstance(q, str) and isinstance(a, str) and q.strip() and a.strip():
+            turns.append((q.strip()[:400], a.strip()[:600]))
     return turns
 
 
@@ -78,6 +79,9 @@ def chatbot_ask():
     raw_question = body.get("question")
     question = raw_question.strip() if isinstance(raw_question, str) else ""
     prefer_gemini = bool(body.get("has_image"))
+    answer_style = body.get("answer_style", "selected")
+    if answer_style not in ("selected", "mirror"):
+        return jsonify(error="Unsupported answer style"), 400
     if not question:
         return jsonify({"error": "Question is required"}), 400
     if len(question) > 2000:
@@ -88,7 +92,7 @@ def chatbot_ask():
     history = _parse_history(body.get("history"))
     lang = language_name(body.get("lang") or profile.get("lang"))
     facts, sources, unavailable = live_facts(
-        question, profile, plot=plot, context=context
+        question, profile, plot=plot, context=context, history=history
     )
     if unavailable:
         return jsonify(
@@ -108,7 +112,7 @@ def chatbot_ask():
             sources.append(
                 {"source": "myScheme.gov.in", "url": "https://www.myscheme.gov.in/"}
             )
-    if profile.get("city") or profile.get("state"):
+    if not (plot and "lat" in plot) and (profile.get("city") or profile.get("state")):
         place = ", ".join(p for p in (profile.get("city"), profile.get("state")) if p)
         context_parts.append(f"Farmer's saved location: {place}.")
     if plot:
@@ -120,7 +124,7 @@ def chatbot_ask():
         if plot.get("sowing_date"):
             details.append(f"sowing_date={plot['sowing_date']}")
         if details:
-            context_parts.append(f"Farmer's active plot: {', '.join(details)}.")
+            context_parts.append(f"Plot used for this question: {', '.join(details)}.")
         if plot.get("crop"):
             window = find_window(plot["crop"])
             if window:
@@ -132,8 +136,8 @@ def chatbot_ask():
 
     prompt_question = (
         "Understand code-switched or Romanized Indian-language wording in the "
-        "question. Use the requested answer language, keeping familiar foreign "
-        "terms only when they help the farmer understand.\n\n"
+        "question. Do not infer field measurements or current conditions from "
+        "older answers.\n\n"
         f"Question: {question}"
     )
     if facts:
@@ -152,11 +156,17 @@ def chatbot_ask():
             f"{context_block}"
         )
     try:
-        answer, model = route_models(prompt_question, lang, prefer_gemini)
+        options = {"mirror_language": True} if answer_style == "mirror" else {}
+        answer, model = route_models(prompt_question, lang, prefer_gemini, **options)
     except AdvisorUnavailable as err:
         return jsonify(error=str(err)), err.status
     except Exception:
         return jsonify({"error": "Advisor is unavailable"}), 502
     if not answer:
         return jsonify({"error": "Advisor returned an empty answer"}), 502
-    return jsonify({"answer": answer, "model": model, "sources": sources})
+    return jsonify(
+        answer=answer,
+        model=model,
+        sources=sources,
+        voice_lang=narration_language(answer, lang, mirror=answer_style == "mirror"),
+    )

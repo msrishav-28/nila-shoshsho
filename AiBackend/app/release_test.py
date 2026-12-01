@@ -440,9 +440,12 @@ def test_mixed_voice_preserves_the_provider_transcript(
 def test_chat_preserves_mixed_input_and_passes_tool_context(client, monkeypatch):
     calls = []
 
-    def respond(prompt, language, prefer_gemini):
-        calls.append((prompt, language))
-        return "உலர்ந்த இடத்தில் வையுங்கள்.", "fixture"
+    def respond(prompt, language, prefer_gemini, *, mirror_language=False):
+        calls.append((prompt, language, mirror_language))
+        return (
+            "Seeds-ஐ உலர்ந்த இடத்தில் வையுங்கள்."
+            if mirror_language else "உலர்ந்த இடத்தில் வையுங்கள்."
+        ), "fixture"
 
     monkeypatch.setattr("app.routes.chatbot.route_models", respond)
     reply = client.post(
@@ -458,10 +461,34 @@ def test_chat_preserves_mixed_input_and_passes_tool_context(client, monkeypatch)
         },
     )
     assert reply.status_code == 200
-    prompt, language = calls[0]
+    prompt, language, mirror = calls[0]
     assert language == "Tamil"
+    assert mirror is False
     assert "seed storage எப்படி?" in prompt and "Rice" in prompt
     assert "should not be included" not in prompt
+    reply = client.post(
+        "/chatbot/ask",
+        json={"question": "seed storage எப்படி?", "lang": "en", "answer_style": "mirror"},
+    )
+    assert calls[-1][1:] == ("English", True)
+    assert reply.json["answer"] == "Seeds-ஐ உலர்ந்த இடத்தில் வையுங்கள்."
+    assert reply.json["voice_lang"] == "ta"
+
+
+def test_explicit_answer_language_controls_narration(client, monkeypatch):
+    monkeypatch.setattr(
+        "app.routes.chatbot.route_models",
+        lambda *_: ("रखें।", "fixture"),
+    )
+    reply = client.post(
+        "/chatbot/ask",
+        json={"question": "Care tips?", "lang": "mr", "answer_style": "selected"},
+    )
+    assert reply.status_code == 200
+    assert reply.json["voice_lang"] == "mr"
+    assert client.post(
+        "/chatbot/ask", json={"question": "Care tips?", "answer_style": ["mirror"]}
+    ).status_code == 400
 
 
 def test_news_has_attribution_and_real_publication_date(client, monkeypatch):
