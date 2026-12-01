@@ -4806,7 +4806,7 @@
       "post": {
         "operationId": "advice_post_chatbot_ask",
         "tags": ["advice"],
-        "description": "Consumer Chatbot. Access bearer. Recognized live weather and market queries return 503 with code live_data_unavailable when required evidence is missing. The unavailable array lists affected feeds. No model substitutes for the missing evidence.",
+        "description": "Ask Nila accepts typed or transcribed questions, including mixed-language text. Optional plot details, tool context, and recent turns inform the answer. Recognized live weather and market queries return 503 with code live_data_unavailable when required evidence is missing. The unavailable array lists affected feeds. Soil estimates are included when available.",
         "security": [
           {
             "bearerAuth": []
@@ -5045,6 +5045,13 @@
                     },
                     "error": {
                       "type": "string"
+                    },
+                    "unavailable": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "enum": ["market_prices", "weather"]
+                      }
                     }
                   },
                   "required": []
@@ -5065,10 +5072,69 @@
                     "maxLength": 2000
                   },
                   "lang": {
-                    "type": "string"
+                    "type": "string",
+                    "description": "Answer language. App codes are en, hi, mr, bn, kn, ml, ta and te. A language name or locale tag also works. When omitted, the server uses the saved profile language if available, then English."
                   },
                   "has_image": {
                     "type": "boolean"
+                  },
+                  "plot": {
+                    "type": "object",
+                    "description": "App-supplied details for the active plot.",
+                    "properties": {
+                      "crop": { "type": "string" },
+                      "sowing_date": { "type": "string" },
+                      "area_acres": {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "maximum": 100000
+                      },
+                      "lat": {
+                        "type": "number",
+                        "minimum": -90,
+                        "maximum": 90
+                      },
+                      "lon": {
+                        "type": "number",
+                        "minimum": -180,
+                        "maximum": 180
+                      }
+                    }
+                  },
+                  "context": {
+                    "type": "object",
+                    "description": "Tool details supplied by the client. The shared app attaches these to the first message of its tool follow-up.",
+                    "required": ["topic"],
+                    "properties": {
+                      "topic": {
+                        "type": "string",
+                        "enum": [
+                          "crop",
+                          "document",
+                          "market",
+                          "scheme",
+                          "soil",
+                          "storage",
+                          "weather",
+                          "water"
+                        ]
+                      },
+                      "crop": { "type": "string" },
+                      "state": { "type": "string" },
+                      "observation": { "type": "string" }
+                    }
+                  },
+                  "history": {
+                    "type": "array",
+                    "description": "Previous turns, oldest first. The server considers the last four entries.",
+                    "items": {
+                      "type": "object",
+                      "required": ["question", "answer"],
+                      "properties": {
+                        "question": { "type": "string" },
+                        "answer": { "type": "string" }
+                      }
+                    }
                   }
                 },
                 "required": ["question"]
@@ -7150,7 +7216,7 @@
       "post": {
         "operationId": "advice_post_api_market_analysis",
         "tags": ["advice"],
-        "description": "Consumer Market prices. Access bearer. Dependencies submitted observations and optional language model commentary.",
+        "description": "Summarizes submitted market observations in English and may append language model commentary in the requested language.",
         "security": [
           {
             "bearerAuth": []
@@ -7411,6 +7477,10 @@
                     "items": {
                       "type": "object"
                     }
+                  },
+                  "lang": {
+                    "type": "string",
+                    "description": "Requested language for optional commentary. Defaults to English."
                   }
                 },
                 "required": ["records"]
@@ -9759,7 +9829,7 @@
       "post": {
         "operationId": "advice_post_voice_stt",
         "tags": ["advice"],
-        "description": "Consumer Microphone. Access bearer. Dependencies Sarvam speech recognition.",
+        "description": "Transcribes a recording using Sarvam Saaras v4. Use lang=auto and mode=codemix for mixed-language recognition.",
         "security": [
           {
             "bearerAuth": []
@@ -10009,7 +10079,13 @@
                     "format": "binary"
                   },
                   "lang": {
-                    "type": "string"
+                    "type": "string",
+                    "description": "Use auto for detection or a supported voice language code, such as hi-IN. An omitted language defaults to English."
+                  },
+                  "mode": {
+                    "type": "string",
+                    "enum": ["transcribe", "codemix"],
+                    "default": "transcribe"
                   }
                 },
                 "required": ["audio"]
@@ -11934,6 +12010,10 @@
           },
           "asOf": {
             "type": ["string", "null"]
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
           }
         }
       },

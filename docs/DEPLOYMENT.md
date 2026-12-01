@@ -32,6 +32,8 @@ On a Mac, install the iOS dependencies from the checked-in [Podfile](../MobileAp
 
 Android and iPhone release builds use the public beta's `/api` and `/advice` addresses by default. Development builds default to local services. To test a different environment, set `EXPO_PUBLIC_ACCOUNT_API_URL` and `EXPO_PUBLIC_ADVICE_API_URL` before building. Verify a native build against the release addresses before distribution. Store private provider credentials on the servers.
 
+For the multilingual Ask Nila update, test the matching web or mobile build and advice server together. Test mixed-language recording, transcript review, read-aloud, and a follow-up from a farm tool through the intended release addresses before promoting the update or distributing a mobile build.
+
 Use the [release checklist](../backend/RELEASE.md) before promotion or submission.
 
 ## Production backend verification
