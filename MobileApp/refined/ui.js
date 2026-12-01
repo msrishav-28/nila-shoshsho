@@ -242,6 +242,7 @@ export function Select({
   placeholder = 'Choose an option',
   disabled,
 }) {
+  const {t: translateCopy} = useTranslation();
   const [open, setOpen] = useState(false);
   const entries = options.map(option);
   const selected = entries.find(item => item.value === value);
@@ -305,7 +306,11 @@ export function Select({
                   />
                 ))
               ) : (
-                <Text tone="muted">No options available.</Text>
+                <Text tone="muted">
+                  {translateCopy('refined.copy.noOptionsAvailable', {
+                    defaultValue: 'No options available.',
+                  })}
+                </Text>
               )}
             </ScrollView>
           </View>
@@ -479,6 +484,7 @@ export function MarkdownText({children, variant = 'body'}) {
 }
 
 export function Result({data, error, pending}) {
+  const {t: translateCopy} = useTranslation();
   if (pending) {
     return (
       <ActivityIndicator color={theme.paddy} accessibilityLabel="Loading" />
@@ -486,7 +492,11 @@ export function Result({data, error, pending}) {
   }
   if (error) {
     return (
-      <Notice title="Could not load this information" tone="error">
+      <Notice
+        title={translateCopy('refined.copy.couldNotLoadThisInformation', {
+          defaultValue: 'Could not load this information',
+        })}
+        tone="error">
         {message(error)}
       </Notice>
     );
@@ -496,7 +506,10 @@ export function Result({data, error, pending}) {
       ? data
       : data?.answer || data?.advice || data?.summary || data?.message;
   return typeof result === 'string' && result ? (
-    <Notice title="Guidance">
+    <Notice
+      title={translateCopy('refined.copy.guidance', {
+        defaultValue: 'Guidance',
+      })}>
       <MarkdownText>{result}</MarkdownText>
     </Notice>
   ) : null;
@@ -507,8 +520,10 @@ function Navigation({active, go, wide, hideAsk}) {
   const bottom = useSafeAreaInsets().bottom;
   const ask = (
     <Row
-      title="Ask Nila"
-      description="Speak or type"
+      title={t('refined.askNila.title', {defaultValue: 'Ask Nila'})}
+      description={t('refined.copy.speakOrType', {
+        defaultValue: 'Speak or type',
+      })}
       icon="message-circle"
       onPress={() => go('AskNila')}
       style={wide ? styles.sideAsk : styles.ask}
@@ -518,7 +533,7 @@ function Navigation({active, go, wide, hideAsk}) {
     <View style={wide ? styles.sidebar : styles.footer}>
       {wide ? (
         <Text variant="section" style={styles.brand}>
-          Nila Shoshsho
+          {t('welcome.name', {defaultValue: 'Nila Shoshsho'})}
         </Text>
       ) : null}
       {!wide && !hideAsk && active !== 'Schemes' ? ask : null}

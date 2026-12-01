@@ -30,7 +30,6 @@ import {
 } from './ui';
 
 const languages = [
-  {label: 'Use app language', value: ''},
   {label: 'English', value: 'en'},
   {label: 'हिन्दी', value: 'hi'},
   {label: 'मराठी', value: 'mr'},
@@ -42,13 +41,23 @@ const languages = [
 ];
 const prompts = [
   [
+    'promptCropTitle',
     'How do I care for this crop?',
+    'promptCropDesc',
     'Start with your crop and what you see',
     'feather',
   ],
-  ['What is the mandi price?', 'Choose a crop and market', 'trending-up'],
   [
+    'promptPriceTitle',
+    'What is the mandi price?',
+    'promptPriceDesc',
+    'Choose a crop and market',
+    'trending-up',
+  ],
+  [
+    'promptSchemeTitle',
     'Which schemes can I apply for?',
+    'promptSchemeDesc',
     'Use your state and farm details',
     'layers',
   ],
@@ -192,12 +201,12 @@ export function AskNilaScreen({
   const sending = useRef(null);
   const retryAt = useRef(0);
   const [seed, setSeed] = useState(params?.question || '');
-  const draft = voiceDraft || seed;
+  const draft = seed || voiceDraft;
   function editDraft(value) {
     setSeed('');
     setVoiceDraft(value);
   }
-  const speechLanguage = adviceLang(lang, i18n.language);
+  const speechLanguage = adviceLang(lang, i18n.resolvedLanguage, i18n.language);
 
   useEffect(() => {
     let active = true;
@@ -242,14 +251,19 @@ export function AskNilaScreen({
     }
     if (offline) {
       setError(
-        'Voice needs a connection. You can type your question now and send it later.',
+        t('refined.askNila.connectionNeeded', {
+          defaultValue:
+            'Voice needs a connection. Type your question now and send it later.',
+        }),
       );
       setStage('compose');
       return;
     }
     const attempt = ++work.current;
     setError('');
-    setBusy('Starting microphone…');
+    setBusy(
+      t('refined.askNila.startingMic', {defaultValue: 'Starting microphone…'}),
+    );
     try {
       const current = await recordVoice();
       if (attempt !== work.current) {
@@ -277,26 +291,42 @@ export function AskNilaScreen({
     }
     recorder.current = null;
     const attempt = work.current;
-    setBusy('Transcribing…');
+    setBusy(t('refined.askNila.transcribing', {defaultValue: 'Transcribing…'}));
     let file;
     try {
       file = await current.stop();
       if (!file || attempt !== work.current) {
         return;
       }
-      const body = new FormData();
-      appendFile(body, 'audio', file);
-      body.append('lang', speechLanguage);
-      const data = await request('advice', '/voice/stt', {
-        method: 'POST',
-        body,
-      });
+      const transcribe = language => {
+        const body = new FormData();
+        appendFile(body, 'audio', file);
+        body.append('lang', language);
+        body.append('mode', 'codemix');
+        return request('advice', '/voice/stt', {method: 'POST', body});
+      };
+      let data;
+      try {
+        data = await transcribe(lang ? speechLanguage : 'auto');
+      } catch (failure) {
+        if (
+          lang ||
+          failure?.status !== 400 ||
+          failure?.body?.error !== 'Unsupported voice language'
+        ) {
+          throw failure;
+        }
+        data = await transcribe(speechLanguage);
+      }
       if (attempt !== work.current) {
         return;
       }
       if (!data?.transcript?.trim()) {
         throw new Error(
-          'Could not hear speech. Try again or type your question.',
+          t('refined.askNila.noSpeech', {
+            defaultValue:
+              'Could not hear speech. Try again or type your question.',
+          }),
         );
       }
       editDraft(data.transcript);
@@ -333,7 +363,12 @@ export function AskNilaScreen({
     }
     if (retryAt.current > Date.now()) {
       const seconds = Math.ceil((retryAt.current - Date.now()) / 1000);
-      setError(`Try again in ${seconds} seconds.`);
+      setError(
+        t('refined.askNila.retrySeconds', {
+          defaultValue: `Try again in ${seconds} seconds.`,
+          seconds,
+        }),
+      );
       return;
     }
     editDraft(question);
@@ -343,7 +378,7 @@ export function AskNilaScreen({
     }
     const controller = new AbortController();
     sending.current = controller;
-    setBusy('Sending question…');
+    setBusy(t('refined.askNila.sending', {defaultValue: 'Sending question…'}));
     setError('');
     try {
       const plot = farm
@@ -375,6 +410,9 @@ export function AskNilaScreen({
           question,
           lang: speechLanguage,
           has_image: false,
+          ...(params?.context && !history.length
+            ? {context: params.context}
+            : {}),
           ...(plot && Object.keys(plot).length ? {plot} : {}),
           ...(recentHistory.length ? {history: recentHistory} : {}),
         },
@@ -383,13 +421,18 @@ export function AskNilaScreen({
         return;
       }
       if (!data?.answer) {
-        throw new Error('Nila did not receive an answer. You can try again.');
+        throw new Error(
+          t('refined.askNila.emptyAnswer', {
+            defaultValue: 'Nila did not receive an answer. You can try again.',
+          }),
+        );
       }
       setHistory(values => [
         ...values,
         {
           question,
           answer: data.answer,
+          lang: speechLanguage,
           sources: Array.isArray(data.sources) ? data.sources : [],
         },
       ]);
@@ -405,11 +448,21 @@ export function AskNilaScreen({
           const labels = Array.isArray(unavailable)
             ? Object.keys(liveFeedLabels)
                 .filter(feed => unavailable.includes(feed))
-                .map(feed => liveFeedLabels[feed])
+                .map(feed =>
+                  t(
+                    feed === 'weather'
+                      ? 'refined.askNila.feedWeather'
+                      : 'refined.askNila.feedMarket',
+                    {defaultValue: liveFeedLabels[feed]},
+                  ),
+                )
             : [];
           setError(
             labels.length
-              ? `Unavailable feeds: ${labels.join(', ')}. ${message(failure)}`
+              ? t('refined.askNila.unavailableFeeds', {
+                  defaultValue: `Unavailable feeds: ${labels.join(', ')}.`,
+                  feeds: labels.join(', '),
+                })
               : message(failure),
           );
           setStage('unavailable');
@@ -428,11 +481,19 @@ export function AskNilaScreen({
 
   const language = (
     <Select
-      label={t('refined.askNila.speakingLanguage', {
-        defaultValue: 'Speaking language',
+      label={t('refined.askNila.answerLanguage', {
+        defaultValue: 'Answer language',
       })}
       value={lang}
-      options={languages}
+      options={[
+        {
+          label: t('refined.askNila.useAppLanguage', {
+            defaultValue: 'Use app language',
+          }),
+          value: '',
+        },
+        ...languages,
+      ]}
       onChange={setLang}
     />
   );
@@ -490,8 +551,12 @@ export function AskNilaScreen({
           onPress={() => cancelRecording(draft ? 'compose' : 'start')}
         />
         <Row
-          title="Prefer typing?"
-          description="Switch to a written question"
+          title={t('refined.copy.preferTyping', {
+            defaultValue: 'Prefer typing?',
+          })}
+          description={t('refined.copy.switchToAWrittenQuestion', {
+            defaultValue: 'Switch to a written question',
+          })}
           icon="edit-3"
           onPress={() => cancelRecording('compose')}
         />
@@ -516,18 +581,28 @@ export function AskNilaScreen({
         back={() => setStage('compose')}>
         <Text variant="title">
           {unavailable
-            ? 'Live data is unavailable'
+            ? t('refined.copy.liveDataIsUnavailable', {
+                defaultValue: 'Live data is unavailable',
+              })
             : connection
-            ? 'Your question is safe here'
+            ? t('refined.copy.yourQuestionIsSafeHere', {
+                defaultValue: 'Your question is safe here',
+              })
             : t('refined.askNila.meantThis', {
                 defaultValue: 'Is this what you meant?',
               })}
         </Text>
         <Text tone="muted">
           {unavailable
-            ? 'Your question is saved here. You can try again later or edit it.'
+            ? t('refined.copy.yourQuestionIsSavedHereYouCanTry', {
+                defaultValue:
+                  'Your question is saved here. You can try again later or edit it.',
+              })
             : connection
-            ? 'We could not get an answer. You can try again or edit your question.'
+            ? t('refined.copy.weCouldNotGetAnAnswerYouCan', {
+                defaultValue:
+                  'We could not get an answer. You can try again or edit your question.',
+              })
             : t('refined.askNila.correctWords', {
                 defaultValue: 'Correct any words before you send.',
               })}
@@ -575,15 +650,22 @@ export function AskNilaScreen({
         />
         {!retry ? (
           <Row
-            title="Record again"
-            description="Replace this recording"
+            title={t('refined.copy.recordAgain', {
+              defaultValue: 'Record again',
+            })}
+            description={t('refined.copy.replaceThisRecording', {
+              defaultValue: 'Replace this recording',
+            })}
             icon="mic"
             onPress={startRecording}
           />
         ) : null}
         {!retry ? (
           <Text variant="caption" tone="muted">
-            You can change the crop or market in your question.
+            {t('refined.copy.youCanChangeTheCropOrMarketIn', {
+              defaultValue:
+                'You can change the crop or market in your question.',
+            })}
           </Text>
         ) : null}
         {loading}
@@ -627,6 +709,12 @@ export function AskNilaScreen({
             />
           </View>
           {language}
+          <Text variant="caption" tone="muted">
+            {t('refined.askNila.mixedHint', {
+              defaultValue:
+                'You can mix languages. Review the words before sending.',
+            })}
+          </Text>
           {stage === 'compose' ? (
             <Stack>
               <Field
@@ -653,7 +741,11 @@ export function AskNilaScreen({
             </Stack>
           ) : null}
           {error ? (
-            <Notice title="Ask Nila needs your attention" tone="info">
+            <Notice
+              title={t('refined.copy.askNilaNeedsYourAttention', {
+                defaultValue: 'Ask Nila needs your attention',
+              })}
+              tone="info">
               {error}
             </Notice>
           ) : null}
@@ -662,7 +754,7 @@ export function AskNilaScreen({
         <Stack>
           {history.length ? (
             history.map((entry, index) => (
-              <Answer key={index} entry={entry} lang={speechLanguage} />
+              <Answer key={index} entry={entry} lang={entry.lang} />
             ))
           ) : (
             <Card>
@@ -671,20 +763,35 @@ export function AskNilaScreen({
                   defaultValue: 'Try a question',
                 })}
               </Text>
-              {prompts.map(([question, subtitle, icon]) => (
-                <Row
-                  key={question}
-                  title={question}
-                  description={subtitle}
-                  icon={icon}
-                  onPress={() => {
-                    if (!busy) {
-                      editDraft(question);
-                      setStage('compose');
-                    }
-                  }}
-                />
-              ))}
+              {prompts.map(
+                ([
+                  titleKey,
+                  fallbackQuestion,
+                  detailKey,
+                  fallbackDetail,
+                  icon,
+                ]) => {
+                  const question = t(`refined.askNila.${titleKey}`, {
+                    defaultValue: fallbackQuestion,
+                  });
+                  return (
+                    <Row
+                      key={titleKey}
+                      title={question}
+                      description={t(`refined.askNila.${detailKey}`, {
+                        defaultValue: fallbackDetail,
+                      })}
+                      icon={icon}
+                      onPress={() => {
+                        if (!busy) {
+                          editDraft(question);
+                          setStage('compose');
+                        }
+                      }}
+                    />
+                  );
+                },
+              )}
             </Card>
           )}
           <Notice
@@ -698,8 +805,13 @@ export function AskNilaScreen({
           </Notice>
           {callbackPilot ? (
             <Row
-              title="Telephone callback pilot"
-              description="Request one call on your enrolled number"
+              title={t('refined.copy.telephoneCallbackPilot', {
+                defaultValue: 'Telephone callback pilot',
+              })}
+              description={t(
+                'refined.copy.requestOneCallOnYourEnrolledNumber',
+                {defaultValue: 'Request one call on your enrolled number'},
+              )}
               icon="phone"
               onPress={() => go('VoiceCallback')}
             />

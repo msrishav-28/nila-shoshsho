@@ -3,6 +3,7 @@ import {StyleSheet, View} from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import NetInfo from '@react-native-community/netinfo';
 import {useTranslation} from 'react-i18next';
+import {askAbout} from './adviceQuestion';
 import {hasMapPoint} from '../utils/place';
 import {message, request} from './data';
 import {httpUrl} from './marketData';
@@ -256,6 +257,7 @@ function LocalPicture({
   offline,
   go,
 }) {
+  const {t: translateCopy} = useTranslation();
   const weather = data?.weather;
   const daily = data?.daily;
   const forecast = weather?.kind === 'forecast';
@@ -271,12 +273,17 @@ function LocalPicture({
     <Card>
       <Text variant="section">
         {offline && !weather && !market
-          ? 'No saved updates yet'
-          : 'Your local picture'}
+          ? translateCopy('refined.copy.noSavedUpdatesYet', {
+              defaultValue: 'No saved updates yet',
+            })
+          : translateCopy('refined.copy.yourLocalPicture', {
+              defaultValue: 'Your local picture',
+            })}
       </Text>
       {data?.cached || (offline && data) ? (
         <Text variant="caption" tone="muted">
-          Saved {new Date(data.fetchedAt).toLocaleString()}
+          {translateCopy('refined.copy.saved', {defaultValue: 'Saved'}) + ' '}
+          {new Date(data.fetchedAt).toLocaleString()}
         </Text>
       ) : null}
       {weather?.temperature != null ? (
@@ -301,26 +308,39 @@ function LocalPicture({
           weather.temperature <= 5 ||
           weather.windspeed >= 50 ? (
             <Row
-              title="Extreme weather alert"
-              description="Tap to review weather alerts and precautions"
+              title={translateCopy('refined.copy.extremeWeatherAlert', {
+                defaultValue: 'Extreme weather alert',
+              })}
+              description={translateCopy(
+                'refined.copy.tapToReviewWeatherAlertsAndPrecautions',
+                {defaultValue: 'Tap to review weather alerts and precautions'},
+              )}
               icon="alert-triangle"
               onPress={() => go('Notifications')}
             />
           ) : null}
           {forecast && licenseUrl ? (
             <Button
-              label="Weather data license"
+              label={translateCopy('refined.copy.weatherDataLicense', {
+                defaultValue: 'Weather data license',
+              })}
               variant="ghost"
               onPress={() => openLink(licenseUrl)}
             />
           ) : null}
         </>
       ) : hasWeatherLocation && !offline && data && !data.cached ? (
-        <Text tone="muted">Current weather is unavailable right now.</Text>
+        <Text tone="muted">
+          {translateCopy('refined.copy.currentWeatherIsUnavailableRightNow', {
+            defaultValue: 'Current weather is unavailable right now.',
+          })}
+        </Text>
       ) : null}
       {daily?.dates?.length ? (
         <Row
-          title="Daily weather outlook"
+          title={translateCopy('refined.copy.dailyWeatherOutlook', {
+            defaultValue: 'Daily weather outlook',
+          })}
           description={[
             daily.source,
             daily.dates[0],
@@ -331,15 +351,21 @@ function LocalPicture({
             .filter(Boolean)
             .join(' · ')}
           icon="calendar"
+          onPress={() => askAbout(go, translateCopy, 'weather')}
         />
       ) : hasWeatherLocation && !offline && data && !data.cached ? (
         <Text tone="muted">
-          Daily weather outlook is unavailable right now.
+          {translateCopy(
+            'refined.copy.dailyWeatherOutlookIsUnavailableRightNow',
+            {defaultValue: 'Daily weather outlook is unavailable right now.'},
+          )}
         </Text>
       ) : null}
       {data?.warningsUnavailable && !offline ? (
         <Text variant="caption" tone="muted">
-          Official weather warnings are unavailable.
+          {translateCopy('refined.copy.officialWeatherWarningsAreUnavailable', {
+            defaultValue: 'Official weather warnings are unavailable.',
+          })}
         </Text>
       ) : null}
       {hasPrice ? (
@@ -352,24 +378,48 @@ function LocalPicture({
       ) : hasMarketLocation && !offline && data && !data.cached ? (
         <Text tone="muted">
           {data?.marketEmpty
-            ? 'No mandi records were returned for this search.'
-            : 'Mandi price data is unavailable right now.'}
+            ? translateCopy(
+                'refined.copy.noMandiRecordsWereReturnedForThisSearch',
+                {
+                  defaultValue:
+                    'No mandi records were returned for this search.',
+                },
+              )
+            : translateCopy(
+                'refined.copy.mandiPriceDataIsUnavailableRightNow',
+                {defaultValue: 'Mandi price data is unavailable right now.'},
+              )}
         </Text>
       ) : null}
       {offline && !weather && !hasPrice ? (
         <Text tone="muted">
-          Connect to load local weather and market information.
+          {translateCopy(
+            'refined.copy.connectToLoadLocalWeatherAndMarketInformation',
+            {
+              defaultValue:
+                'Connect to load local weather and market information.',
+            },
+          )}
         </Text>
       ) : !offline && !hasWeatherLocation && !hasMarketLocation ? (
         <Text tone="muted">
-          Add a location to see weather and mandi information.
+          {translateCopy('refined.copy.addALocationToSeeWeatherAndMandi', {
+            defaultValue:
+              'Add a location to see weather and mandi information.',
+          })}
         </Text>
       ) : !offline && !data ? (
-        <Text tone="muted">Loading local updates…</Text>
+        <Text tone="muted">
+          {translateCopy('refined.copy.loadingLocalUpdates', {
+            defaultValue: 'Loading local updates…',
+          })}
+        </Text>
       ) : null}
       {offline ? (
         <Button
-          label="Try again"
+          label={translateCopy('refined.askNila.tryAgain', {
+            defaultValue: 'Try again',
+          })}
           variant="ghost"
           onPress={() => NetInfo.refresh().catch(() => {})}
         />
@@ -382,8 +432,16 @@ export function HomeScreen({user, farm, go, offline}) {
   const {t} = useTranslation();
   const [query, setQuery] = useState('');
   const term = query.trim();
+  const toolTitle = item =>
+    t(`refined.homeTools.${item.route}.title`, {defaultValue: item.title});
+  const toolDescription = item =>
+    t(`refined.homeTools.${item.route}.description`, {
+      defaultValue: item.description || '',
+    });
   const localMatches = [...tools, ...extraTools].filter(item =>
-    `${item.title} ${item.description} ${item.terms}`
+    `${toolTitle(item)} ${toolDescription(item)} ${item.title} ${
+      item.description
+    } ${item.terms}`
       .toLowerCase()
       .includes(term.toLowerCase()),
   );
@@ -401,8 +459,8 @@ export function HomeScreen({user, farm, go, offline}) {
     return items.map(item => (
       <Row
         key={toolKey(item)}
-        title={item.title}
-        description={item.description}
+        title={item.tab ? item.title : toolTitle(item)}
+        description={item.tab ? item.description : toolDescription(item)}
         icon={item.icon}
         end={null}
         onPress={() => {
@@ -423,24 +481,39 @@ export function HomeScreen({user, farm, go, offline}) {
       hideAsk={offline}
       right={
         <IconButton
-          label="Profile and settings"
+          label={t('refined.homeTools.profile', {
+            defaultValue: 'Profile and settings',
+          })}
           icon="user"
           onPress={() => go('Settings')}
         />
       }>
       {offline ? (
-        <Notice title="You are offline" tone="info">
-          Live advice and voice need a connection. Saved information stays
-          available when it has been downloaded.
+        <Notice
+          title={t('refined.copy.youAreOffline', {
+            defaultValue: 'You are offline',
+          })}
+          tone="info">
+          {t('refined.copy.liveAdviceAndVoiceNeedAConnectionSaved', {
+            defaultValue:
+              'Live advice and voice need a connection. Saved information stays available when it has been downloaded.',
+          })}
         </Notice>
       ) : (
         <Card tone="green" style={styles.hero}>
           <Stack gap={8} style={styles.heroCopy}>
-            <Text variant="heading">{farm?.name || 'Make it your farm'}</Text>
+            <Text variant="heading">
+              {farm?.name ||
+                t('refined.homeTools.makeFarm', {
+                  defaultValue: 'Make it your farm',
+                })}
+            </Text>
             <Text variant="small" tone="muted">
               {farm
                 ? [farm.crop, farm.place].filter(Boolean).join(' · ')
-                : 'Add a crop and village for local guidance.'}
+                : t('refined.copy.addACropAndVillageForLocalGuidance', {
+                    defaultValue: 'Add a crop and village for local guidance.',
+                  })}
             </Text>
           </Stack>
           <Illustration name="farm" style={styles.heroArt} />
@@ -449,10 +522,12 @@ export function HomeScreen({user, farm, go, offline}) {
       <Button
         label={
           offline
-            ? 'Continue with your farm'
+            ? t('refined.copy.continueWithYourFarm', {
+                defaultValue: 'Continue with your farm',
+              })
             : farm
-            ? 'View your farm'
-            : 'Add your farm'
+            ? t('refined.copy.viewYourFarm', {defaultValue: 'View your farm'})
+            : t('refined.copy.addYourFarm', {defaultValue: 'Add your farm'})
         }
         icon={farm ? 'map' : 'plus'}
         variant="secondary"
@@ -460,7 +535,9 @@ export function HomeScreen({user, farm, go, offline}) {
       />
       {!offline ? (
         <Field
-          placeholder="Find a farm tool"
+          placeholder={t('refined.copy.findAFarmTool', {
+            defaultValue: 'Find a farm tool',
+          })}
           icon="search"
           value={query}
           onChangeText={setQuery}
@@ -470,17 +547,31 @@ export function HomeScreen({user, farm, go, offline}) {
       ) : null}
       {term && !offline ? (
         <Card>
-          <Text variant="section">Search results</Text>
+          <Text variant="section">
+            {t('refined.copy.searchResults', {defaultValue: 'Search results'})}
+          </Text>
           {search?.error ? (
             <Text tone="muted">
-              Online search is unavailable. Showing matches from this app.
+              {t(
+                'refined.copy.onlineSearchIsUnavailableShowingMatchesFromThis',
+                {
+                  defaultValue:
+                    'Online search is unavailable. Showing matches from this app.',
+                },
+              )}
             </Text>
           ) : null}
           {matching.size ? (
             toolRows(Array.from(matching.values()))
           ) : (
             <Text tone="muted">
-              {search ? 'No tools match this search.' : 'Searching farm tools…'}
+              {search
+                ? t('refined.copy.noToolsMatchThisSearch', {
+                    defaultValue: 'No tools match this search.',
+                  })
+                : t('refined.copy.searchingFarmTools', {
+                    defaultValue: 'Searching farm tools…',
+                  })}
             </Text>
           )}
         </Card>
@@ -488,7 +579,11 @@ export function HomeScreen({user, farm, go, offline}) {
         <Columns>
           <Stack gap={12}>
             {!offline ? (
-              <Text variant="section">Tools for the season</Text>
+              <Text variant="section">
+                {t('refined.copy.toolsForTheSeason', {
+                  defaultValue: 'Tools for the season',
+                })}
+              </Text>
             ) : null}
             <View style={styles.tools}>{toolRows(tools)}</View>
           </Stack>
@@ -506,24 +601,44 @@ export function HomeScreen({user, farm, go, offline}) {
 }
 
 export function StartupScreen({error, retry, forget}) {
+  const {t: translateCopy} = useTranslation();
   return (
-    <Screen title="Nila Shoshsho" eyebrow="NILA SHOSSHO" kind="auth">
+    <Screen
+      title={translateCopy('welcome.name', {defaultValue: 'Nila Shoshsho'})}
+      eyebrow="NILA SHOSSHO"
+      kind="auth">
       <Stack gap={20} style={styles.startup} accessibilityLiveRegion="polite">
         <Illustration name="startup" style={styles.startupArt} />
         {error ? (
           <Stack>
-            <Notice title="Could not verify your sign-in" tone="error">
+            <Notice
+              title={translateCopy('refined.copy.couldNotVerifyYourSignIn', {
+                defaultValue: 'Could not verify your sign-in',
+              })}
+              tone="error">
               {message(error)}
             </Notice>
-            <Button label="Try again" onPress={retry} />
             <Button
-              label="Clear saved sign-in on this device"
+              label={translateCopy('refined.askNila.tryAgain', {
+                defaultValue: 'Try again',
+              })}
+              onPress={retry}
+            />
+            <Button
+              label={translateCopy(
+                'refined.copy.clearSavedSignInOnThisDevice',
+                {defaultValue: 'Clear saved sign-in on this device'},
+              )}
               variant="secondary"
               onPress={forget}
             />
           </Stack>
         ) : (
-          <Text variant="section">Getting your farm ready…</Text>
+          <Text variant="section">
+            {translateCopy('refined.copy.gettingYourFarmReady', {
+              defaultValue: 'Getting your farm ready…',
+            })}
+          </Text>
         )}
       </Stack>
     </Screen>

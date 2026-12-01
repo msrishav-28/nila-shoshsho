@@ -37,6 +37,8 @@ const NAME_BY_CODE = {
   ml: 'Malayalam',
 };
 
+export const supportedLanguages = Object.keys(NAME_BY_CODE);
+
 export function adviceLang(...candidates) {
   for (const raw of candidates) {
     if (raw == null) {
@@ -47,14 +49,11 @@ export function adviceLang(...candidates) {
       continue;
     }
     const lower = text.toLowerCase();
-    if (CODE_BY_ALIAS[lower]) {
+    if (Object.prototype.hasOwnProperty.call(CODE_BY_ALIAS, lower)) {
       return CODE_BY_ALIAS[lower];
     }
-    if (CODE_BY_ALIAS[text]) {
-      return CODE_BY_ALIAS[text];
-    }
     const short = lower.split(/[-_]/)[0];
-    if (CODE_BY_ALIAS[short]) {
+    if (Object.prototype.hasOwnProperty.call(CODE_BY_ALIAS, short)) {
       return CODE_BY_ALIAS[short];
     }
   }
@@ -62,5 +61,5 @@ export function adviceLang(...candidates) {
 }
 
 export function adviceLangName(code) {
-  return NAME_BY_CODE[code] || 'English';
+  return NAME_BY_CODE[adviceLang(code)];
 }

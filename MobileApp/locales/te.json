@@ -49,20 +49,20 @@
     "pincode_placeholder": "పిన్‌కోడ్",
     "facebook_placeholder": "ఫేస్‌బుక్ URL",
     "instagram_placeholder": "ఇన్‌స్టాగ్రామ్ URL",
-    "gov_id_name_placeholder": "Government ID Name (e.g., Aadhaar)",
-    "gov_id_value_placeholder": "Government ID Value",
-    "change_picture_text": "Change Picture",
-    "edit_profile_pic_error": "Image Picker Error",
-    "image_picker_error_msg": "Something went wrong while selecting the image.",
+    "gov_id_name_placeholder": "ప్రభుత్వ ఐడి పేరు (ఉదా., ఆధార్)",
+    "gov_id_value_placeholder": "ప్రభుత్వ ఐడి విలువ",
+    "change_picture_text": "ఫోటోను మార్చండి",
+    "edit_profile_pic_error": "ఇమేజ్ పిక్కర్ లోపం",
+    "image_picker_error_msg": "చిత్రాన్ని ఎంచుకునేటప్పుడు ఏదో తప్పు జరిగింది.",
     "profile_pic_updated": "ప్రొఫైల్ చిత్రం అప్‌డేట్ చేయబడింది.",
-    "update_failed": "Update Failed",
-    "update_profile_button": "Update Profile",
-    "loading_text": "Updating...",
-    "profile_updated_success_msg": "Profile updated successfully",
-    "profile_updated_error_msg": "An error occurred during profile update",
+    "update_failed": "అప్‌డేట్ విఫలమైంది",
+    "update_profile_button": "ప్రొఫైల్‌ను అప్‌డేట్ చేయండి",
+    "loading_text": "అప్‌డేట్ చేస్తోంది...",
+    "profile_updated_success_msg": "ప్రొఫైల్ வெற்றవంతంగా అప్‌డేట్ చేయబడింది",
+    "profile_updated_error_msg": "ప్రొఫైల్ అప్‌డేట్ సమయంలో లోపం సంభవించింది",
     "language_added_msg": "భాష ప్రొఫైల్‌కు జోడించబడింది.",
     "language_remove_msg": "భాష తొలగించండి",
-    "add": "Add",
+    "add": "జోడించు",
     "twitter_placeholder": "ట్విట్టర్ URL",
     "linkedIn_placeholder": "లింక్డ్‌ఇన్ URL",
     "save_btn": "సేవ్ చేయండి",
@@ -84,93 +84,93 @@
   },
   "HomePage": {
     "greetings": {
-      "morning": "Good Morning",
-      "afternoon": "Good Afternoon",
-      "evening": "Good Evening",
-      "night": "Good Night"
+      "morning": "శుభోదయం",
+      "afternoon": "శుభ మధ్యాహ్నం",
+      "evening": "శుభ సాయంత్రం",
+      "night": "শুভ రాత్రి"
     },
     "searchBar": {
-      "placeholder": "Check out you Harvest Stock 🌾",
+      "placeholder": "మీ పంట నిల్వలను తనిఖీ చేయండి 🌾",
       "caption": "ఈ యాప్‌లోని సాధనానికి తీసుకువెళ్తుంది. ఇది వెబ్ సెర్చ్ కాదు."
     },
     "weather": {
-      "fetching": "Fetching weather...",
-      "location": "Location",
-      "windSpeed": "km/h",
-      "openMeteo": "Open-Meteo",
-      "imdChip": "IMD",
+      "fetching": "వాతావరణాన్ని పొందుతోంది...",
+      "location": "స్థానం",
+      "windSpeed": "కిమీ/గంట",
+      "openMeteo": "ఓపెన్-మీటియో",
+      "imdChip": "ఐఎండీ",
       "forecast": {
-        "title": "Weather Forecast"
+        "title": "వాతావరణ అంచనా"
       },
       "codes": {
-        "0": "Clear",
-        "1": "Mainly Clear",
-        "2": "Partly Cloudy",
-        "3": "Overcast",
-        "45": "Fog",
-        "48": "Depositing Rime Fog",
-        "51": "Drizzle: Light",
-        "53": "Drizzle: Moderate",
-        "55": "Drizzle: Dense",
-        "56": "Freezing Drizzle: Light",
-        "57": "Freezing Drizzle: Dense",
-        "61": "Rain: Slight",
-        "63": "Rain: Moderate",
-        "65": "Rain: Heavy",
-        "66": "Freezing Rain: Light",
-        "67": "Freezing Rain: Heavy",
-        "71": "Snow fall: Slight",
-        "73": "Snow fall: Moderate",
-        "75": "Snow fall: Heavy",
-        "77": "Snow grains",
-        "80": "Rain showers: Slight",
-        "81": "Rain showers: Moderate",
-        "82": "Rain showers: Violent",
-        "85": "Snow showers: Slight",
-        "86": "Snow showers: Heavy",
-        "95": "Thunderstorm: Slight/Moderate",
-        "96": "Thunderstorm: Hail",
-        "99": "Thunderstorm: Heavy Hail"
+        "0": "ఆకాశం నిర్మలంగా ఉంది",
+        "1": "ఎక్కువగా నిర్మలంగా ఉంది",
+        "2": "పాక్షికంగా మేఘావృతమై ఉంది",
+        "3": "దట్టమైన మేఘాలు",
+        "45": "పొగమంచు",
+        "48": "పొగమంచు కురుస్తోంది",
+        "51": "దునుము వాన: తేలికపాటి",
+        "53": "దునుము వాన: మోస్తరు",
+        "55": "దునుము వాన: కురిసే అవకాశం",
+        "56": "గడ్డకట్టే దునుము వాన: తేలికపాటి",
+        "57": "గడ్డకట్టే దునుము వాన: దట్టమైన",
+        "61": "వర్షం: తేలికపాటి",
+        "63": "వర్షం: మోస్తరు",
+        "65": "వర్షం: భారీ",
+        "66": "గడ్డకట్టే వర్షం: తేలికపాటి",
+        "67": "గడ్డకట్టే వర్షం: భారీ",
+        "71": "హిమపాతం: తేలికపాటి",
+        "73": "హిమపాతం: మోస్తరు",
+        "75": "హిమపాతం: భారీ",
+        "77": "మంచు గింజలు",
+        "80": "జల్లులు: తేలికపాటి",
+        "81": "జల్లులు: మోస్తరు",
+        "82": "జల్లులు: భారీ",
+        "85": "మంచు జల్లులు: తేలికపాటి",
+        "86": "మంచు జల్లులు: భారీ",
+        "95": "ఉరుములతో కూడిన వర్షం: తేలికపాటి/మోస్తరు",
+        "96": "ఉరుములతో కూడిన వర్షం: వడగళ్ళు",
+        "99": "ఉరుములతో కూడిన వర్షం: భారీ వడగళ్ళు"
       }
     },
     "sections": {
-      "farmServices": "Farm Services",
-      "govSchemes": "Government Schemes",
-      "learnMore": "Learn More"
+      "farmServices": "వ్యవసాయ సేవలు",
+      "govSchemes": "ప్రభుత్వ పథకాలు",
+      "learnMore": "మరిన్ని వివరాలు"
     },
     "features": {
-      "cropCare": "Crop Care",
-      "postHarvest": "Post Harvest",
-      "market": "Market",
-      "schemes": "Schemes",
-      "fertilize": "Fertilize",
-      "news": "News",
-      "sprinkler": "Manage Water",
-      "cropSuggestion": "Crop calendar"
+      "cropCare": "పంట సంరక్షణ",
+      "postHarvest": "కోత అనంతర సేవలు",
+      "market": "మార్కెట్",
+      "schemes": "పథకాలు",
+      "fertilize": "ఎరువులు",
+      "news": "వార్తలు",
+      "sprinkler": "నీటి నిర్వహణ",
+      "cropSuggestion": "పంటల క్యాలెండర్"
     },
     "suggestion": {
-      "title": "Want suggestions on which crops to grow?",
-      "btn": "Suggest"
+      "title": "ఏ పంటలు వేయాలో సూచనలు కావాలా?",
+      "btn": "సూచించు"
     },
     "chatbot": {
-      "needHelp": "Ask Nila about weather, schemes, crops, or prices.",
-      "chatButton": "Ask Nila"
+      "needHelp": "వాతావరణం, పథకాలు, పంటలు లేదా ధరల గురించి నీలను అడగండి.",
+      "chatButton": "నీలను అడగండి"
     },
     "branding": {
-      "nilaName": "Nila",
-      "shoshshoName": "Shoshsho",
-      "tagline": "Crafted with ❤️ in Bengaluru, India"
+      "nilaName": "నీలా",
+      "shoshshoName": "షోష్షో",
+      "tagline": "భారతదేశంలోని బెంగళూరులో ❤️ తో రూపొందించబడింది"
     },
     "loading": {
-      "userInfo": "Loading user information..."
+      "userInfo": "ఉపయోగదారు సమాచారాన్ని లోడ్ చేస్తోంది..."
     },
     "errors": {
-      "weatherPermission": "Permission to access location was denied",
-      "weatherFetch": "Could not fetch weather data.",
-      "locationError": "Location error: ",
-      "weatherLocationFetch": "Could not fetch weather/location.",
-      "addVillage": "Add your village in Update Profile.",
-      "openProfile": "Open Update Profile"
+      "weatherPermission": "స్థానాన్ని యాక్సెస్ చేయడానికి అనుమతి నిరాకరించబడింది",
+      "weatherFetch": "వాతావరణ డేటాను పొందలేకపోయింది.",
+      "locationError": "స్థాన లోపం: ",
+      "weatherLocationFetch": "వాతావరణం/స్థానాన్ని పొందలేకపోయింది.",
+      "addVillage": "ప్రొఫైల్ అప్‌డేట్‌లో మీ గ్రామాన్ని జోడించండి.",
+      "openProfile": "ప్రొఫైల్ అప్‌డేట్‌ను తెరవండి"
     },
     "forecast": {
       "rain": "వర్షం",
@@ -178,181 +178,181 @@
     }
   },
   "chatbot": {
-    "headerTitle": "Ask Nila",
-    "initialMessage": "Ask about weather, schemes, crops, or mandi prices.",
-    "loadingMessage": "Hold on, we're taking you there...",
+    "headerTitle": "నీలను అడగండి",
+    "initialMessage": "వాతావరణం, పథకాలు, పంటలు లేదా మార్కెట్ ధరల గురించి అడగండి.",
+    "loadingMessage": "వేచి ఉండండి, మేము మిమ్మల్ని అక్కడికి తీసుకెళ్తున్నాము...",
     "prompts": {
       "schemes": "ఏ ప్రభుత్వ పథకాలు చిన్న రైతుకు సహాయం?",
       "cropCare": "జబ్బుపడిన ఆకును ఎలా చూడాలి?",
       "market": "మండి ధరలు ఎలా చదవాలి?"
     },
     "options": {
-      "governmentSchemes": "Check Government Schemes",
-      "cropCare": "Crop Care & Disease Detection",
-      "accessMarket": "Access Market",
-      "settings": "Go to Settings",
-      "viewProfile": "View My Profile",
-      "updateProfile": "Update My Profile"
+      "governmentSchemes": "ప్రభుత్వ పథకాలను తనిఖీ చేయండి",
+      "cropCare": "పంట సంరక్షణ & వ్యాధి గుర్ತಿంపు",
+      "accessMarket": "మార్కెట్‌ను యాక్సెస్ చేయండి",
+      "settings": "సెట్టింగ్‌లకు వెళ్లండి",
+      "viewProfile": "నా ప్రొఫైల్‌ను వీక్షించండి",
+      "updateProfile": "నా ప్రొఫైల్‌ను అప్‌డేట్ చేయండి"
     }
   },
   "profile": {
-    "title": "Profile",
-    "description": "Your profile details are displayed below.",
+    "title": "ప్రొఫైల్",
+    "description": "మీ ప్రొఫైల్ వివరాలు క్రింద చూపబడ్డాయి.",
     "fields": {
-      "username": "Username",
-      "role": "Role",
-      "gender": "Gender",
-      "bio": "Bio",
-      "address": "Address",
-      "city": "City",
-      "state": "State",
-      "country": "Country",
-      "pincode": "Pincode",
-      "facebookUrl": "Facebook URL",
-      "instagramUrl": "Instagram URL",
-      "governmentIdName": "Government ID Name",
-      "governmentIdValue": "Government ID Value",
-      "email": "Email",
-      "phoneNumber": "Phone Number",
-      "verificationStatus": "Verification Status",
-      "languagesSpoken": "Languages Spoken",
-      "createdAt": "Created At",
-      "updatedAt": "Updated At"
+      "username": "వినియోగదారు పేరు",
+      "role": "పాత్ర",
+      "gender": "లింగం",
+      "bio": "బయో",
+      "address": "చిరునామా",
+      "city": "నగరం",
+      "state": "రాష్ట్రం",
+      "country": "దేశం",
+      "pincode": "పిన్‌కోడ్",
+      "facebookUrl": "ఫేస్‌బుక్ URL",
+      "instagramUrl": "ఇన్‌స్టాగ్రామ్ URL",
+      "governmentIdName": "ప్రభుత్వ ఐడి పేరు",
+      "governmentIdValue": "ప్రభుత్వ ఐడి విలువ",
+      "email": "ఇమెయిల్",
+      "phoneNumber": "ఫోన్ నంబర్",
+      "verificationStatus": "ధృవీకరణ స్థితి",
+      "languagesSpoken": "మాట్లాడే భాషలు",
+      "createdAt": "సృష్టించబడిన తేదీ",
+      "updatedAt": "అప్‌డేట్ చేయబడిన తేదీ"
     },
     "status": {
-      "verified": "Verified",
-      "notVerified": "Not Verified",
+      "verified": "ధృవీకరించబడింది",
+      "notVerified": "ధృవీకరించబడలేదు",
       "notAvailable": "N/A"
     }
   },
   "postHarvest": {
-    "title": "Post Harvest",
-    "description": "Enter crop details to get post-harvest instructions for your region.",
+    "title": "కోత అనంతర సేవలు",
+    "description": "మీ ప్రాంతం కోసం కోత అనంతర సూచనలను పొందడానికి పంట వివరాలను నమోదు చేయండి.",
     "fields": {
-      "crop": "Crop (e.g., Wheat)",
-      "harvestDate": "Harvest Date (YYYY-MM-DD)",
-      "region": "Region (e.g., Maharashtra)",
-      "dob": "Date of Birth (YYYY-MM-DD)"
+      "crop": "పంట (ఉదా., గోధుమ)",
+      "harvestDate": "కోత తేదీ (YYYY-MM-DD)",
+      "region": "ప్రాంతం (ఉదా., మహారాష్ట్ర)",
+      "dob": "పుట్టిన తేది (YYYY-MM-DD)"
     },
     "buttons": {
-      "getInstructions": "Get Instructions",
-      "loading": "Loading..."
+      "getInstructions": "సూచనలను పొందండి",
+      "loading": "లోడ్ అవుతోంది..."
     },
     "results": {
-      "success": "Success",
-      "successMessage": "Instructions retrieved successfully",
-      "error": "Error",
-      "noInstructions": "No instructions received",
-      "errorOccurred": "An error occurred"
+      "success": " విజయవంతమైంది",
+      "successMessage": "సూచనలు విజయవంతంగా పొందబడ్డాయి",
+      "error": "లోపం",
+      "noInstructions": "ఎటువంటి సూచనలు అందలేదు",
+      "errorOccurred": "ఒక లోపం సంభవించింది"
     },
     "sections": {
-      "postHarvestPlan": "Post-Harvest Plan",
-      "weatherForecast": "Weather Forecast"
+      "postHarvestPlan": "కోత తర్వాత ప్రణాళిక",
+      "weatherForecast": "వాతావరణ అంచనా"
     },
     "weather": {
       "temperature": "°C",
       "humidity": "%",
-      "precipitation": "mm",
-      "windSpeed": "km/h"
+      "precipitation": "మి.మీ.",
+      "windSpeed": "కిమీ/గంట"
     },
-    "disclaimer": "Weather plus advice, not a sensor."
+    "disclaimer": "వాతావరణం ఆధారిత సలహా మాత్రమే, సెన్సార్ కాదు."
   },
   "schemes": {
-    "header": "Schemes",
-    "botGreeting": "Hello! Ask me about government schemes for farmers.",
-    "inputPlaceholder": "Ask about a scheme...",
-    "send": "Send",
+    "header": "పథకాలు",
+    "botGreeting": "నమస్కారం! రైతుల కోసం ప్రభుత్వ పథకాల గురించి నన్ను అడగండి.",
+    "inputPlaceholder": "ఒక పథకం గురించి అడగండి...",
+    "send": "పంపు",
     "error": {
-      "network": "Network error. Please try again.",
-      "noData": "Sorry, I could not find any information."
+      "network": "నెట్‌వర్క్ లోపం. దయచేసి మళ్లీ ప్రయత్నించండి.",
+      "noData": "క్షమించండి, నాకు ఎటువంటి సమాచారం దొరకలేదు."
     },
-    "openMyscheme": "Open myScheme.gov.in",
-    "sourceLabel": "Source",
-    "noSchemes": "No matching schemes. You can search on myScheme."
+    "openMyscheme": "myScheme.gov.inని తెరవండి",
+    "sourceLabel": "మూలం",
+    "noSchemes": "సరిపోలే పథకాలు ఏవీ లేవు. మీరు mySchemeలో వెతకవచ్చు."
   },
   "cropCare": {
-    "header": "Crop Care",
-    "uploadImage": "Upload Image",
-    "changeImage": "Change Image",
-    "takePhoto": "Take Photo",
-    "analyzing": "Analyzing plant image...",
-    "unknownPlant": "Unknown Plant",
-    "noDisease": "No Disease Detected",
+    "header": "పంట సంరక్షణ",
+    "uploadImage": "ఫోటోను అప్‌లోడ్ చేయండి",
+    "changeImage": "ఫోటోను మార్చండి",
+    "takePhoto": "ఫోటో తీయండి",
+    "analyzing": "మొక్క చిత్రాన్ని పరిశీలిస్తోంది...",
+    "unknownPlant": "గుర్తించలేని మొక్క",
+    "noDisease": "తెగులు ఏదీ కనుగొనబడలేదు",
     "treatment": {
-      "required": "Treatment Required",
-      "type": "Disease Type: {{type}}",
-      "procedure": "Treatment Procedure"
+      "required": "చికిత్స అవసరం",
+      "type": "తెగులు రకం: {{type}}",
+      "procedure": "చికిత్స విధానం"
     },
     "health": {
-      "plantHealth": "Plant Health:",
-      "leafHealth": "Leaf Health:",
+      "plantHealth": "మొక్క ఆరోగ్యం:",
+      "leafHealth": "ఆకు ఆరోగ్యం:",
       "statuses": {
-        "healthy": "Healthy",
-        "mildlyAffected": "Mildly Affected",
-        "severelyAffected": "Severely Affected",
-        "dead": "Dead"
+        "healthy": "ఆరోగ్యకరమైనది",
+        "mildlyAffected": "స్వల్పంగా ప్రభావితమైంది",
+        "severelyAffected": "తీవ్రంగా ప్రభావితమైంది",
+        "dead": "చనిపోయింది"
       }
     },
-    "symptoms": "Symptoms",
+    "symptoms": "లక్షణాలు",
     "errors": {
-      "imagePicker": "Image picker error: {{message}}",
-      "failedImagePicker": "Failed to open image picker",
-      "camera": "Camera error: {{message}}",
-      "failedCamera": "Failed to open camera",
-      "invalidResponse": "Invalid response from server",
-      "serverError": "Server error: {{status}}. {{message}}",
-      "noResponse": "No response from server. Please check your connection.",
-      "requestError": "Request error: {{message}}"
+      "imagePicker": "చిత్ర ఎంపిక లోపం: {{message}}",
+      "failedImagePicker": "చిత్ర ఎంపికను తెరవడం విఫలమైంది",
+      "camera": "కెమెరా లోపం: {{message}}",
+      "failedCamera": "కెమెరాను తెరవడం విఫలమైంది",
+      "invalidResponse": "సర్వర్ నుండి చెల్లని ప్రతిస్పందన",
+      "serverError": "సర్వర్ లోపం: {{status}}. {{message}}",
+      "noResponse": "సర్వర్ నుండి ప్రతిస్పందన లేదు. దయచేసి మీ కనెక్షన్‌ని తనిఖీ చేయండి.",
+      "requestError": "అభ్యర్థన లోపం: {{message}}"
     }
   },
   "news": {
-    "header": "Agriculture News",
-    "search": "Search news...",
-    "category": "Category",
-    "selectCategory": "Select category",
-    "state": "State",
-    "selectState": "Select state",
-    "searchState": "Search state",
-    "retry": "Try Again",
-    "noResults": "No news found",
+    "header": "వ్యవసాయ వార్తలు",
+    "search": "వార్తల కోసం వెతకండి...",
+    "category": "వర్గం",
+    "selectCategory": "వర్గాన్ని ఎంచుకోండి",
+    "state": "రాష్ట్రం",
+    "selectState": "రాష్ట్రాన్ని ఎంచుకోండి",
+    "searchState": "రాష్ట్రం కోసం వెతకండి",
+    "retry": "మళ్లీ ప్రయత్నించండి",
+    "noResults": "వార్తలు ఏవీ కనుగొనబడలేదు",
     "errors": {
-      "fetchError": "Failed to load news",
-      "noResults": "No news matching your criteria"
+      "fetchError": "వార్తలను లోడ్ చేయడం విఫలమైంది",
+      "noResults": "మీ ప్రమాణాలకు సరిపోయే వార్తలు ఏవీ లేవు"
     },
     "categories": {
-      "all": "All Categories",
-      "crops": "Crops",
-      "weather": "Weather",
-      "market": "Market",
-      "technology": "Technology",
-      "government": "Government"
+      "all": "అన్ని వర్గాలు",
+      "crops": "పంటలు",
+      "weather": "వాతావరణం",
+      "market": "మార్కెట్",
+      "technology": "సాంకేతికత",
+      "government": "ప్రభుత్వం"
     },
     "states": {
-      "all": "All States",
-      "andhraPradesh": "Andhra Pradesh",
-      "punjab": "Punjab",
-      "haryana": "Haryana",
-      "maharashtra": "Maharashtra",
-      "karnataka": "Karnataka",
-      "madhyaPradesh": "Madhya Pradesh",
-      "gujarat": "Gujarat",
-      "rajasthan": "Rajasthan",
-      "uttarPradesh": "Uttar Pradesh",
-      "tamilNadu": "Tamil Nadu",
-      "westBengal": "West Bengal",
-      "bihar": "Bihar",
-      "telangana": "Telangana"
+      "all": "అన్ని రాష్ట్రాలు",
+      "andhraPradesh": "ఆంధ్రప్రదేశ్",
+      "punjab": "పంజాబ్",
+      "haryana": "హర్యానా",
+      "maharashtra": "మహారాష్ట్ర",
+      "karnataka": "కర్ణాటక",
+      "madhyaPradesh": "మధ్యప్రదేశ్",
+      "gujarat": "గుజరాత్",
+      "rajasthan": "రాజస్థాన్",
+      "uttarPradesh": "ఉత్తరప్రదేశ్",
+      "tamilNadu": "తమిళనాడు",
+      "westBengal": "పశ్చిమ బెంగాల్",
+      "bihar": "బీహార్",
+      "telangana": "తెలంగాణ"
     }
   },
   "navigation": {
-    "home": "Home",
+    "home": "హోమ్",
     "scheme": "Scheme",
-    "cropCare": "Crop Care",
-    "market": "Market",
-    "news": "News"
+    "cropCare": "పంట సంరక్షణ",
+    "market": "మార్కెట్",
+    "news": "వార్తలు"
   },
   "offlineBanner": {
-    "text": "You're offline"
+    "text": "మీరు ఆఫ్‌లైన్‌లో ఉన్నారు"
   },
   "notifications": {
     "header": "सूचनाएँ",
@@ -362,260 +362,260 @@
     "emptyBody": "गाँव प्रोफ़ाइल पर होने के बाद मौसम चेतावनियाँ यहाँ आएंगी।"
   },
   "fertilizer": {
-    "header": "Fertilizer Recommendation",
-    "description": "Enter crop and soil details to get tailored fertilizer recommendations.",
+    "header": "ఎరువుల సిఫార్సు",
+    "description": "తగిన ఎరువుల సిఫార్సులను పొందడానికి పంట మరియు నేల వివరాలను నమోదు చేయండి.",
     "inputs": {
-      "cropName": "Crop Name (e.g., Jwari)",
-      "soilPh": "Soil pH (e.g., 6.5)",
-      "soilNitrogen": "Soil Nitrogen (%)",
-      "carbon": "Carbon (%)",
-      "carbonStock": "Carbon Stock (Mg/ha)",
-      "soilClay": "Soil Clay (%)"
+      "cropName": "పంట పేరు (ఉదా., జొన్న)",
+      "soilPh": "నేల pH (ఉదా., 6.5)",
+      "soilNitrogen": "నేల నత్రజని (%)",
+      "carbon": "కార్బన్ (%)",
+      "carbonStock": "కార్బన్ స్టాక్ (Mg/ha)",
+      "soilClay": "నేల బంకమట్టి (%)"
     },
     "button": {
-      "getRecommendations": "Get Recommendations",
-      "loading": "Loading..."
+      "getRecommendations": "సిఫార్సులను పొందండి",
+      "loading": "లోడ్ అవుతోంది..."
     },
     "results": {
-      "fertilizerRecommendations": "Fertilizer Recommendations",
-      "weatherConditions": "Weather Conditions",
-      "currentWeather": "Current Weather",
-      "summaryTable": "Summary Table"
+      "fertilizerRecommendations": "ఎరువుల సిఫార్సులు",
+      "weatherConditions": "వాతావరణ పరిస్థితులు",
+      "currentWeather": "ప్రస్తుత వాతావరణం",
+      "summaryTable": "సారాంశ పట్టిక"
     },
     "errors": {
-      "fillAllFields": "Please fill all fields",
-      "invalidInput": "Invalid Input",
-      "mustBeValidNumber": "must be a valid positive number",
-      "noRecommendations": "No fertilizer recommendations available",
-      "anErrorOccurred": "An error occurred"
+      "fillAllFields": "దయచేసి అన్ని ఖాళీలను పూరించండి",
+      "invalidInput": "చెల్లని ఇన్‌పుట్",
+      "mustBeValidNumber": "చెల్లుబాటు అయ్యే ధనాత్మక సంఖ్య అయి ఉండాలి",
+      "noRecommendations": "ఎరువుల సిఫార్సులు అందుబాటులో లేవు",
+      "anErrorOccurred": "ఒక లోపం సంభవించింది"
     },
     "success": {
-      "recommendationsGenerated": "Fertilizer recommendations generated successfully"
+      "recommendationsGenerated": "ఎరువుల సిఫార్సులు విజయవంతంగా రూపొందించబడ్డాయి"
     },
     "sections": {
-      "soilAnalysis": "Soil Analysis Interpretation",
-      "recommendedFertilizer": "Recommended Fertilizer Types & Ratios",
-      "applicationRates": "Application Rates & Units",
-      "timingMethod": "Timing & Method",
+      "soilAnalysis": "నేల విశ్లేషణ వివరణ",
+      "recommendedFertilizer": "సిఫార్సు చేయబడిన ఎరువుల రకాలు & నిష్పత్తులు",
+      "applicationRates": "వేసే మోతాదులు & యూనిట్లు",
+      "timingMethod": "సమయం & పద్ధతి",
       "localContext": "Local Context & Cost Considerations",
-      "environmentalSafety": "Environmental & Safety Precautions",
-      "additionalAmendments": "Additional Soil Amendments",
-      "expectedOutcomes": "Expected Outcomes"
+      "environmentalSafety": "పర్వతారణ & భద్రతా జాగ్రత్తలు",
+      "additionalAmendments": "అదనపు నేల సవరణలు",
+      "expectedOutcomes": "ఆశించిన ఫలితాలు"
     },
-    "soilSource": "Soil source",
-    "soilCardHelp": "Optional. Copy numbers from your Soil Health Card.",
-    "soilCardLink": "Open soilhealth.dac.gov.in"
+    "soilSource": "నేల మూలం",
+    "soilCardHelp": "ఐచ్ఛికం. మీ నేల ఆరోగ్య కార్డ్ నుండి సంఖ్యలను కాపీ చేయండి.",
+    "soilCardLink": "soilhealth.dac.gov.inని తెరవండి"
   },
   "cropSuggestion": {
-    "header": "Crop Suggestion",
+    "header": "పంట సూచన",
     "description": "Enter your location and land size to get personalized crop recommendations for the current season.",
     "calendarDescription": "Enter a crop name to generate a detailed crop calendar plan.",
     "inputs": {
-      "city": "City",
-      "state": "State",
-      "landAcres": "Land Size (Acres)",
-      "cropName": "Crop Name"
+      "city": "నగరం",
+      "state": "రాష్ట్రం",
+      "landAcres": "భూమి విస్తీర్ణం (ఎకరాలు)",
+      "cropName": "పంట పేరు"
     },
     "button": {
-      "getRecommendations": "Get Crop Recommendations",
-      "generateCalendar": "Generate Crop Calendar",
-      "loading": "Loading..."
+      "getRecommendations": "పంట సిఫార్సులను పొందండి",
+      "generateCalendar": "పంట క్యాలెండర్‌ను రూపొందించండి",
+      "loading": "లోడ్ అవుతోంది..."
     },
     "errors": {
-      "invalidInput": "Invalid Input",
-      "fillAllFields": "Please fill all fields.",
-      "landAcresInvalid": "Land acres must be a valid positive number.",
-      "noRecommendations": "No crop recommendations available.",
-      "noCalendarData": "No calendar data available for the selected crop.",
-      "enterCropName": "Please enter a crop name.",
-      "anErrorOccurred": "An error occurred. Please try again."
+      "invalidInput": "చెల్లని ఇన్‌పుట్",
+      "fillAllFields": "దయచేసి అన్ని ఖాళీలను పూరించండి.",
+      "landAcresInvalid": "భూమి ఎకరాలు చెల్లుబాటు అయ్యే ధనాత్మక సంఖ్య అయి ఉండాలి.",
+      "noRecommendations": "పంట సిఫార్సులు అందుబాటులో లేవు.",
+      "noCalendarData": "ఎంచుకున్న పంటకు క్యాలెండర్ డేటా అందుబాటులో లేదు.",
+      "enterCropName": "దయచేసి పంట పేరును నమోదు చేయండి.",
+      "anErrorOccurred": "ఒక లోపం సంభవించింది. దయచేసి మళ్లీ ప్రయత్నించండి."
     },
     "success": {
-      "recommendationsGenerated": "Fertilizer recommendations generated successfully",
-      "calendarGenerated": "Crop calendar generated successfully"
+      "recommendationsGenerated": "ఎరువుల సిఫార్సులు విజయవంతంగా రూపొందించబడ్డాయి",
+      "calendarGenerated": "పంట క్యాలెండర్ విజయవంతంగా రూపొందించబడింది"
     },
     "results": {
-      "cropRecommendations": "Crop Recommendations",
-      "reason": "Reason for Recommendations",
-      "recommendations": "Recommended Crops",
-      "regionSeason": "Region and Season",
-      "region": "Region",
-      "season": "Season",
-      "weatherConditions": "Weather Conditions",
-      "weatherPlaceholder": "Weather Information",
-      "noWeatherData": "Weather data not available.",
-      "calendarFor": "Crop Calendar for {{crop}}",
-      "duration": "Duration",
-      "weeks": "Weeks",
-      "weatherSummary": "Weather Summary",
-      "week": "Week",
+      "cropRecommendations": "పంట సిఫార్సులు",
+      "reason": "సిఫార్సులకు కారణం",
+      "recommendations": "సిఫార్సు చేయబడిన పంటలు",
+      "regionSeason": "ప్రాంతం మరియు సీజన్",
+      "region": "ప్రాంతం",
+      "season": "సీజన్",
+      "weatherConditions": "వాతావరణ పరిస్థితులు",
+      "weatherPlaceholder": "వాతావరణ సమాచారం",
+      "noWeatherData": "వాతావరణ సమాచారం అందుబాటులో లేదు.",
+      "calendarFor": "{{crop}} కోసం పంట క్యాలెండర్",
+      "duration": "వ్యవధి",
+      "weeks": "వారాలు",
+      "weatherSummary": "వాతావరణ సారాంశం",
+      "week": "వారం",
       "table": {
-        "crop": "Crop",
-        "totalYield": "Total Yield",
-        "yieldPerAcre": "Yield per Acre",
-        "risk": "Risk",
-        "action": "Action"
+        "crop": "పంట",
+        "totalYield": "మొత్తం దిగుబడి",
+        "yieldPerAcre": "ఎకరానికి దిగుబడి",
+        "risk": "ప్రమాదం",
+        "action": "చర్య"
       },
-      "seasonWindows": "Season windows",
-      "nationalTypical": "National typical, local KVK may differ",
-      "landSize": "Land size",
-      "acres": "acres",
-      "sowMonths": "Sow",
-      "harvestMonths": "Harvest"
+      "seasonWindows": "సీజನ್ కాలం",
+      "nationalTypical": "జాతీయ సగటు, స్థానిక KVK మారవచ్చు",
+      "landSize": "భూమి పరిమాణం",
+      "acres": "ఎకరాలు",
+      "sowMonths": "విత్తే నెలలు",
+      "harvestMonths": "కోత కోసే నెలలు"
     },
     "tabs": {
-      "suggest": "Suggest Crops",
-      "calendar": "Crop Calendar"
+      "suggest": "పంటలను సూచించండి",
+      "calendar": "పంట క్యాలెండర్"
     }
   },
   "documents": {
-    "header": "Documents",
+    "header": "పత్రాలు",
     "tabs": {
-      "myDocs": "MyDocs",
-      "translate": "Translate"
+      "myDocs": "నా పత్రాలు",
+      "translate": "అనువదించు"
     },
     "upload": {
-      "description": "Upload your documents here.",
-      "noFileSelected": "No file selected",
-      "uploadButton": "Upload",
-      "loading": "Loading.."
+      "description": "మీ పత్రాలను ఇక్కడ అప్‌లోడ్ చేయండి.",
+      "noFileSelected": "ఫైల్ ఏదీ ఎంచుకోలేదు",
+      "uploadButton": "అప్‌లోడ్ చేయి",
+      "loading": "లోడ్ అవుతోంది.."
     },
     "previousDocs": {
-      "title": "'s Previous Documents"
+      "title": "మునుపటి పత్రాలు"
     },
     "translate": {
-      "title": "Translate Document",
-      "description": "Choose a document to translate.",
-      "button": "Translate",
-      "translating": "Translating..",
-      "noFileSelected": "No file selected",
-      "translatedDocument": "Translated Document"
+      "title": "పత్రాన్ని అనువదించండి",
+      "description": "అనువదించడానికి ఒక పత్రాన్ని ఎంచుకోండి.",
+      "button": "అనువదించు",
+      "translating": "అనువదిస్తోంది..",
+      "noFileSelected": "ఫైల్ ఏదీ ఎంచుకోలేదు",
+      "translatedDocument": "అనువదించబడిన పత్రம்"
     },
     "alerts": {
       "invalidFile": {
-        "title": "Invalid File",
-        "message": "Only PDF files are allowed."
+        "title": "చెల్లని ఫైల్",
+        "message": "PDF ఫైళ్లు మాత్రమే అనుమతించబడతాయి."
       },
       "docNotSelected": {
-        "title": "Document not selected",
-        "message": "Please select a document first"
+        "title": "పత్రం ఎంచుకోలేదు",
+        "message": "దయచేసి ముందుగా ఒక పత్రాన్ని ఎంచుకోండి"
       },
       "uploadSuccess": {
-        "title": "Document uploaded",
-        "message": "Document has been uploaded successfully"
+        "title": "పత్రం అప్‌లోడ్ చేయబడింది",
+        "message": "పత్రం విజయవంతంగా అప్‌లోడ్ చేయబడింది"
       },
       "uploadFailed": {
-        "title": "Document uploading failed",
-        "message": "Failed to upload document"
+        "title": "పత్రం అప్‌లోడ్ విఫలమైంది",
+        "message": "పత్రం అప్‌లోడ్ చేయడం విఫలమైంది"
       },
       "viewFailed": {
-        "title": "View Failed",
-        "message": "Unable to open document"
+        "title": "చూడటం విఫలమైంది",
+        "message": "పత్రాన్ని తెరవడం సాధ్యపడలేదు"
       },
       "fileFormatFailed": {
-        "title": "File format failed",
-        "message": "Only PDF document is allowed"
+        "title": "ఫైల్ ఫార్మాట్ విఫలమైంది",
+        "message": "PDF పత్రం మాత్రమే అనుమతించబడుతుంది"
       },
       "translateNotSelected": {
-        "title": "Document not selected",
-        "message": "Please select a document to translate"
+        "title": "పత్రం ఎంచుకోలేదు",
+        "message": "దయచేసి అనువదించడానికి పత్రాన్ని ఎంచుకోండి"
       },
       "translateSuccess": {
-        "title": "Translation Successful",
-        "message": "Document has been translated"
+        "title": "అనువాదం విజయవంతమైంది",
+        "message": "పత్రం అనువదించబడింది"
       },
       "translateFailed": {
-        "title": "Translation Failed",
-        "message": "Unable to translate document"
+        "title": "అనువాదం విఫలమైంది",
+        "message": "పత్రాన్ని అనువదించడం సాధ్యపడలేదు"
       }
     }
   },
-  "voice": "Tap here to listen to the information.",
+  "voice": "సమాచారాన్ని వినడానికి ఇక్కడ నొక్కండి.",
   "waterManagement": {
-    "title": "Water Management",
-    "description": "Plan your irrigation schedule based on crop type, field size, and irrigation method for efficient water use.",
+    "title": "నీటి నిర్వహణ",
+    "description": "సమర్థవంతమైన నీటి వినియోగం కోసం పంట రకం, పొలం పరిమాణం మరియు నీటిపారుదల పద్ధతి ఆధారంగా మీ నీటిపారుదల షెడ్యూల్‌ను ప్లాన్ చేయండి.",
     "fields": {
-      "crop": "Crop Name",
-      "fieldSize": "Field Size (Acres)",
-      "irrigationMethod": "Select Irrigation Method"
+      "crop": "పంట పేరు",
+      "fieldSize": "పొలం పరిమాణం (ఎకరాలు)",
+      "irrigationMethod": "నీటిపారుదల పద్ధతిని ఎంచుకోండి"
     },
     "buttons": {
-      "loading": "Loading...",
-      "getPlan": "Get Irrigation Plan"
+      "loading": "లోడ్ అవుతోంది...",
+      "getPlan": "నీటిపారుదల ప్రణాళికను పొందండి"
     },
     "results": {
-      "error": "Error",
-      "noInstructions": "Please fill all fields to get the irrigation plan.",
-      "success": "Success",
-      "successMessage": "Irrigation plan generated successfully.",
-      "errorOccurred": "An error occurred while fetching the plan.",
-      "totalWater": "Total Water"
+      "error": "లోపం",
+      "noInstructions": "నీటిపారుదల ప్రణాళికను పొందడానికి దయచేసి అన్ని ఫీల్డ్‌లను పూరించండి.",
+      "success": " విజయవంతమైంది",
+      "successMessage": "నీటిపారుదల ప్రణాళిక విజయవంతంగా రూపొందించబడింది.",
+      "errorOccurred": "ప్రణాళికను పొందుతున్నప్పుడు లోపం సంభవించింది.",
+      "totalWater": "మొత్తం నీరు"
     },
     "sections": {
-      "irrigationSchedule": "Irrigation Schedule",
-      "waterSavingTips": "Water-Saving Tips"
+      "irrigationSchedule": "నీటిపారుదల షెడ్యూల్",
+      "waterSavingTips": "నీటి పొదుపు చిట్కాలు"
     },
-    "disclaimer": "Weather plus advice, not a sensor."
+    "disclaimer": "వాతావరణం ఆధారిత సలహా మాత్రమే, సెన్సార్ కాదు."
   },
   "marketPrices": {
-    "title": "Market Prices",
-    "description": "View the latest market prices for agricultural commodities across India.",
+    "title": "మార్కెట్ ధరలు",
+    "description": "భారతదేశం అంతటా వ్యవసాయ వస్తువుల తాజా మార్కెట్ ధరలను చూడండి.",
     "filters": {
-      "allStates": "All States",
-      "allDistricts": "All Districts",
-      "allCommodities": "All Commodities",
-      "state": "State",
-      "district": "District",
-      "commodity": "Commodity",
-      "selectState": "Select state",
-      "selectDistrict": "Select district",
-      "selectCommodity": "Select commodity",
-      "search": "Search..."
+      "allStates": "అన్ని రాష్ట్రాలు",
+      "allDistricts": "అన్ని జిల్లాలు",
+      "allCommodities": "అన్ని వస్తువులు",
+      "state": "రాష్ట్రం",
+      "district": "జిల్లా",
+      "commodity": "వస్తువు",
+      "selectState": "రాష్ట్రాన్ని ఎంచుకోండి",
+      "selectDistrict": "జిల్లాను ఎంచుకోండి",
+      "selectCommodity": "వస్తువును ఎంచుకోండి",
+      "search": "శోధించండి..."
     },
     "fields": {
-      "commodity": "Commodity",
-      "lastUpdated": "Last Updated",
-      "currentPrice": "Current Price",
-      "minPrice": "Min Price",
-      "modalPrice": "Modal Price",
-      "maxPrice": "Max Price",
-      "priceTrend": "Price Trend",
-      "aiAnalysis": "AI Market Analysis",
-      "tips": "Tips",
-      "liveComment": "Comment on these live rows only"
+      "commodity": "వస్తువు",
+      "lastUpdated": "చివరిసారి నవీకరించబడింది",
+      "currentPrice": "ప్రస్తుత ధర",
+      "minPrice": "కనిష్ట ధర",
+      "modalPrice": "మోడల్ ధర",
+      "maxPrice": "గరిష్ట ధర",
+      "priceTrend": "ధర ట్రెండ్",
+      "aiAnalysis": "AI మార్కెట్ విశ్లేషణ",
+      "tips": "చిట్కాలు",
+      "liveComment": "ఈ లైవ్ వరుసలపై మాత్రమే వ్యాఖ్యానించండి"
     },
     "status": {
       "notAvailable": "N/A",
-      "noData": "No data available",
-      "updatedOn": "Updated on",
-      "commodity": "Commodity",
-      "loading": "Loading market data...",
-      "aiLoading": "Generating AI analysis...",
-      "noChartData": "No price trend data available"
+      "noData": "డేటా అందుబాటులో లేదు",
+      "updatedOn": "నవీకరించబడిన తేదీ",
+      "commodity": "వస్తువు",
+      "loading": "మార్కెట్ డేటాను లోడ్ చేస్తోంది...",
+      "aiLoading": "AI విశ్లేషణను సృష్టిస్తోంది...",
+      "noChartData": "ధర ట్రెండ్ డేటా అందుబాటులో లేదు"
     },
     "errors": {
-      "title": "Error",
-      "message": "Failed to fetch market data. Please try again later.",
-      "fetchFailed": "Failed to fetch data",
-      "noData": "No data available for the selected filters.",
-      "tryChangingFilters": "Try changing your filter options.",
-      "aiNotAvailable": "AI analysis not available at this moment.",
-      "aiFailed": "Unable to generate AI analysis"
+      "title": "లోపం",
+      "message": "మార్కెట్ డేటాను పొందడం విఫలమైంది. దయచేసి తర్వాత మళ్లీ ప్రయత్నించండి.",
+      "fetchFailed": "డేటాను పొందడం విఫలమైంది",
+      "noData": "ఎంచుకున్న ఫిల్టర్‌ల కోసం డేటా అందుబాటులో లేదు.",
+      "tryChangingFilters": "మీ ఫిల్టర్ ఎంపికలను మార్చడానికి ప్రయత్నించండి.",
+      "aiNotAvailable": "ప్రస్తుతానికి AI విశ్లేషణ అందుబాటులో లేదు.",
+      "aiFailed": "AI విశ్లేషణను రూపొందించడం సాధ్యపడలేదు"
     },
     "actions": {
-      "retry": "Retry",
-      "previous": "Prev",
-      "next": "Next"
+      "retry": "మళ్లీ ప్రయత్నించు",
+      "previous": "మునుపటి",
+      "next": "తదుపరి"
     },
     "pagination": {
-      "page": "Page",
-      "of": "of"
+      "page": "పేజీ",
+      "of": "లో"
     },
     "tips": {
-      "comparePrices": "Compare prices across different markets for better deals",
-      "transportCosts": "Check transportation costs before deciding where to sell",
-      "storageOptions": "Consider storage options if current prices are unfavorable",
-      "weatherForecasts": "Stay updated with weather forecasts as they affect prices"
+      "comparePrices": "మెరుగైన ఒప్పొందాల కోసం వివిధ మార్కెట్లలో ధరలను సరిపోల్చండి",
+      "transportCosts": "ఎక్కడ విక్రయించాలో నిర్ణయించే ముందు రవాణా ఖర్చులను తనిఖీ చేయండి",
+      "storageOptions": "ప్రస్తుত ధరలు అనుకూలంగా లేకపోతే నిల్వ ఎంపికలను పరిగణించండి",
+      "weatherForecasts": "ధరలను ప్రభావితం చేసే వాతావరణ అంచనాలతో అప్‌డేట్‌గా ఉండండి"
     }
   },
   "logistics": {
@@ -733,7 +733,7 @@
     "unavailable": "जानकारी उपलब्ध नहीं है",
     "emptyTitle": "केवल जीवित पंक्तियाँ",
     "emptyBody": "जानकारी उसी फसल और राज्य की मंडी पंक्तियों से बनती है।",
-    "liveComment": "Comment on these live rows only"
+    "liveComment": "ఈ లైవ్ వరుసలపై మాత్రమే వ్యాఖ్యానించండి"
   },
   "header": {
     "back": "వెనక్కి"
@@ -873,7 +873,31 @@
       "promptPriceTitle": "మండి ధర ఎంత?",
       "promptPriceDesc": "పంట మరియు మార్కెట్‌ను ఎంచుకోండి",
       "promptSchemeTitle": "నేను ఏ పథకాలకు దరఖాస్తు చేసుకోవచ్చు?",
-      "promptSchemeDesc": "మీ రాష్ట్రం మరియు పొలం వివరాలను ఉపయోగించండి"
+      "promptSchemeDesc": "మీ రాష్ట్రం మరియు పొలం వివరాలను ఉపయోగించండి",
+      "useAppLanguage": "యాప్ భాషను ఉపయోగించండి",
+      "answerLanguage": "సమాధానం భాష",
+      "mixedHint": "మీరు భాషలను కలపవచ్చు. పంపే ముందు పదాలను సమీక్షించండి.",
+      "backgroundStopped": "యాప్ బ్యాక్‌గ్రౌండ్‌లో ఉన్నప్పుడు రికార్డింగ్ ఆగిపోయింది. మళ్లీ ప్రయత్నించండి లేదా టైప్ చేయండి.",
+      "connectionNeeded": "వాయిస్‌కి కనెక్షన్ అవసరం. మీ ప్రశ్నను ఇప్పుడే టైప్ చేసి తర్వాత పంపండి.",
+      "startingMic": "మైక్రోఫోన్ ప్రారంభమవుతోంది…",
+      "transcribing": "ట్రాన్స్‌క్రిప్ట్ చేస్తోంది…",
+      "noSpeech": "మాట్లాడింది వినిపించలేదు. మళ్లీ ప్రయత్నించండి లేదా మీ ప్రశ్నను టైప్ చేయండి.",
+      "retrySeconds": "{{seconds}} సెకన్లలో మళ్లీ ప్రయత్నించండి.",
+      "sending": "ప్రశ్న పంపుతోంది…",
+      "emptyAnswer": "నీలాకు సమాధానం అందలేదు. మీరు మళ్లీ ప్రయత్నించవచ్చు.",
+      "feedMarket": "మార్కెట్ ధరలు",
+      "feedWeather": "వాతావరణం",
+      "unavailableFeeds": "అందుబాటులో లేని ఫీడ్‌లు: {{feeds}}.",
+      "followUp": {
+        "crop": "ఈ పంట కోసం నేను తదుపరి ఏమి తనిఖీ చేయాలి?",
+        "document": "డాక్యుమెంట్‌ను నేను సరిగ్గా అర్థం చేసుకున్నానో లేదో ఎలా తనిఖీ చేయాలి?",
+        "market": "ఈ నివేదించబడిన మార్కెట్ ధరలు నాకు ఏమి చెబుతున్నాయి?",
+        "scheme": "అర్హతను ఎలా ధృవీకరించాలి మరియు ఎక్కడ దరఖాస్తు చేయాలి?",
+        "soil": "ఈ పోషకాల మార్గదర్శకత్వంపై చర్య తీసుకునే ముందు నేను ఏమి తనిఖీ చేయాలి?",
+        "storage": "ఈ పంటను సురక్షితంగా నిల్వ చేయడానికి నేను తదుపరి ఏమి చేయాలి?",
+        "weather": "స్థానిక వాతావరణం నా పొలానికి ఏమి సూచిస్తుంది?",
+        "water": "నేను నీరు పెట్టే ముందు ఏమి తనిఖీ చేయాలి?"
+      }
     },
     "cropCare": {
       "takePhoto": "ఫోటో తీయండి",
@@ -893,6 +917,338 @@
     },
     "market": {
       "askNila": "దీని గురించి నీలాను అడగండి"
+    },
+    "homeTools": {
+      "CropCare": {
+        "title": "పంట సంరక్షణ",
+        "description": "పంట ఫోటోను తనిఖీ చేయండి"
+      },
+      "Market": {
+        "title": "మార్కెట్",
+        "description": "ధరలు, పోలికలు మరియు సమీపంలోని దుకాణాలు"
+      },
+      "Schemes": {
+        "title": "పథకాలు",
+        "description": "ప్రభుత్వ మద్దతు"
+      },
+      "AskNila": {
+        "title": "నీలను అడగండి",
+        "description": "మాట్లాడండి లేదా టైప్ చేయండి"
+      },
+      "Documents": {
+        "title": "పత్రాలు",
+        "description": "ఉంచు & అనువదించు"
+      },
+      "FarmMonitoring": {
+        "title": "మీ పొలం",
+        "description": "ప్లాట్ వివరాలు మరియు పర్యవేక్షణ"
+      },
+      "CropPlanning": {
+        "title": "పంట ప్రణాళిక",
+        "description": "కాలాలు & క్యాలెండర్"
+      },
+      "WaterSoil": {
+        "title": "నీరు & నేల",
+        "description": "నీటిపారుదల & పోషకాలు"
+      },
+      "AfterHarvest": {
+        "title": "కోత తరువాత",
+        "description": "నిల్వ & రవాణా"
+      },
+      "News": {
+        "title": "వ్యవసాయ వార్తలు",
+        "description": "వార్తలు మరియు అధికారిక ప్రకటనలు"
+      },
+      "profile": "ప్రొఫైల్ మరియు సెట్టింగ్‌లు",
+      "makeFarm": "దీన్ని మీ పొలంగా చేసుకోండి"
+    },
+    "copy": {
+      "checkACropPhoto": "పంట ఫోటోను తనిఖీ చేయండి",
+      "yourFarm": "మీ పొలం",
+      "speakOrType": "మాట్లాడండి లేదా టైప్ చేయండి",
+      "aLittleGuidanceABetterFarmingDay": "చిన్న మార్గదర్శకం. మెరుగైన వ్యవసాయ రోజు.",
+      "cropCareMarketInformationAndPracticalHelpIn": "పంట సంరక్షణ, మార్కెట్ సమాచారం మరియు ఆచరణాత్మక సహాయం, ఒకే చోట.",
+      "askInTheLanguageYouUse": "మీరు ఉపయోగించే భాషలోనే అడగండి",
+      "findYourNextStepInTheField": "పొలంలో మీ తదుపరి అడుగును కనుగొనండి",
+      "builtForFarmersAcrossIndia": "భారతదేశం అంతటా ఉన్న రైతుల కోసం రూపొందించబడింది",
+      "createYourAccount": "మీ ఖాతాను సృష్టించండి",
+      "welcomeBack": "స్వాగతం",
+      "keepYourFarmDetailsAndGuidanceTogether": "మీ పొలం వివరాలను మరియు మార్గదర్శకత్వాన్ని ఒకచోట ఉంచండి.",
+      "logInToContinueWithYourFarm": "మీ పొలంతో కొనసాగడానికి లాగిన్ అవ్వండి.",
+      "name": "పేరు",
+      "yourName": "మీ పేరు",
+      "enterYourEmail": "మీ ఇమెయిల్‌ను నమోదు చేయండి",
+      "createAPassword": "పాస్‌వర్డ్‌ను సృష్టించండి",
+      "enterYourPassword": "మీ పాస్‌వర్డ్‌ను నమోదు చేయండి",
+      "creatingAccount": "ఖాతాను సృష్టిస్తోంది…",
+      "loggingIn": "లాగిన్ అవుతోంది…",
+      "alreadyHaveAnAccountLogIn": "ఇప్పటికే ఖాతా ఉందా? లాగిన్ అవ్వండి",
+      "createAnAccount": "ఖాతాను సృష్టించండి",
+      "newToNilaShoshsho": "నీలా శోషోకి కొత్తవారా?",
+      "yourProfile": "మీ ప్రొఫైల్",
+      "photoPersonalDetailsAndLanguages": "ఫోటో, వ్యక్తిగత వివరాలు మరియు భాషలు",
+      "carrierApprovalRequired": "క్యారియర్ ఆమోదం అవసరం",
+      "aStaffReviewIsNeededBeforeYouCan": "మీరు పికప్‌లను వీక్షించడానికి లేదా అంగీకరించడానికి ముందు సిబ్బంది సమీక్ష అవసరం.",
+      "yourFarmAndWork": "మీ పొలం మరియు పని",
+      "myFarms": "నా పొలాలు",
+      "cropsLocationsAndSowingDates": "పంటలు, స్థానాలు మరియు విత్తే తేదీలు",
+      "uploadViewAndTranslate": "అప్‌లోడ్ చేయండి, వీక్షించండి మరియు అనువదించండి",
+      "transportJobs": "రవాణా ఉద్యోగాలు",
+      "postOrAcceptAPickup": "పికప్‌ను పోస్ట్ చేయండి లేదా అంగీకరించండి",
+      "staffReview": "సిబ్బంది సమీక్ష",
+      "forAuthorizedReviewers": "అధికారిక సమీక్షకుల కోసం",
+      "preferences": "ప్రాధాన్యతలు",
+      "language": "భాష",
+      "appLanguageAndVoice": "యాప్ భాష మరియు వాయిస్",
+      "changeYourAccountPassword": "మీ ఖాతా పాస్‌వర్డ్‌ను మార్చండి",
+      "chooseWhichUpdatesYouReceive": "మీరు ఏ అప్‌డేట్‌లను పొందాలో ఎంచుకోండి",
+      "loggingOut": "లాగ్ అవుట్ అవుతోంది…",
+      "logOut": "లాగ్ అవుట్",
+      "photoOrIllustrationIsOptional": "ఫోటో లేదా ఇలస్ట్రేషన్ ఐచ్ఛికం",
+      "editProfile": "ప్రొఫైల్‌ను సవరించండి",
+      "yourPictureYourChoice": "మీ చిత్రం, మీ ఎంపిక",
+      "useInitialsChooseAnIllustrationOrUploadA": "ఇనిషియల్స్ ఉపయోగించండి, ఇలస్ట్రేషన్‌ను ఎంచుకోండి లేదా ఫోటోను అప్‌లోడ్ చేయండి. మీ భాష మీ రూపాన్ని ఎప్పటికీ ఎంచుకోదు.",
+      "changePicture": "చిత్రాన్ని మార్చండి",
+      "initialsIllustrationOrPhoto": "ఇనిషియల్స్, ఇలస్ట్రేషన్ లేదా ఫోటో",
+      "personalDetails": "వ్యక్తిగత వివరాలు",
+      "accountRole": "ఖాతా పాత్ర",
+      "select": "ఎంచుకోండి",
+      "dateOfBirth": "పుట్టిన తేది",
+      "ddMmYyyy": "DD / MM / YYYY",
+      "aLittleAboutYourFarm": "మీ పొలం గురించి కొద్దిగా",
+      "languagesAndAddress": "భాషలు మరియు చిరునామా",
+      "editSpokenLanguagesAndLocation": "మాట్లాడే భాషలు మరియు స్థానాన్ని సవరించండి",
+      "languagesYouSpeak": "మీరు మాట్లాడే భాషలు",
+      "findingLocation": "స్థానాన్ని కనుగొంటోంది…",
+      "useCurrentLocation": "ప్రస్తుత స్థానాన్ని ఉపయోగించండి",
+      "locationCapturedSaveChangesToUseItFor": "స్థానం సంగ్రహించబడింది. పొలం మార్గదర్శకత్వం కోసం దీన్ని ఉపయోగించడానికి మార్పులను సేవ్ చేయండి.",
+      "optionalDetails": "ఐచ్ఛిక వివరాలు",
+      "socialLinksAndVerificationDetails": "సోషల్ లింక్‌లు మరియు ధృవీకరణ వివరాలు",
+      "socialLinks": "సోషల్ లింక్‌లు",
+      "verifiedAccount": "ధృవీకరించబడిన ఖాతా",
+      "verificationDetails": "ధృవీకరణ వివరాలు",
+      "governmentIdType": "ప్రభుత్వ ఐడి రకం",
+      "governmentIdNumber": "ప్రభుత్వ ఐడి నంబర్",
+      "reloadingReplacesTheChangesYouHaveEnteredOn": "రీలోడ్ చేయడం వలన మీరు ఈ తెరపై నమోదు చేసిన మార్పులు భర్తీ చేయబడతాయి.",
+      "reloadSavedProfile": "సేవ్ చేసిన ప్రొఫైల్‌ను రీలోడ్ చేయండి",
+      "saving": "సేవ్ చేస్తోంది…",
+      "saveChanges": "మార్పులను సేవ్ చేయండి",
+      "useNilaYourWay": "నీలాను మీ మార్గంలో ఉపయోగించండి",
+      "chooseTheLanguageYouWantToReadAnd": "మీరు చదవాలనుకునే మరియు మాట్లాడాలనుకునే భాషను ఎంచుకోండి.",
+      "appLanguage": "యాప్ భాష",
+      "voiceLanguage": "వాయిస్ భాష",
+      "saveLanguage": "భాషను సేవ్ చేయండి",
+      "yourProfileStaysYours": "మీ ప్రొఫైల్ మీదే ఉంటుంది",
+      "changingLanguageDoesNotChangeYourPictureOr": "భాషను మార్చడం వల్ల మీ చిత్రం లేదా వ్యక్తిగత వివరాలు మారవు.",
+      "addOrRemoveLanguagesInYourProfile": "మీ ప్రొఫైల్‌లో భాషలను జోడించండి లేదా తొలగించండి",
+      "enterCurrentPassword": "ప్రస్తుత పాస్‌వర్డ్‌ను నమోదు చేయండి",
+      "enterNewPassword": "కొత్త పాస్‌వర్డ్‌ను నమోదు చేయండి",
+      "confirmPassword": "పాస్‌వర్డ్‌ను నిర్ధారించండి",
+      "enterItAgain": "దాన్ని మళ్లీ నమోదు చేయండి",
+      "updating": "అప్‌డేట్ చేస్తోంది…",
+      "yourPicture": "మీ చిత్రం",
+      "makeItYours": "దాన్ని మీ స్వంతం చేసుకోండి",
+      "keepYourInitialsChooseAnIllustrationOrUse": "మీ ఇనిషియల్స్‌ను ఉంచండి, ఇలస్ట్రేషన్‌ను ఎంచుకోండి లేదా ఫోటోను ఉపయోగించండి.",
+      "useInitials": "ఇనిషియల్స్ ఉపయోగించండి",
+      "selected": "ఎంచుకోబడింది",
+      "artworkUnavailable": "ఆర్ట్‌వర్క్ అందుబాటులో లేదు",
+      "usePhoto": "ఫోటోను ఉపయోగించండి",
+      "useSavedPhoto": "సేవ్ చేసిన ఫోటోను ఉపయోగించండి",
+      "uploadAPhoto": "ఫోటోను అప్‌లోడ్ చేయండి",
+      "youCanChangeYourPictureAtAnyTime": "మీరు ఎప్పుడైనా మీ చిత్రాన్ని మార్చుకోవచ్చు. ఇనిషియల్స్ మరియు ఇలస్ట్రేషన్‌లు ఈ పరికరంలో సేవ్ చేయబడతాయి.",
+      "savePicture": "చిత్రాన్ని సేవ్ చేయండి",
+      "chooseYourUpdates": "మీ అప్‌డేట్‌లను ఎంచుకోండి",
+      "turnOnOnlyTheInformationYouWant": "మీకు కావలసిన సమాచారాన్ని మాత్రమే ఆన్ చేయండి.",
+      "yourChoice": "మీ ఎంపిక",
+      "youCanChangeThesePreferencesAtAnyTime": "మీరు ఈ ప్రాధాన్యతలను ఎప్పుడైనా మార్చుకోవచ్చు. ఇవి ఈ పరికరంలో సేవ్ చేయబడతాయి. పంట మరియు మార్కెట్ డెలివరీకి సేవా మద్దతు అవసరం.",
+      "savePreferences": "ప్రాధాన్యతలను సేవ్ చేయండి",
+      "yourFarmUpdates": "మీ పొలం అప్‌డేట్‌లు",
+      "noUpdatesYet": "ఇలాంటి అప్‌డేట్‌లు ఏవీ లేవు",
+      "addYourFarmToReceiveRelevantWeatherAnd": "సంబంధిత వాతావరణం మరియు పంట సమాచారాన్ని స్వీకరించడానికి మీ పొలాన్ని జోడించండి.",
+      "addYourFarm": "మీ పొలాన్ని జోడించండి",
+      "unread": "చదవనివి",
+      "rainAndWindGuidance": "వర్షం మరియు గాలి మార్గదర్శకత్వం",
+      "cropMonitoring": "పంట పర్యవేక్షణ",
+      "updatesWhenAUsableObservationIsAvailable": "ఉపయోగపడే పరిశీలన అందుబాటులో ఉన్నప్పుడు అప్‌డేట్‌లు",
+      "markets": "మార్కెట్లు",
+      "updatesForTheMarketsYouFollow": "మీరు అనుసరించే మార్కెట్ల కోసం అప్‌డేట్‌లు",
+      "youChooseWhichUpdatesToReceiveInPreferences": "ప్రాధాన్యతలలో ఏ అప్‌డేట్‌లు స్వీకరించాలో మీరు ఎంచుకుంటారు.",
+      "preferTyping": "టైప్ చేయడానికి ఇష్టపడతారా?",
+      "switchToAWrittenQuestion": "వ్రాతపూర్వక ప్రశ్నకు మారండి",
+      "liveDataIsUnavailable": "లైవ్ డేటా అందుబాటులో లేదు",
+      "yourQuestionIsSafeHere": "మీ ప్రశ్న ఇక్కడ సురక్షితంగా ఉంది",
+      "yourQuestionIsSavedHereYouCanTry": "మీ ప్రశ్న ఇక్కడ సేవ్ చేయబడింది. మీరు తర్ವಾతి సమయంలో మళ్లీ ప్రయత్నించవచ్చు లేదా దీన్ని సవరించవచ్చు.",
+      "weCouldNotGetAnAnswerYouCan": "మేము సమాధానం పొందలేకపోయాము. మీరు మళ్లీ ప్రయత్నించవచ్చు లేదా మీ ప్రశ్నను సవరించవచ్చు.",
+      "recordAgain": "మళ్లీ రికార్డ్ చేయండి",
+      "replaceThisRecording": "ఈ రికార్డింగ్‌ను మార్చండి",
+      "youCanChangeTheCropOrMarketIn": "మీరు మీ ప్రశ్నలోని పంటను లేదా మార్కెట్‌ను మార్చుకోవచ్చు.",
+      "askNilaNeedsYourAttention": "నీలను అడగండి విభాగానికి మీ శ్రద్ధ అవసరం",
+      "telephoneCallbackPilot": "టెలిఫోన్ కాల్‌బ్యాక్ పైలట్",
+      "requestOneCallOnYourEnrolledNumber": "నమోదు చేసిన మీ నంబర్‌కు ఒక కాల్‌ని అభ్యర్థించండి",
+      "weCannotIdentifyThisReliably": "మేము దీన్ని ఖచ్చితంగా గుర్తించలేకపోతున్నాము",
+      "thisPhotoDidNotGiveAClearEnough": "ఈ ఫోటో స్పష్టమైన ఫలితాన్ని ఇవ్వలేదు. ఎటువంటి నిర్ధారణ చేయలేదు.",
+      "tryAClearerPhoto": "మరింత స్పష్టమైన ఫోటోను ప్రయత్నించండి",
+      "photographTheAffectedLeafInDaylightKeepIt": "తెగ సోకిన ఆకును వెలుతురులో ఫోటో తీయండి. కదిలించకుండా ఫ్రేమ్ నిండేలా ఉంచండి.",
+      "couldNotOpenAPhoto": "ఫోటోను తెరవలేకపోయింది",
+      "getLocalHelp": "స్థానిక సహాయాన్ని పొందండి",
+      "askYourLocalAgriculturalExtensionCentre": "మీ స్థానిక వ్యవసాయ విస్తరణ కేంద్రాన్ని సంప్రదించండి",
+      "keepTheOriginalPhotoToShowAnExpert": "నిపుణుడికి చూపించడానికి అసలు ఫోటోను ఉంచండి.",
+      "source": "మూలం:",
+      "beforeYouSend": "మీరు పంపే ముందు",
+      "chooseAClearPictureOfTheAffectedLeaf": "తెగ సోకిన ఆకు యొక్క స్పష్టమైన చిత్రాన్ని ఎంచుకోండి. తనిఖీ చేయడానికి సిద్ధంగా ఉన్నప్పుడు మాత్రమే దాన్ని పంపండి.",
+      "whatHappensNext": "తరువాత ఏమి జరుగుతుంది",
+      "reviewYourPhotoThenSeeWhatCanBe": "మీ ఫోటోను సమీక్షించండి, ఆపై ఏమి గుర్తించవచ్చో మరియు తదుపరి దశలను చూడండి. అస్పష్టమైన ఫలితాలు అలాగే చూపబడతాయి.",
+      "previousCropChecks": "మునుపటి పంట తనిఖీలు",
+      "yourSavedChecksWillAppearHereWhenCrop": "పంట చరిత్ర అందుబాటులో ఉన్నప్పుడు మీ సేవ్ చేసిన తనిఖీలు ఇక్కడ కనిపిస్తాయి.",
+      "editPlot": "ప్లాట్‌ను సవరించండి",
+      "addAPlot": "ప్లాట్‌ను జోడించండి",
+      "areaInAcres": "ఎకరాలలో విస్తీర్ణం",
+      "sowingDate": "విత్తిన తేదీ",
+      "yyyyMmDd": "సంవత్సరం-నెల-తేదీ (YYYY-MM-DD)",
+      "approximatePlotCenter": "సుమారు ప్లాట్ మధ్యభాగం",
+      "theseCoordinatesAreSavedToYourAccountWith": "ఈ కోఆర్డినేట్‌లు ఈ ప్లాట్‌తో మీ ఖాతాలో సేవ్ చేయబడతాయి.",
+      "latitude": "అక్షాంశం",
+      "longitude": "రేఖాంశం",
+      "useMyCurrentLocation": "నా ప్రస్తుత స్థానాన్ని ఉపయోగించండి",
+      "connectToSavePlotChanges": "ప్లాట్ మార్పులను సేవ్ చేయడానికి ఇంటర్నెట్‌కు కనెక్ట్ చేయండి",
+      "savePlotToAccount": "ఖాతాలో ప్లాట్‌ను సేవ్ చేయండి",
+      "deleteThisPlotFromYourAccount": "మీ ఖాతా నుండి ఈ ప్లాట్‌ను తొలగించాలా?",
+      "confirmDeletion": "తొలగింపును నిర్ధారించండి",
+      "keepPlot": "ప్లాట్‌ను ఉంచండి",
+      "deletePlot": "ప్లాట్‌ను తొలగించండి",
+      "farmerAccountRequired": "రైతు ఖాతా అవసరం",
+      "plotManagementIsAvailableForFarmerAccounts": "రైతు ఖాతాల కోసం ప్లాట్ నిర్వహణ అందుబాటులో ఉంది.",
+      "plotUnavailable": "ప్లాట్ అందుబాటులో లేదు",
+      "goBackAndRefreshYourPlots": "వెనుకకు వెళ్లి మీ ప్లాట్‌లను రిఫ్రెష్ చేయండి.",
+      "savedPlots": "సేవ్ చేసిన ప్లాట్లు",
+      "youAreOffline": "మీరు ఆఫ్‌లైన్‌లో ఉన్నారు",
+      "connectToLoadAndEditYourAccountS": "మీ ఖాతా ప్లాట్‌లను లోడ్ చేయడానికి మరియు సవరించడానికి కనెక్ట్ చేయండి.",
+      "acresSown": "ఎకరాలు · విత్తబడింది",
+      "usedInFarmTools": "వ్యవసాయ సాధనాలలో ఉపయోగించబడింది",
+      "useInFarmTools": "వ్యవసాయ సాధనాలలో ఉపయోగించండి",
+      "noPlotsSavedToYourAccountYet": "మీ ఖాతాలో ఇంకా ఎటువంటి ప్లాట్లు సేవ్ చేయబడలేదు",
+      "refreshPlots": "ప్లాట్‌లను రిఫ్రెష్ చేయండి",
+      "farmDetailsSavedOnThisDevice": "ఈ పరికరంలో సేవ్ చేయబడిన పొలం వివరాలు",
+      "useTheseDetailsForANewPlot": "కొత్త ప్లాట్ కోసం ఈ వివరాలను ఉపయోగించండి",
+      "satelliteMonitoringIsUnavailable": "శాటిలైట్ మానిటరింగ్ అందుబాటులో లేదు",
+      "plotDetailsComeFromYouYouCanCheck": "ప్లాట్ వివరాలు మీ ద్వారా అందించబడ్డాయి. ప్రత్యేక అంచనా కోసం మీరు పంట ఫోటోను తనిఖీ చేయవచ్చు.",
+      "noSavedUpdatesYet": "ఇంకా సేవ్ చేయబడిన నవీకరణలు లేవు",
+      "yourLocalPicture": "మీ స్థానిక చిత్రం",
+      "saved": "సేవ్ చేయబడింది",
+      "extremeWeatherAlert": "అతి తీవ్రమైన వాతావరణ హెచ్చరిక",
+      "tapToReviewWeatherAlertsAndPrecautions": "వాతావరణ హెచ్చరికలు మరియు జాగ్రత్తలను సమీక్షించడానికి నొక్కండి",
+      "weatherDataLicense": "వాతావరణ డేటా లైసెన్స్",
+      "currentWeatherIsUnavailableRightNow": "ప్రస్తుత వాతావరణం ప్రస్తుతం అందుబాటులో లేదు.",
+      "dailyWeatherOutlook": "దైనిక వాతావరణ అంచనా",
+      "dailyWeatherOutlookIsUnavailableRightNow": "దైనిక వాతావరణ అంచనా ప్రస్తుతం అందుబాటులో లేదు.",
+      "officialWeatherWarningsAreUnavailable": "అధికారిక వాతావరణ హెచ్చరికలు అందుబాటులో లేవు.",
+      "noMandiRecordsWereReturnedForThisSearch": "ఈ శోధనకు ఎటువంటి మండి (మార్కెట్) రికార్డులు కనుగొనబడలేదు.",
+      "mandiPriceDataIsUnavailableRightNow": "మండి ధరల డేటా ప్రస్తుతం అందుబాటులో లేదు.",
+      "connectToLoadLocalWeatherAndMarketInformation": "స్థానిక వాతావరణం మరియు మార్కెట్ సమాచారాన్ని లోడ్ చేయడానికి కనెక్ట్ చేయండి.",
+      "addALocationToSeeWeatherAndMandi": "వాతావరణం మరియు మండి సమాచారాన్ని చూడటానికి ఒక స్థానాన్ని జోడించండి.",
+      "loadingLocalUpdates": "స్థానిక నవీకరణలు లోడ్ అవుతున్నాయి…",
+      "liveAdviceAndVoiceNeedAConnectionSaved": "లైవ్ సలహా మరియు వాయిస్ కోసం కనెక్షన్ అవసరం. డౌన్‌లోడ్ చేసిన సేవ్ చేయబడిన సమాచారం అలాగే అందుబాటులో ఉంటుంది.",
+      "addACropAndVillageForLocalGuidance": "స్థానిక మార్గదర్శకత్వం కోసం పంట మరియు గ్రామాన్ని జోడించండి.",
+      "continueWithYourFarm": "మీ పొలంతో కొనసాగండి",
+      "viewYourFarm": "మీ పొలాన్ని వీక్షించండి",
+      "findAFarmTool": "వ్యవసాయ సాధనాన్ని కనుగొనండి",
+      "searchResults": "శోధన ఫలితాలు",
+      "onlineSearchIsUnavailableShowingMatchesFromThis": "ఆన్‌లైన్ శోధన అందుబాటులో లేదు. ఈ యాప్ నుండి సరిపోలే ఫలితాలు చూపబడుతున్నాయి.",
+      "noToolsMatchThisSearch": "ఈ శోధనకు ఎలాంటి సాధనాలు సరిపోలడం లేదు.",
+      "searchingFarmTools": "వ్యవసాయ సాధనాల కోసం వెతుకుతోంది…",
+      "toolsForTheSeason": "ఈ సీజన్ కోసం సాధనాలు",
+      "couldNotVerifyYourSignIn": "మీ సైన్-ఇన్‌ను ధృవీకరించలేకపోయింది",
+      "clearSavedSignInOnThisDevice": "ఈ పరికరంలో సేవ్ చేసిన సైన్-ఇన్‌ను తొలగించండి",
+      "gettingYourFarmReady": "మీ పొలాన్ని సిద్ధం చేస్తోంది…",
+      "analyzePricesOnThisPage": "ఈ పేజీలోని ధరలను విశ్లేషించండి",
+      "useActivePlot": "యాక్టివ్ ప్లాట్‌ను ఉపయోగించండి",
+      "useTheAccountUuidFromYourStaffReview": "మీ సిబ్బంది సమీక్ష ప్రక్రియ నుండి ఖాతా UUIDని ఉపయోగించండి. సర్వర్ సమీక్షకుడి యాక్సెస్‌ను తనిఖీ చేసి నిర్ణయాన్ని రికార్డ్ చేస్తుంది.",
+      "accountUuid": "ఖాతా UUID",
+      "reviewType": "సమీక్ష రకం",
+      "decision": "నిర్ణయం",
+      "reason": "కారణం",
+      "confirmThisReview": "ఈ సమీక్షను నిర్ధారించండి",
+      "approve": "ఆమోదించండి",
+      "denyOrRevokeApprovalFor": "వీరి కోసం ఆమోదాన్ని తిరస్కరించండి లేదా రద్దు చేయండి",
+      "recordDecision": "నిర్ణయాన్ని రికార్డ్ చేయండి",
+      "editDecision": "నిర్ణయాన్ని సవరించండి",
+      "reviewDecision": "సమీక్ష నిర్ణయం",
+      "decisionRecorded": "నిర్ణయం రికార్డ్ చేయబడింది",
+      "oneAutomatedCall": "ఒక ఆటోమేటెడ్ కాల్",
+      "pilotUnavailable": "పైలట్ అందుబాటులో లేదు",
+      "thisPilotUsesTheNumberEnrolledByYour": "ఈ పైలట్ మీ ఆపరేటర్ నమోదు చేసిన నంబర్‌ను ఉపయోగిస్తుంది. కొత్త అభ్యర్థన ఆ నంబర్‌కు ఒక ఆటోమేటెడ్ కాల్‌ను అనుమతిస్తుంది.",
+      "connectToCheckOrRequestACallback": "కాల్‌బ్యాక్‌ని తనిఖీ చేయడానికి లేదా అభ్యర్థించడానికి కనెక్ట్ చేయండి",
+      "checkWithYourPilotOperatorBeforeRequestingAnother": "మరో కాల్‌ని అభ్యర్థించే ముందు మీ పైలట్ ఆపరేటర్‌ను సంప్రదించండి.",
+      "consentGiven": "సమ్మతి ఇవ్వబడింది",
+      "iAgreeToReceiveOneCall": "నేను ఒక కాల్ స్వీకరించడానికి అంగీకరిస్తున్నాను",
+      "retrySameCallbackRequest": "అదే కాల్‌బ్యాక్ అభ్యర్థనను మళ్లీ ప్రయత్నించండి",
+      "requestOneCall": "ఒక కాల్‌ని అభ్యర్థించండి",
+      "startANewRequest": "కొత్త అభ్యర్థనను ప్రారంభించండి",
+      "reuseCropAndLocationInEveryTask": "ప్రతి పనిలో పంటను మరియు స్థానాన్ని మళ్లీ ఉపయోగించండి",
+      "editProfileLocation": "ప్రొఫైల్ స్థానాన్ని సవరించండి",
+      "fieldSpecificApplicationRatesAreUnavailable": "పొలం-నిర్దిష్ట పిచికారీ మోతాదులు అందుబాటులో లేవు.",
+      "weatherOutlook": "వాతావరణ అంచనా",
+      "sowing": "విత్తే సమయం ·",
+      "harvest": "కోత ·",
+      "followYourCropSSeason": "మీ పంట కాలాన్ని అనుసరించండి",
+      "chooseACrop": "పంటను ఎంచుకోండి",
+      "yourSeasonalGuide": "మీ సీజనల్ మార్గదర్శి",
+      "seeAvailableSowingAndHarvestPeriodsAlongsideWeather": "మీ ప్రాంతపు వాతావరణ సమాచారంతో పాటు విత్తే మరియు కోత కాలాలను చూడండి.",
+      "changeCrop": "పంటను మార్చండి",
+      "returnToCropOptions": "పంట ఎంపికలకు తిరిగి వెళ్లండి",
+      "planForYourPlace": "మీ ప్రాంతం కోసం ప్రణాళిక చేయండి",
+      "yourCity": "మీ నరం",
+      "yourState": "మీ రాష్ట్రం",
+      "noCropOptionsAvailable": "పంట ఎంపికలు అందుబాటులో లేవు",
+      "fromChoiceToCalendar": "ఎంపిక నుండి క్యాలెండర్ వరకు",
+      "tryTheCalendarForACropYouAlready": "మీరు ఇప్పటికే పండిస్తున్న పంట కోసం క్యాలెండర్‌ని ప్రయత్నించండి.",
+      "chooseACropFromYourResultsToSee": "దాని విత్తే మరియు కోత క్యాలెండర్‌ను చూడటానికి మీ ఫలితాల నుండి ఒక పంటను ఎంచుకోండి.",
+      "cropName": "పంట పేరు",
+      "acres": "ఎకరాలు",
+      "weatherBasedGuidanceCheckSoilMoistureInThe": "వాతావరణ ఆధారిత మార్గదర్శకత్వం. పొలంలో నేల తేమను తనిఖీ చేయండి.",
+      "irrigationGuidance": "నీటిపారుదల మార్గదర్శకం",
+      "forExampleJowar": "ఉదాహరణకు, జొన్న",
+      "soilDetailsOptional": "నేల వివరాలు · ఐచ్ఛికం",
+      "copyTheseValuesFromYourSoilHealthCard": "మీ నేల ఆరోగ్య కార్డ్ నుండి ఈ విలువలను కాపీ చేయండి.",
+      "soilhealthDacGovIn": "soilhealth.dac.gov.in",
+      "planWhatHappensNext": "తర్వాత ఏమి చేయాలో ప్రణాళిక చేయండి",
+      "forExampleWheat": "ఉదాహరణకు, గోధుమ",
+      "chooseYourRegion": "మీ ప్రాంతాన్ని ఎంచుకోండి",
+      "guidanceUsesYourCropDetailsAndAvailableWeather": "మార్గదర్శకత్వం మీ పంట వివరాలు మరియు అందుబాటులో ఉన్న వాతావరణ సమాచారాన్ని ఉపయోగిస్తుంది.",
+      "postATransportJob": "రవాణా పనిని పోస్ట్ చేయండి",
+      "yourAccountNeedsStaffApprovalBeforeYouCan": "పిక్‌అప్‌లను వీక్షించడానికి లేదా అంగీకరించడానికి ముందు మీ ఖాతాకు సిబ్బంది ఆమోదం అవసరం.",
+      "checkApproval": "ఆమోదాన్ని తనిఖీ చేయండి",
+      "findYourNextPickup": "మీ తదుపరి పిక్‌అప్‌ను కనుగొనండి",
+      "acceptedPickups": "ఆమోదించబడిన పిక్‌అప్‌లు",
+      "chooseArea": "ప్రాంతాన్ని ఎంచుకోండి",
+      "kilograms": "కిలోగ్రాములు",
+      "cityOrVillage": "నగరం లేదా గ్రామం",
+      "refreshJobs": "పనులను రిఫ్రెష్ చేయండి",
+      "keepTrackOfTheJobsYouTake": "మీరు తీసుకునే పనులను ట్రాక్ చేయండి",
+      "yourFarmPaperworkTogether": "మీ వ్యవసాయ పత్రాలన్నీ ఒకచోట",
+      "keepADocumentHereThenOpenOrTranslate": "ఇక్కడ పత్రాన్ని ఉంచండి, ఆపై మీకు అవసరమైనప్పుడు దాన్ని తెరవండి లేదా అనువదించండి.",
+      "addADocument": "పత్రాన్ని జోడించండి",
+      "refreshDocuments": "పత్రాలను రిఫ్రెష్ చేయండి",
+      "openOriginal": "అసలు పత్రాన్ని తెరిచండి",
+      "noDocumentsYet": "ఇంకా పత్రాలు లేవు",
+      "chooseAFileFromYourDevice": "మీ పరికరం నుండి ఫైల్‌ని ఎంచుకోండి.",
+      "translateFromADocument": "పత్రం నుండి అనువదించండి",
+      "openASavedFileAndChooseTranslateYou": "సేవ్ చేసిన ఫైల్‌ని తెరిచి, అనువదించుని ఎంచుకోండి. మీరు దీన్ని మళ్లీ అప్‌లోడ్ చేయనవసరం లేదు.",
+      "chooseAFileToUpload": "అప్‌లోడ్ చేయడానికి ఫైల్‌ని ఎంచుకోండి",
+      "documentSaved": "పత్రం సేవ్ చేయబడింది.",
+      "translateAPdfFromThisDevice": "ఈ పరికరం నుండి PDFని అనువదించండి",
+      "oneDocumentAnotherLanguage": "ఒక పత్రం, వేరే భాష",
+      "document": "పత్రం",
+      "chooseAPdfFromThisDevice": "ఈ పరికరం నుండి PDFని ఎంచుకోండి",
+      "translateInto": "దీనిలోకి అనువదించండి",
+      "selectLanguage": "భాషను ఎంచుకోండి",
+      "keepTheOriginal": "అసలు దాన్ని అలాగే ఉంచండి",
+      "yourOriginalStaysAvailableBesideItsTranslation": "మీ అసలు పత్రం దాని అనువాదం పక్కనే అందుబాటులో ఉంటుంది.",
+      "openOriginalPdf": "అసలు PDFని తెరిచండి",
+      "checkImportantNamesDatesAndFiguresAgainstThe": "అసలు పత్రంతో ముఖ్యమైన పేర్లు, తేదీలు మరియు గణాంకాలను సరిపోల్చి చూసుకోండి.",
+      "noOptionsAvailable": "ఎంపికలు అందుబాటులో లేవు.",
+      "couldNotLoadThisInformation": "ఈ సమాచారాన్ని లోడ్ చేయలేకపోయింది",
+      "guidance": "మార్గదర్శకత్వం"
     }
   }
 }

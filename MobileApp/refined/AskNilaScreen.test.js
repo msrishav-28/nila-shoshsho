@@ -41,7 +41,7 @@ jest.mock('./ui', () =>
   ),
 );
 
-function Draft({offline = false, farm}) {
+function Draft({offline = false, farm, params}) {
   const [voiceDraft, setVoiceDraft] = useState('');
   return (
     <AskNilaScreen
@@ -49,6 +49,7 @@ function Draft({offline = false, farm}) {
       setVoiceDraft={setVoiceDraft}
       offline={offline}
       farm={farm}
+      params={params}
     />
   );
 }
@@ -82,6 +83,9 @@ test('transcribes into an editable review and sends only on the explicit action'
     await press(app, 'Speak');
     await press(app, 'Stop recording');
     expect(cleanup).toHaveBeenCalledTimes(1);
+    const upload = request.mock.calls[0][2].body;
+    expect(upload.getAll('lang')).toEqual(['auto']);
+    expect(upload.getAll('mode')).toEqual(['codemix']);
     expect(request.mock.calls.map(([, path]) => path)).toEqual(['/voice/stt']);
     expect(button(app, 'Send question')).toBeDefined();
     await press(app, 'Edit words');
@@ -181,6 +185,7 @@ test('sends the answer and chosen language to speech playback', async () => {
         .props.onChangeText('How should I store rice?'),
     );
     await press(app, 'Send question');
+    await act(async () => app.root.findByType('Select').props.onChange('ta'));
     await press(app, 'Read aloud');
     expect(request).toHaveBeenLastCalledWith('advice', '/voice/tts', {
       method: 'POST',
@@ -197,10 +202,36 @@ test('sends the answer and chosen language to speech playback', async () => {
   }
 });
 
+test('opens a tool follow-up ready to review without submitting it automatically', async () => {
+  request.mockClear();
+  request.mockResolvedValueOnce({answer: 'Keep the rice dry.'});
+  const context = {topic: 'storage', crop: 'Rice'};
+  const question = 'How should I store this crop?';
+  let app;
+  await act(async () => {
+    app = ReactTestRenderer.create(<Draft params={{question, context}} />);
+  });
+  try {
+    expect(app.root.findByType('Field').props.value).toBe(question);
+    expect(request).not.toHaveBeenCalled();
+    await press(app, 'Send question');
+    expect(request).toHaveBeenCalledWith(
+      'advice',
+      '/chatbot/ask',
+      expect.objectContaining({
+        body: expect.objectContaining({question, context}),
+      }),
+    );
+  } finally {
+    await act(async () => app?.unmount());
+  }
+});
+
 test('renders markdown answers and strips symbols before voice read-aloud', async () => {
   request
     .mockResolvedValueOnce({
-      answer: '## Wheat Tips\n* **Irrigate** -> Keep soil moist -- avoid flooding...',
+      answer:
+        '## Wheat Tips\n* **Irrigate** -> Keep soil moist -- avoid flooding...',
     })
     .mockResolvedValueOnce({audio_base64: 'fixture-audio'});
   playVoice.mockResolvedValueOnce(jest.fn());
@@ -211,9 +242,7 @@ test('renders markdown answers and strips symbols before voice read-aloud', asyn
   try {
     await press(app, 'Type');
     await act(async () =>
-      app.root
-        .findByType('Field')
-        .props.onChangeText('How do I water wheat?'),
+      app.root.findByType('Field').props.onChangeText('How do I water wheat?'),
     );
     await press(app, 'Send question');
     expect(app.root.findByType('MarkdownText').props.children).toContain(

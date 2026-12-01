@@ -23,13 +23,10 @@ import {
   openRemoteDocument,
   readRemoteDocument,
 } from './device';
-import {
-  documentName,
-  freshDocumentUrl,
-  savedDocuments,
-} from './documents';
+import {documentName, freshDocumentUrl, savedDocuments} from './documents';
 import {submissionKey} from './plots';
 import {request, useAction} from './data';
+import {askAbout} from './adviceQuestion';
 import {dataRows, INDIA_STATES, normalized} from './marketData';
 import {
   Button,
@@ -160,6 +157,7 @@ function Pair({children}) {
 }
 
 function FarmContext({farm, go}) {
+  const {t: translateCopy} = useTranslation();
   return (
     <Card tone="muted" style={styles.compactCard}>
       <Row
@@ -167,7 +165,9 @@ function FarmContext({farm, go}) {
         description={
           farm
             ? [farm.crop, farm.place].filter(Boolean).join(' · ')
-            : 'Reuse crop and location in every task'
+            : translateCopy('refined.copy.reuseCropAndLocationInEveryTask', {
+                defaultValue: 'Reuse crop and location in every task',
+              })
         }
         icon="map-pin"
         onPress={() => go(farm ? 'FarmMonitoring' : 'FarmSetup')}
@@ -177,10 +177,13 @@ function FarmContext({farm, go}) {
 }
 
 function ControlDate({label, value, onChangeText}) {
+  const {t: translateCopy} = useTranslation();
   return (
     <Field
       label={label}
-      placeholder="DD / MM / YYYY"
+      placeholder={translateCopy('refined.copy.ddMmYyyy', {
+        defaultValue: 'DD / MM / YYYY',
+      })}
       value={value}
       onChangeText={onChangeText}
       autoCorrect={false}
@@ -189,7 +192,8 @@ function ControlDate({label, value, onChangeText}) {
   );
 }
 
-function AdviceResult({action, title}) {
+function AdviceResult({action, title, go, topic, crop}) {
+  const {t: translateCopy} = useTranslation();
   const {data, error, pending} = action;
   if (pending || error) {
     return (
@@ -197,7 +201,9 @@ function AdviceResult({action, title}) {
         <Result error={error} pending={pending} />
         {error?.openProfile ? (
           <Button
-            label="Edit profile location"
+            label={translateCopy('refined.copy.editProfileLocation', {
+              defaultValue: 'Edit profile location',
+            })}
             variant="secondary"
             onPress={error.openProfile}
           />
@@ -218,13 +224,31 @@ function AdviceResult({action, title}) {
           <MarkdownText>{content}</MarkdownText>
           {data.rate_available === false ? (
             <Text variant="caption" tone="muted">
-              Field-specific application rates are unavailable.
+              {translateCopy(
+                'refined.copy.fieldSpecificApplicationRatesAreUnavailable',
+                {
+                  defaultValue:
+                    'Field-specific application rates are unavailable.',
+                },
+              )}
             </Text>
           ) : null}
           {data.source || data.soil_source ? (
             <Text variant="caption" tone="muted">
               {data.source || data.soil_source}
             </Text>
+          ) : null}
+          {go && topic ? (
+            <Button
+              label={translateCopy('refined.market.askNila', {
+                defaultValue: 'Ask Nila about this',
+              })}
+              variant="secondary"
+              icon="message-circle"
+              onPress={() =>
+                askAbout(go, translateCopy, topic, crop ? {crop} : {})
+              }
+            />
           ) : null}
         </Stack>
       </Card>
@@ -234,13 +258,18 @@ function AdviceResult({action, title}) {
 }
 
 function WeatherOverlay({weather}) {
+  const {t: translateCopy} = useTranslation();
   if (!Array.isArray(weather?.dates) || !weather.dates.length) {
     return null;
   }
   return (
     <Card>
       <Stack gap={8}>
-        <Text variant="heading">Weather outlook</Text>
+        <Text variant="heading">
+          {translateCopy('refined.copy.weatherOutlook', {
+            defaultValue: 'Weather outlook',
+          })}
+        </Text>
         {weather.dates.map((date, index) => {
           const low = weather.temp_min?.[index];
           const high = weather.temp_max?.[index];
@@ -287,6 +316,7 @@ function submitAdvice(action, path, body, textField) {
 }
 
 function CropWindow({entry, action}) {
+  const {t: translateCopy} = useTranslation();
   return (
     <Card>
       <Stack gap={8}>
@@ -297,11 +327,18 @@ function CropWindow({entry, action}) {
           </Text>
         ) : null}
         {Array.isArray(entry.sow_months) && entry.sow_months.length ? (
-          <Text variant="small">Sowing · {entry.sow_months.join(' – ')}</Text>
+          <Text variant="small">
+            {translateCopy('refined.copy.sowing', {defaultValue: 'Sowing ·'}) +
+              ' '}
+            {entry.sow_months.join(' – ')}
+          </Text>
         ) : null}
         {Array.isArray(entry.harvest_months) && entry.harvest_months.length ? (
           <Text variant="small">
-            Harvest · {entry.harvest_months.join(' – ')}
+            {translateCopy('refined.copy.harvest', {
+              defaultValue: 'Harvest ·',
+            }) + ' '}
+            {entry.harvest_months.join(' – ')}
           </Text>
         ) : null}
         {entry.source ? (
@@ -322,6 +359,7 @@ function CropWindow({entry, action}) {
 }
 
 function CropPlanning({back, farm, go, params, user}) {
+  const {t: translateCopy} = useTranslation();
   const copy = useTaskText('cropPlanning');
   const [tab, setTab] = useState(
     params?.tab === 'Calendar' ? 'Calendar' : 'Choose a crop',
@@ -401,11 +439,17 @@ function CropPlanning({back, farm, go, params, user}) {
         />
         {tab === 'Calendar' ? (
           <Stack>
-            <Text variant="heading">Follow your crop’s season</Text>
+            <Text variant="heading">
+              {translateCopy('refined.copy.followYourCropSSeason', {
+                defaultValue: 'Follow your crop’s season',
+              })}
+            </Text>
             <FarmContext farm={farm} go={go} />
             <Field
               label={copy('crop', 'Crop', 'cropSuggestion.inputs.cropName')}
-              placeholder="Choose a crop"
+              placeholder={translateCopy('refined.copy.chooseACrop', {
+                defaultValue: 'Choose a crop',
+              })}
               value={crop}
               onChangeText={setCrop}
             />
@@ -430,31 +474,52 @@ function CropPlanning({back, farm, go, params, user}) {
                 <WeatherOverlay weather={calendar.data.weather} />
               </>
             ) : (
-              <Notice title="Your seasonal guide" tone="default">
-                See available sowing and harvest periods, alongside weather
-                information for your location.
+              <Notice
+                title={translateCopy('refined.copy.yourSeasonalGuide', {
+                  defaultValue: 'Your seasonal guide',
+                })}
+                tone="default">
+                {translateCopy(
+                  'refined.copy.seeAvailableSowingAndHarvestPeriodsAlongsideWeather',
+                  {
+                    defaultValue:
+                      'See available sowing and harvest periods, alongside weather information for your location.',
+                  },
+                )}
               </Notice>
             )}
             <Row
-              title="Change crop"
-              description="Return to crop options"
+              title={translateCopy('refined.copy.changeCrop', {
+                defaultValue: 'Change crop',
+              })}
+              description={translateCopy('refined.copy.returnToCropOptions', {
+                defaultValue: 'Return to crop options',
+              })}
               onPress={() => setTab('Choose a crop')}
             />
           </Stack>
         ) : (
           <Stack>
-            <Text variant="heading">Plan for your place</Text>
+            <Text variant="heading">
+              {translateCopy('refined.copy.planForYourPlace', {
+                defaultValue: 'Plan for your place',
+              })}
+            </Text>
             <FarmContext farm={farm} go={go} />
             <Pair>
               <Field
                 label={copy('city', 'City', 'cropSuggestion.inputs.city')}
-                placeholder="Your city"
+                placeholder={translateCopy('refined.copy.yourCity', {
+                  defaultValue: 'Your city',
+                })}
                 value={city}
                 onChangeText={setCity}
               />
               <Field
                 label={copy('state', 'State', 'cropSuggestion.inputs.state')}
-                placeholder="Your state"
+                placeholder={translateCopy('refined.copy.yourState', {
+                  defaultValue: 'Your state',
+                })}
                 value={state}
                 onChangeText={setState}
               />
@@ -465,7 +530,9 @@ function CropPlanning({back, farm, go, params, user}) {
                 'Land size',
                 'cropSuggestion.inputs.landAcres',
               )}
-              placeholder="Area in acres"
+              placeholder={translateCopy('refined.copy.areaInAcres', {
+                defaultValue: 'Area in acres',
+              })}
               keyboardType="decimal-pad"
               value={acres}
               onChangeText={setAcres}
@@ -479,7 +546,12 @@ function CropPlanning({back, farm, go, params, user}) {
               onPress={findCrops}
               disabled={suggestion.pending}
             />
-            <AdviceResult action={suggestion} />
+            <AdviceResult
+              action={suggestion}
+              go={go}
+              topic="crop"
+              crop={farm?.crop}
+            />
             {results.length ? (
               <Stack>
                 <Text variant="heading">
@@ -498,12 +570,28 @@ function CropPlanning({back, farm, go, params, user}) {
               <Notice
                 title={
                   suggestion.data
-                    ? 'No crop options available'
-                    : 'From choice to calendar'
+                    ? translateCopy('refined.copy.noCropOptionsAvailable', {
+                        defaultValue: 'No crop options available',
+                      })
+                    : translateCopy('refined.copy.fromChoiceToCalendar', {
+                        defaultValue: 'From choice to calendar',
+                      })
                 }>
                 {suggestion.data
-                  ? 'Try the calendar for a crop you already grow.'
-                  : 'Choose a crop from your results to see its sowing and harvest calendar.'}
+                  ? translateCopy(
+                      'refined.copy.tryTheCalendarForACropYouAlready',
+                      {
+                        defaultValue:
+                          'Try the calendar for a crop you already grow.',
+                      },
+                    )
+                  : translateCopy(
+                      'refined.copy.chooseACropFromYourResultsToSee',
+                      {
+                        defaultValue:
+                          'Choose a crop from your results to see its sowing and harvest calendar.',
+                      },
+                    )}
               </Notice>
             )}
           </Stack>
@@ -534,6 +622,7 @@ const soilInputs = [
 ];
 
 function WaterSoil({back, farm, go, params, user}) {
+  const {t: translateCopy} = useTranslation();
   const copy = useTaskText('waterSoil');
   const [tab, setTab] = useState(
     params?.tab === 'Nutrients' ? 'Nutrients' : 'Irrigation',
@@ -640,7 +729,9 @@ function WaterSoil({back, farm, go, params, user}) {
             <Pair>
               <Field
                 label={copy('crop', 'Crop', 'waterManagement.fields.crop')}
-                placeholder="Crop name"
+                placeholder={translateCopy('refined.copy.cropName', {
+                  defaultValue: 'Crop name',
+                })}
                 value={crop}
                 onChangeText={setCrop}
               />
@@ -650,7 +741,9 @@ function WaterSoil({back, farm, go, params, user}) {
                   'Field size',
                   'waterManagement.fields.fieldSize',
                 )}
-                placeholder="Acres"
+                placeholder={translateCopy('refined.copy.acres', {
+                  defaultValue: 'Acres',
+                })}
                 keyboardType="decimal-pad"
                 value={acres}
                 onChangeText={setAcres}
@@ -689,22 +782,48 @@ function WaterSoil({back, farm, go, params, user}) {
               disabled={plan.pending}
             />
             <Text variant="small" tone="muted">
-              Weather-based guidance. Check soil moisture in the field.
+              {translateCopy(
+                'refined.copy.weatherBasedGuidanceCheckSoilMoistureInThe',
+                {
+                  defaultValue:
+                    'Weather-based guidance. Check soil moisture in the field.',
+                },
+              )}
             </Text>
-            <AdviceResult action={plan} title="Irrigation guidance" />
+            <AdviceResult
+              action={plan}
+              go={go}
+              topic="water"
+              crop={crop}
+              title={translateCopy('refined.copy.irrigationGuidance', {
+                defaultValue: 'Irrigation guidance',
+              })}
+            />
           </Stack>
         ) : (
           <Stack>
             <Field
               label={copy('crop', 'Crop', 'waterManagement.fields.crop')}
-              placeholder="For example, jowar"
+              placeholder={translateCopy('refined.copy.forExampleJowar', {
+                defaultValue: 'For example, jowar',
+              })}
               value={crop}
               onChangeText={setCrop}
             />
             <Stack gap={4}>
-              <Text variant="heading">Soil details · optional</Text>
+              <Text variant="heading">
+                {translateCopy('refined.copy.soilDetailsOptional', {
+                  defaultValue: 'Soil details · optional',
+                })}
+              </Text>
               <Text variant="small" tone="muted">
-                Copy these values from your Soil Health Card.
+                {translateCopy(
+                  'refined.copy.copyTheseValuesFromYourSoilHealthCard',
+                  {
+                    defaultValue:
+                      'Copy these values from your Soil Health Card.',
+                  },
+                )}
               </Text>
             </Stack>
             <Pair>
@@ -727,6 +846,9 @@ function WaterSoil({back, farm, go, params, user}) {
             />
             <AdviceResult
               action={nutrients}
+              go={go}
+              topic="soil"
+              crop={crop}
               title={copy(
                 'nutrientResults',
                 'Nutrient guidance',
@@ -739,7 +861,9 @@ function WaterSoil({back, farm, go, params, user}) {
                 'Open Soil Health Card portal',
                 'fertilizer.soilCardLink',
               )}
-              description="soilhealth.dac.gov.in"
+              description={translateCopy('refined.copy.soilhealthDacGovIn', {
+                defaultValue: 'soilhealth.dac.gov.in',
+              })}
               icon="external-link"
               onPress={() =>
                 openPortal.run(() =>
@@ -756,6 +880,7 @@ function WaterSoil({back, farm, go, params, user}) {
 }
 
 function AfterHarvest({back, farm, go, params, user}) {
+  const {t: translateCopy} = useTranslation();
   const copy = useTaskText('afterHarvest');
   const [tab, setTab] = useState(
     params?.tab === 'Transport' ? 'Transport' : 'Storage',
@@ -808,11 +933,17 @@ function AfterHarvest({back, farm, go, params, user}) {
         />
         {tab === 'Storage' ? (
           <Stack>
-            <Text variant="heading">Plan what happens next</Text>
+            <Text variant="heading">
+              {translateCopy('refined.copy.planWhatHappensNext', {
+                defaultValue: 'Plan what happens next',
+              })}
+            </Text>
             <FarmContext farm={farm} go={go} />
             <Field
               label={copy('crop', 'Crop', 'postHarvest.fields.crop')}
-              placeholder="For example, wheat"
+              placeholder={translateCopy('refined.copy.forExampleWheat', {
+                defaultValue: 'For example, wheat',
+              })}
               value={crop}
               onChangeText={setCrop}
             />
@@ -827,7 +958,9 @@ function AfterHarvest({back, farm, go, params, user}) {
             />
             <Select
               label={copy('region', 'Region', 'postHarvest.fields.region')}
-              placeholder="Choose your region"
+              placeholder={translateCopy('refined.copy.chooseYourRegion', {
+                defaultValue: 'Choose your region',
+              })}
               value={region}
               onChange={setRegion}
               options={INDIA_STATES}
@@ -842,10 +975,19 @@ function AfterHarvest({back, farm, go, params, user}) {
               disabled={storage.pending}
             />
             <Text variant="small" tone="muted">
-              Guidance uses your crop details and available weather information.
+              {translateCopy(
+                'refined.copy.guidanceUsesYourCropDetailsAndAvailableWeather',
+                {
+                  defaultValue:
+                    'Guidance uses your crop details and available weather information.',
+                },
+              )}
             </Text>
             <AdviceResult
               action={storage}
+              go={go}
+              topic="storage"
+              crop={crop}
               title={copy(
                 'storageResult',
                 'Storage guidance',
@@ -854,7 +996,9 @@ function AfterHarvest({back, farm, go, params, user}) {
             />
             <Row
               title={copy('pickup', 'Arrange a pickup', 'logistics.create')}
-              description="Post a transport job"
+              description={translateCopy('refined.copy.postATransportJob', {
+                defaultValue: 'Post a transport job',
+              })}
               icon="truck"
               onPress={() => changeTab('Transport')}
             />
@@ -875,6 +1019,7 @@ function AfterHarvest({back, farm, go, params, user}) {
 }
 
 function JobsPanel({partner, user, farm}) {
+  const {t: translateCopy} = useTranslation();
   const copy = useTaskText('logistics');
   const [view, setView] = useState('Available');
   const [jobs, setJobs] = useState(null);
@@ -1024,16 +1169,26 @@ function JobsPanel({partner, user, farm}) {
   if (approvalRequired) {
     return (
       <Stack>
-        <Notice title="Carrier approval required">
-          Your account needs staff approval before you can view or accept
-          pickups.
+        <Notice
+          title={translateCopy('refined.copy.carrierApprovalRequired', {
+            defaultValue: 'Carrier approval required',
+          })}>
+          {translateCopy(
+            'refined.copy.yourAccountNeedsStaffApprovalBeforeYouCan',
+            {
+              defaultValue:
+                'Your account needs staff approval before you can view or accept pickups.',
+            },
+          )}
         </Notice>
         <Result
           error={loadError?.status === 403 ? null : loadError}
           pending={loading}
         />
         <Button
-          label="Check approval"
+          label={translateCopy('refined.copy.checkApproval', {
+            defaultValue: 'Check approval',
+          })}
           variant="secondary"
           onPress={() => loadJobs()}
           disabled={busy}
@@ -1052,13 +1207,23 @@ function JobsPanel({partner, user, farm}) {
             onChange={setView}
           />
           <Text variant="heading">
-            {isAvailable ? 'Find your next pickup' : 'Accepted pickups'}
+            {isAvailable
+              ? translateCopy('refined.copy.findYourNextPickup', {
+                  defaultValue: 'Find your next pickup',
+                })
+              : translateCopy('refined.copy.acceptedPickups', {
+                  defaultValue: 'Accepted pickups',
+                })}
           </Text>
           {isAvailable ? (
             <Field
-              label="Location"
+              label={translateCopy('HomePage.weather.location', {
+                defaultValue: 'Location',
+              })}
               value={locationFilter}
-              placeholder="Choose area"
+              placeholder={translateCopy('refined.copy.chooseArea', {
+                defaultValue: 'Choose area',
+              })}
               onChangeText={setLocationFilter}
             />
           ) : null}
@@ -1071,13 +1236,17 @@ function JobsPanel({partner, user, farm}) {
           <Pair>
             <Field
               label={copy('crop', 'Crop', 'logistics.crop')}
-              placeholder="Crop name"
+              placeholder={translateCopy('refined.copy.cropName', {
+                defaultValue: 'Crop name',
+              })}
               value={crop}
               onChangeText={setCrop}
             />
             <Field
               label={copy('quantity', 'Quantity', 'logistics.quantity')}
-              placeholder="Kilograms"
+              placeholder={translateCopy('refined.copy.kilograms', {
+                defaultValue: 'Kilograms',
+              })}
               keyboardType="decimal-pad"
               value={quantity}
               onChangeText={setQuantity}
@@ -1085,13 +1254,17 @@ function JobsPanel({partner, user, farm}) {
           </Pair>
           <Field
             label={copy('city', 'Pickup city', 'logistics.city')}
-            placeholder="City or village"
+            placeholder={translateCopy('refined.copy.cityOrVillage', {
+              defaultValue: 'City or village',
+            })}
             value={city}
             onChangeText={setCity}
           />
           <Select
             label={copy('state', 'Pickup state', 'logistics.state')}
-            placeholder="Select state"
+            placeholder={translateCopy('news.selectState', {
+              defaultValue: 'Select state',
+            })}
             options={INDIA_STATES}
             value={state}
             onChange={setState}
@@ -1147,7 +1320,9 @@ function JobsPanel({partner, user, farm}) {
       ) : null}
       {partner || loadError ? (
         <Button
-          label="Refresh jobs"
+          label={translateCopy('refined.copy.refreshJobs', {
+            defaultValue: 'Refresh jobs',
+          })}
           variant="secondary"
           icon="refresh-cw"
           onPress={() => loadJobs()}
@@ -1156,8 +1331,12 @@ function JobsPanel({partner, user, farm}) {
       ) : null}
       {partner && isAvailable ? (
         <Row
-          title="Accepted pickups"
-          description="Keep track of the jobs you take"
+          title={translateCopy('refined.copy.acceptedPickups', {
+            defaultValue: 'Accepted pickups',
+          })}
+          description={translateCopy('refined.copy.keepTrackOfTheJobsYouTake', {
+            defaultValue: 'Keep track of the jobs you take',
+          })}
           onPress={() => setView('Accepted')}
         />
       ) : null}
@@ -1193,6 +1372,7 @@ function ensurePdf(file, maxBytes) {
 }
 
 function Documents({back, go, user}) {
+  const {t: translateCopy} = useTranslation();
   const copy = useTaskText('documents');
   const {refreshProfile} = useContext(UserContext);
   const [selectedFile, setSelectedFile] = useState(null);
@@ -1247,13 +1427,25 @@ function Documents({back, go, user}) {
     <Screen title={copy('title', 'Documents', 'documents.header')} back={back}>
       <Stack>
         <Stack gap={4}>
-          <Text variant="heading">Your farm paperwork, together</Text>
+          <Text variant="heading">
+            {translateCopy('refined.copy.yourFarmPaperworkTogether', {
+              defaultValue: 'Your farm paperwork, together',
+            })}
+          </Text>
           <Text variant="small" tone="muted">
-            Keep a document here, then open or translate it when you need it.
+            {translateCopy(
+              'refined.copy.keepADocumentHereThenOpenOrTranslate',
+              {
+                defaultValue:
+                  'Keep a document here, then open or translate it when you need it.',
+              },
+            )}
           </Text>
         </Stack>
         <Button
-          label="Add a document"
+          label={translateCopy('refined.copy.addADocument', {
+            defaultValue: 'Add a document',
+          })}
           icon="plus"
           onPress={choose}
           disabled={pickFile.pending || upload.pending}
@@ -1261,7 +1453,9 @@ function Documents({back, go, user}) {
         <Result error={list.error} pending={list.pending} />
         {list.error ? (
           <Button
-            label="Refresh documents"
+            label={translateCopy('refined.copy.refreshDocuments', {
+              defaultValue: 'Refresh documents',
+            })}
             variant="secondary"
             onPress={() => reload(refreshProfile)}
           />
@@ -1273,7 +1467,9 @@ function Documents({back, go, user}) {
                 <Text variant="label">{documentName(id)}</Text>
                 <Pair>
                   <Button
-                    label="Open original"
+                    label={translateCopy('refined.copy.openOriginal', {
+                      defaultValue: 'Open original',
+                    })}
                     variant="secondary"
                     onPress={() => openDocument(id, refreshProfile, open)}
                   />
@@ -1291,17 +1487,31 @@ function Documents({back, go, user}) {
             </Card>
           ))
         ) : !list.pending && !list.error ? (
-          <Notice title="No documents yet" tone="default">
-            Choose a file from your device.
+          <Notice
+            title={translateCopy('refined.copy.noDocumentsYet', {
+              defaultValue: 'No documents yet',
+            })}
+            tone="default">
+            {translateCopy('refined.copy.chooseAFileFromYourDevice', {
+              defaultValue: 'Choose a file from your device.',
+            })}
           </Notice>
         ) : null}
         <Result error={open.error} pending={open.pending} />
-        <Notice title="Translate from a document" tone="default">
-          Open a saved file and choose Translate. You won’t need to upload it
-          again.
+        <Notice
+          title={translateCopy('refined.copy.translateFromADocument', {
+            defaultValue: 'Translate from a document',
+          })}
+          tone="default">
+          {translateCopy('refined.copy.openASavedFileAndChooseTranslateYou', {
+            defaultValue:
+              'Open a saved file and choose Translate. You won’t need to upload it again.',
+          })}
         </Notice>
         <Row
-          title="Choose a file to upload"
+          title={translateCopy('refined.copy.chooseAFileToUpload', {
+            defaultValue: 'Choose a file to upload',
+          })}
           description={selectedFile?.name || 'No file selected'}
           icon="file-text"
           onPress={upload.pending || pickFile.pending ? undefined : choose}
@@ -1323,11 +1533,15 @@ function Documents({back, go, user}) {
         />
         {upload.data ? (
           <Text variant="small" tone="muted">
-            Document saved.
+            {translateCopy('refined.copy.documentSaved', {
+              defaultValue: 'Document saved.',
+            })}
           </Text>
         ) : null}
         <Button
-          label="Translate a PDF from this device"
+          label={translateCopy('refined.copy.translateAPdfFromThisDevice', {
+            defaultValue: 'Translate a PDF from this device',
+          })}
           variant="ghost"
           onPress={() => go('DocumentTranslate')}
         />
@@ -1336,7 +1550,8 @@ function Documents({back, go, user}) {
   );
 }
 
-function DocumentTranslate({back, params, user}) {
+function DocumentTranslate({back, go, params, user}) {
+  const {t: translateCopy} = useTranslation();
   const copy = useTaskText('documents');
   const [file, setFile] = useState(null);
   const lang = useAdviceLocale();
@@ -1405,9 +1620,15 @@ function DocumentTranslate({back, params, user}) {
       )}
       back={back}>
       <Stack>
-        <Text variant="heading">One document, another language</Text>
+        <Text variant="heading">
+          {translateCopy('refined.copy.oneDocumentAnotherLanguage', {
+            defaultValue: 'One document, another language',
+          })}
+        </Text>
         <Stack gap={4}>
-          <Text variant="label">Document</Text>
+          <Text variant="label">
+            {translateCopy('refined.copy.document', {defaultValue: 'Document'})}
+          </Text>
           <Button
             label={
               file?.name ||
@@ -1436,7 +1657,9 @@ function DocumentTranslate({back, params, user}) {
                 />
               ))}
               <Button
-                label="Choose a PDF from this device"
+                label={translateCopy('refined.copy.chooseAPdfFromThisDevice', {
+                  defaultValue: 'Choose a PDF from this device',
+                })}
                 variant="secondary"
                 onPress={choose}
                 disabled={pickFile.pending}
@@ -1446,8 +1669,12 @@ function DocumentTranslate({back, params, user}) {
         ) : null}
         <Result error={pickFile.error} pending={pickFile.pending} />
         <Select
-          label="Translate into"
-          placeholder="Select language"
+          label={translateCopy('refined.copy.translateInto', {
+            defaultValue: 'Translate into',
+          })}
+          placeholder={translateCopy('refined.copy.selectLanguage', {
+            defaultValue: 'Select language',
+          })}
           options={languages}
           value={target}
           onChange={setTarget}
@@ -1463,26 +1690,45 @@ function DocumentTranslate({back, params, user}) {
         />
         <AdviceResult
           action={translate}
+          go={go}
+          topic="document"
           title={copy(
             'translated',
             'Translated document',
             'documents.translate.translatedDocument',
           )}
         />
-        <Notice title="Keep the original" tone="default">
-          Your original stays available beside its translation.
+        <Notice
+          title={translateCopy('refined.copy.keepTheOriginal', {
+            defaultValue: 'Keep the original',
+          })}
+          tone="default">
+          {translateCopy(
+            'refined.copy.yourOriginalStaysAvailableBesideItsTranslation',
+            {
+              defaultValue:
+                'Your original stays available beside its translation.',
+            },
+          )}
         </Notice>
         {id ? (
           <Button
-            label="Open original PDF"
+            label={translateCopy('refined.copy.openOriginalPdf', {
+              defaultValue: 'Open original PDF',
+            })}
             variant="secondary"
             onPress={() => openDocument(id, refreshProfile, open)}
           />
         ) : null}
         <Result error={open.error} pending={open.pending} />
         <Text variant="small" tone="muted">
-          Check important names, dates and figures against the original
-          document.
+          {translateCopy(
+            'refined.copy.checkImportantNamesDatesAndFiguresAgainstThe',
+            {
+              defaultValue:
+                'Check important names, dates and figures against the original document.',
+            },
+          )}
         </Text>
       </Stack>
     </Screen>

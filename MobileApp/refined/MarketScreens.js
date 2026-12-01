@@ -2,6 +2,7 @@ import React, {useEffect, useState} from 'react';
 import {StyleSheet, View} from 'react-native';
 import {useTranslation} from 'react-i18next';
 import {adviceLang} from '../utils/lang';
+import {askAbout} from './adviceQuestion';
 import {hasMapPoint} from '../utils/place';
 import {
   Button,
@@ -128,7 +129,7 @@ function PriceRows({rows, source}) {
 }
 
 function MarketPrices({farm, location, go}) {
-  const {t} = useTranslation();
+  const {t, i18n} = useTranslation();
   const action = useAction();
   const analysis = useAction();
   const [state, setState] = useState(location.state || '');
@@ -166,7 +167,10 @@ function MarketPrices({farm, location, go}) {
       );
       const result = await request('advice', '/api/market-analysis', {
         method: 'POST',
-        body: {records},
+        body: {
+          records,
+          lang: adviceLang(i18n?.resolvedLanguage, i18n?.language),
+        },
       });
       if (typeof result?.analysis !== 'string' || !result.analysis.trim()) {
         throw new Error('The server did not return a market analysis.');
@@ -290,7 +294,9 @@ function MarketPrices({farm, location, go}) {
             ) ? (
               <Stack>
                 <Button
-                  label="Analyze prices on this page"
+                  label={t('refined.copy.analyzePricesOnThisPage', {
+                    defaultValue: 'Analyze prices on this page',
+                  })}
                   variant="secondary"
                   onPress={analyzePage}
                   disabled={analysis.pending}
@@ -312,10 +318,9 @@ function MarketPrices({farm, location, go}) {
                       icon="message-circle"
                       variant="ghost"
                       onPress={() =>
-                        go('AskNila', {
-                          question: `What should I know about ${
-                            submitted.commodity || 'these'
-                          } mandi prices in ${submitted.state || 'my state'}?`,
+                        askAbout(go, t, 'market', {
+                          crop: submitted.commodity,
+                          state: submitted.state,
                         })
                       }
                     />
@@ -569,8 +574,9 @@ function MarketOutlook({farm, location, switchToPrices, go}) {
                     icon="message-circle"
                     variant="ghost"
                     onPress={() =>
-                      go('AskNila', {
-                        question: `Explain the ${action.data.crop} market outlook in ${action.data.state}.`,
+                      askAbout(go, t, 'market', {
+                        crop: action.data.crop,
+                        state: action.data.state,
                       })
                     }
                   />
@@ -688,7 +694,9 @@ function NearbyStores({farm, location}) {
         <Validation text={validation} />
         {farm?.plotId && hasMapPoint({location}) ? (
           <Row
-            title="Use active plot"
+            title={t('refined.copy.useActivePlot', {
+              defaultValue: 'Use active plot',
+            })}
             description={farm.crop}
             icon="map-pin"
             onPress={action.pending ? undefined : () => findStores('plot')}

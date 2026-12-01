@@ -2,6 +2,7 @@ import i18n from 'i18next';
 import {initReactI18next} from 'react-i18next';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {getDeviceLanguage} from './utils/deviceLanguage';
+import {adviceLang, supportedLanguages} from './utils/lang';
 
 import en from './locales/en.json';
 import hi from './locales/hi.json';
@@ -34,7 +35,8 @@ const initI18n = async () => {
       compatibilityJSON: 'v3',
       resources,
       fallbackLng,
-      lng: storedLang || defaultLang,
+      supportedLngs: supportedLanguages,
+      lng: adviceLang(storedLang, defaultLang),
       interpolation: {
         escapeValue: false,
       },

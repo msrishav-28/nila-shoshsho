@@ -4,6 +4,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import {useTranslation} from 'react-i18next';
 import {theme} from '../theme.config';
 import {adviceLang} from '../utils/lang';
+import {askAbout} from './adviceQuestion';
 import {
   Button,
   Card,
@@ -192,7 +193,7 @@ export function Schemes({back, go, farm, user}) {
               })}
               icon="message-circle"
               variant="secondary"
-              onPress={() => go('AskNila')}
+              onPress={() => askAbout(go, t, 'scheme')}
             />
           </Stack>
         </Columns>
