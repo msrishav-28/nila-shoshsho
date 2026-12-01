@@ -732,5 +732,63 @@
     "plant": "वनस्पती",
     "leafHealth": "पानाचे आरोग्य",
     "treatment": "उपचार"
+  },
+  "refined": {
+    "askNila": {
+      "title": "नीलाला विचारा",
+      "whatHelps": "आज कशात मदत हवी आहे?",
+      "subtitle": "तुमचे पीक, हवामान, बाजारभाव किंवा सरकारी योजनांबद्दल विचारा.",
+      "speak": "बोला",
+      "type": "लिहा",
+      "speakingLanguage": "बोलण्याची भाषा",
+      "yourQuestion": "तुमचा प्रश्न",
+      "typePlaceholder": "तुमचा प्रश्न लिहा",
+      "sendQuestion": "प्रश्न पाठवा",
+      "editQuestion": "प्रश्न बदला",
+      "editWords": "शब्द सुधारा",
+      "tryAgain": "पुन्हा प्रयत्न करा",
+      "nilaAnswer": "नीलाचे उत्तर",
+      "readAloud": "ऐका",
+      "stopReading": "वाचणे थांबवा",
+      "preparingAudio": "ऑडिओ तयार होत आहे…",
+      "listening": "ऐकत आहोत",
+      "listeningHint": "सहज बोला. तपासण्यासाठी तयार झाल्यावर थांबवा.",
+      "micOn": "मायक्रोफोन चालू आहे",
+      "notSentYet": "तुमचा प्रश्न अद्याप पाठवलेला नाही",
+      "stopRecording": "रेकॉर्डिंग थांबवा",
+      "cancelRecording": "रेकॉर्डिंग रद्द करा",
+      "tryAQuestion": "एक प्रश्न विचारून पहा",
+      "stayInControl": "नियंत्रण तुमच्याकडे आहे",
+      "controlHint": "पाठवण्यापूर्वी बोललेले शब्द तपासा. उपलब्ध असल्यास स्रोत दिसतात.",
+      "reviewTitle": "तुमचा प्रश्न तपासा",
+      "meantThis": "तुम्हाला हेच म्हणायचे होते का?",
+      "correctWords": "पाठवण्यापूर्वी शब्द दुरुस्त करा.",
+      "yourWords": "तुमचे शब्द",
+      "promptCropTitle": "या पिकाची काळजी कशी घ्यावी?",
+      "promptCropDesc": "तुमचे पीक आणि दिसणारी लक्षणे सांगा",
+      "promptPriceTitle": "बाजारभाव काय आहे?",
+      "promptPriceDesc": "पीक आणि बाजार निवडा",
+      "promptSchemeTitle": "मी कोणत्या योजनांसाठी अर्ज करू शकतो?",
+      "promptSchemeDesc": "तुमचे राज्य आणि शेताची माहिती वापरा"
+    },
+    "cropCare": {
+      "takePhoto": "फोटो काढा",
+      "takeAnotherPhoto": "दुसरा फोटो काढा",
+      "choosePhoto": "फोटो निवडा",
+      "chooseAnotherPhoto": "दुसरा फोटो निवडा",
+      "reviewPhoto": "तुमचा फोटो तपासा",
+      "checkPhoto": "हा फोटो तपासा",
+      "checkingPhoto": "फोटो तपासत आहे…",
+      "closerLook": "पिकाची जवळून तपासणी",
+      "closerLookHint": "बाधित पानाचा दिवसाच्या उजेडात स्पष्ट फोटो घ्या.",
+      "resultTitle": "पीक फोटो तपासणी",
+      "plant": "पीक",
+      "possibleIssue": "संभाव्य समस्या",
+      "leafCondition": "पानाची स्थिती",
+      "askNila": "याबद्दल नीलाला विचारा"
+    },
+    "market": {
+      "askNila": "याबद्दल नीलाला विचारा"
+    }
   }
 }

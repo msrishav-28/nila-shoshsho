@@ -3,7 +3,7 @@ import os
 from flask import Blueprint, jsonify, request
 import requests
 from app.deadline import provider_timeout
-from app.speech import SpeechUnavailable, synthesize
+from app.speech import SpeechUnavailable, clean_speech_text, synthesize
 
 voice_bp = Blueprint("voice", __name__)
 TIMEOUT = 30
@@ -94,11 +94,14 @@ def text_to_speech():
         return jsonify({"error": "text is required"}), 400
     if len(text) > 2400:
         return jsonify(error="Use at most 2400 characters per speech request"), 400
+    spoken_text = clean_speech_text(text)
+    if not spoken_text:
+        return jsonify({"error": "text is required"}), 400
     lang = _lang(body.get("lang"))
     if lang is None:
         return jsonify(error="Unsupported voice language"), 400
     try:
-        audio = synthesize(text, lang)
+        audio = synthesize(spoken_text, lang)
     except SpeechUnavailable as err:
         return jsonify(error=str(err)), err.status
     return jsonify(audio_base64=base64.b64encode(audio).decode("ascii"), language=lang)

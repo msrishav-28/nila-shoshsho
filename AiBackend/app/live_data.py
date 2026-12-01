@@ -13,11 +13,28 @@ from app.met_forecast import near_term_forecast
 TIMEOUT = 20
 FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
 CUSTOMER_FORECAST_URL = "https://customer-api.open-meteo.com/v1/forecast"
-_MARKET_QUESTION = re.compile(r"\b(?:prices?|mandi|market rates?)\b|मंडी|भाव")
-_WEATHER_QUESTION = re.compile(
-    r"\b(?:weather|forecast)\b|\b(?:will it rain|rain today|rain tomorrow|temperature now)\b|मौसम|बारिश होगी"
+_MARKET_QUESTION = re.compile(
+    r"\b(?:prices?|mandi|market\s*rates?|rates?)\b|"
+    r"मंडी|भाव|बाजार|बाज़ार|दाम|दर|"
+    r"விலை|சந்தை|"
+    r"দাম|দর|বাজার|মান্ডি|"
+    r"ಬೆಲೆ|ಮಾರುಕಟ್ಟೆ|ಮಂಡಿ|"
+    r"ధర|మార్కెట్|మండి|"
+    r"വില|വിപണി|മണ്ടി"
 )
-_DAILY_QUESTION = re.compile(r"\b(?:tomorrow|next week|next \d+ days|this week)\b|कल")
+_WEATHER_QUESTION = re.compile(
+    r"\b(?:weather|forecast|rain|rainfall|temperature|storm|humidity|wind)\b|"
+    r"मौसम|बारिश|वर्षा|बरसात|तापमान|हवामान|पाऊस|"
+    r"வானிலை|மழை|வெப்பநிலை|"
+    r"আবহাওয়া|বৃষ্টি|তাপমাত্রা|"
+    r"ಹವಾಮಾನ|ಮಳೆ|ತಾಪಮಾನ|"
+    r"వాతావరణం|వర్షం|ఉష్ణోగ్రత|"
+    r"കാലാവസ്ഥ|മഴ|താപനില"
+)
+_DAILY_QUESTION = re.compile(
+    r"\b(?:tomorrow|next week|next \d+ days|this week|will it rain|rain|rainfall|forecast)\b|"
+    r"कल|बारिश|वर्षा|बरसात|पाऊस|மழை|বৃষ্টি|ಮಳೆ|వర్షం|മഴ"
+)
 
 
 def _weather_data(kind, params):
@@ -188,7 +205,7 @@ def reverse_state(lat, lon):
     return address.get("state") or ""
 
 
-def live_facts(question, profile):
+def live_facts(question, profile, plot=None):
     text = (question or "").lower()
     chunks = []
     sources = []
@@ -196,6 +213,11 @@ def live_facts(question, profile):
     state = (profile or {}).get("state") or ""
     lat = (profile or {}).get("lat") or 0
     lon = (profile or {}).get("lon") or 0
+    if (not lat or not lon) and isinstance(plot, dict):
+        plot_lat = plot.get("lat") or 0
+        plot_lon = plot.get("lon") or 0
+        if plot_lat and plot_lon:
+            lat, lon = plot_lat, plot_lon
     if _MARKET_QUESTION.search(text):
         records = []
         if state:
@@ -207,6 +229,10 @@ def live_facts(question, profile):
                 ),
                 None,
             )
+            if not commodity and isinstance(plot, dict):
+                plot_crop = str(plot.get("crop") or "").lower().strip()
+                if plot_crop in COMMODITY_ALIASES:
+                    commodity = plot_crop
             try:
                 rows = fetch_mandi_page(commodity=commodity, state=state, limit=8)[
                     "records"
@@ -232,7 +258,9 @@ def live_facts(question, profile):
         weather = None
         if lat and lon:
             if _DAILY_QUESTION.search(text):
-                weather = fetch_daily_weather(lat, lon)
+                weather = fetch_daily_weather(lat, lon) or fetch_current_weather(
+                    lat, lon
+                )
             else:
                 weather = fetch_current_weather(lat, lon) or near_term_forecast(
                     lat, lon

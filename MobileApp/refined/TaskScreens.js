@@ -13,7 +13,6 @@ import {
   useWindowDimensions,
 } from 'react-native';
 import {useTranslation} from 'react-i18next';
-import Markdown from 'react-native-markdown-display';
 import {UserContext} from '../context/UserContext';
 import {theme} from '../theme.config';
 import {adviceLang, adviceLangName} from '../utils/lang';
@@ -27,7 +26,6 @@ import {
 import {
   documentName,
   freshDocumentUrl,
-  isHttpsDocument,
   savedDocuments,
 } from './documents';
 import {submissionKey} from './plots';
@@ -38,6 +36,7 @@ import {
   Card,
   Field,
   Icon,
+  MarkdownText,
   Notice,
   Result,
   Row,
@@ -216,9 +215,7 @@ function AdviceResult({action, title}) {
       <Card>
         <Stack gap={8}>
           <Text variant="heading">{title}</Text>
-          <Markdown style={markdownStyles} onLinkPress={isHttpsDocument}>
-            {content}
-          </Markdown>
+          <MarkdownText>{content}</MarkdownText>
           {data.rate_available === false ? (
             <Text variant="caption" tone="muted">
               Field-specific application rates are unavailable.
@@ -1505,15 +1502,6 @@ export function TaskScreen({screen, ...props}) {
   const Component = screens[screen];
   return Component ? <Component {...props} /> : null;
 }
-
-const markdownStyles = {
-  body: {
-    color: theme.ink,
-    fontFamily: theme.font.regular,
-    fontSize: 15,
-    lineHeight: 22,
-  },
-};
 
 const styles = StyleSheet.create({
   pair: {flexDirection: 'row', gap: 12},

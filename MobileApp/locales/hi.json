@@ -731,5 +731,63 @@
     "plant": "पौधा",
     "leafHealth": "पत्ते का स्वास्थ्य",
     "treatment": "उपचार"
+  },
+  "refined": {
+    "askNila": {
+      "title": "नीला से पूछें",
+      "whatHelps": "आज किस बात में मदद चाहिए?",
+      "subtitle": "अपनी फसल, मौसम, मंडी भाव या सरकारी सहायता के बारे में पूछें।",
+      "speak": "बोलें",
+      "type": "लिखें",
+      "speakingLanguage": "बोलने की भाषा",
+      "yourQuestion": "आपका सवाल",
+      "typePlaceholder": "अपना सवाल लिखें",
+      "sendQuestion": "सवाल भेजें",
+      "editQuestion": "सवाल बदलें",
+      "editWords": "शब्द सुधारें",
+      "tryAgain": "फिर से कोशिश करें",
+      "nilaAnswer": "नीला का जवाब",
+      "readAloud": "सुनें",
+      "stopReading": "पढ़ना बंद करें",
+      "preparingAudio": "ऑडियो तैयार हो रहा है…",
+      "listening": "आपकी बात सुन रहे हैं",
+      "listeningHint": "स्वाभाविक रूप से बोलें। जांचने के लिए तैयार होने पर रोकें।",
+      "micOn": "माइक चालू है",
+      "notSentYet": "आपका सवाल अभी भेजा नहीं गया है",
+      "stopRecording": "रिकॉर्डिंग रोकें",
+      "cancelRecording": "रिकॉर्डिंग रद्द करें",
+      "tryAQuestion": "एक सवाल आज़माएँ",
+      "stayInControl": "नियंत्रण आपके हाथ में है",
+      "controlHint": "भेजने से पहले बोले गए शब्द जांच लें। उपलब्ध होने पर स्रोत दिखते हैं।",
+      "reviewTitle": "अपने सवाल की जांच करें",
+      "meantThis": "क्या आपका यही मतलब था?",
+      "correctWords": "भेजने से पहले कोई भी शब्द सुधार लें।",
+      "yourWords": "आपके शब्द",
+      "promptCropTitle": "इस फसल की देखभाल कैसे करें?",
+      "promptCropDesc": "अपनी फसल और जो दिख रहा है उससे शुरू करें",
+      "promptPriceTitle": "मंडी भाव क्या है?",
+      "promptPriceDesc": "फसल और मंडी चुनें",
+      "promptSchemeTitle": "मैं किन योजनाओं के लिए आवेदन कर सकता हूँ?",
+      "promptSchemeDesc": "अपने राज्य और खेत की जानकारी उपयोग करें"
+    },
+    "cropCare": {
+      "takePhoto": "फोटो खींचें",
+      "takeAnotherPhoto": "दूसरी फोटो खींचें",
+      "choosePhoto": "फोटो चुनें",
+      "chooseAnotherPhoto": "दूसरी फोटो चुनें",
+      "reviewPhoto": "अपनी फोटो जांचें",
+      "checkPhoto": "इस फोटो की जांच करें",
+      "checkingPhoto": "फोटो की जांच हो रही है…",
+      "closerLook": "अपनी फसल को करीब से देखें",
+      "closerLookHint": "प्रभावित पत्ती की साफ फोटो लें। दिन की रोशनी में फोकस रखें।",
+      "resultTitle": "फसल फोटो जांच",
+      "plant": "पौधा",
+      "possibleIssue": "संभावित समस्या",
+      "leafCondition": "पत्ती की स्थिति",
+      "askNila": "इस बारे में नीला से पूछें"
+    },
+    "market": {
+      "askNila": "इस बारे में नीला से पूछें"
+    }
   }
 }

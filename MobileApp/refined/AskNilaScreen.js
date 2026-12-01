@@ -9,6 +9,7 @@ import {
 import {useTranslation} from 'react-i18next';
 import {theme} from '../theme.config';
 import {adviceLang} from '../utils/lang';
+import {cleanSpeechText} from '../utils/markdown';
 import {readVoicePreference} from './accountPreferences';
 import {appendFile, playVoice, recordVoice} from './device';
 import {message, request} from './data';
@@ -19,6 +20,7 @@ import {
   Columns,
   Field,
   Icon,
+  MarkdownText,
   Notice,
   Row,
   Screen,
@@ -54,6 +56,7 @@ const prompts = [
 const liveFeedLabels = {market_prices: 'mandi prices', weather: 'weather'};
 
 function Answer({entry, lang}) {
+  const {t} = useTranslation();
   const stopPlayback = useRef(null);
   const mounted = useRef(true);
   const [busy, setBusy] = useState(false);
@@ -76,9 +79,13 @@ function Answer({entry, lang}) {
     setBusy(true);
     setError('');
     try {
+      const spokenText = cleanSpeechText(entry.answer).slice(0, 2400);
+      if (!spokenText) {
+        throw new Error('Read-aloud is unavailable for this answer.');
+      }
       const data = await request('advice', '/voice/tts', {
         method: 'POST',
-        body: {text: entry.answer.slice(0, 2400), lang},
+        body: {text: spokenText, lang},
       });
       if (!data?.audio_base64) {
         throw new Error('Read-aloud is unavailable for this answer.');
@@ -110,10 +117,14 @@ function Answer({entry, lang}) {
   }
   return (
     <Card>
-      <Text variant="section">Your question</Text>
+      <Text variant="section">
+        {t('refined.askNila.yourQuestion', {defaultValue: 'Your question'})}
+      </Text>
       <Text>{entry.question}</Text>
-      <Text variant="section">Nila’s answer</Text>
-      <Text selectable>{entry.answer}</Text>
+      <Text variant="section">
+        {t('refined.askNila.nilaAnswer', {defaultValue: 'Nila’s answer'})}
+      </Text>
+      <MarkdownText>{entry.answer}</MarkdownText>
       {entry.sources.map((source, index) => {
         const title =
           typeof source === 'string' ? source : source?.source || source?.title;
@@ -140,7 +151,13 @@ function Answer({entry, lang}) {
       })}
       <Button
         label={
-          playing ? 'Stop reading' : busy ? 'Preparing audio…' : 'Read aloud'
+          playing
+            ? t('refined.askNila.stopReading', {defaultValue: 'Stop reading'})
+            : busy
+            ? t('refined.askNila.preparingAudio', {
+                defaultValue: 'Preparing audio…',
+              })
+            : t('refined.askNila.readAloud', {defaultValue: 'Read aloud'})
         }
         icon={playing ? 'square' : 'volume-2'}
         variant="ghost"
@@ -157,11 +174,12 @@ export function AskNilaScreen({
   back,
   go,
   user,
+  farm,
   voiceDraft = '',
   setVoiceDraft,
   offline,
 }) {
-  const {i18n} = useTranslation();
+  const {t, i18n} = useTranslation();
   const [stage, setStage] = useState(
     voiceDraft || params?.question ? 'compose' : 'start',
   );
@@ -328,10 +346,38 @@ export function AskNilaScreen({
     setBusy('Sending question…');
     setError('');
     try {
+      const plot = farm
+        ? {
+            ...(farm.crop ? {crop: farm.crop} : {}),
+            ...(Number.isFinite(Number(farm.areaAcres ?? farm.acres)) &&
+            Number(farm.areaAcres ?? farm.acres) > 0
+              ? {area_acres: Number(farm.areaAcres ?? farm.acres)}
+              : {}),
+            ...(farm.sowingDate ? {sowing_date: farm.sowingDate} : {}),
+            ...(Number.isFinite(Number(farm.location?.lat ?? farm.lat)) &&
+            Number.isFinite(Number(farm.location?.lon ?? farm.lon)) &&
+            (Number(farm.location?.lat ?? farm.lat) !== 0 ||
+              Number(farm.location?.lon ?? farm.lon) !== 0)
+              ? {
+                  lat: Number(farm.location?.lat ?? farm.lat),
+                  lon: Number(farm.location?.lon ?? farm.lon),
+                }
+              : {}),
+          }
+        : null;
+      const recentHistory = history
+        .slice(-4)
+        .map(item => ({question: item.question, answer: item.answer}));
       const data = await request('advice', '/chatbot/ask', {
         method: 'POST',
         signal: controller.signal,
-        body: {question, lang: speechLanguage, has_image: false},
+        body: {
+          question,
+          lang: speechLanguage,
+          has_image: false,
+          ...(plot && Object.keys(plot).length ? {plot} : {}),
+          ...(recentHistory.length ? {history: recentHistory} : {}),
+        },
       });
       if (controller.signal.aborted) {
         return;
@@ -382,7 +428,9 @@ export function AskNilaScreen({
 
   const language = (
     <Select
-      label="Speaking language"
+      label={t('refined.askNila.speakingLanguage', {
+        defaultValue: 'Speaking language',
+      })}
       value={lang}
       options={languages}
       onChange={setLang}
@@ -400,29 +448,44 @@ export function AskNilaScreen({
   if (stage === 'listening') {
     return (
       <Screen
-        title="Ask Nila"
+        title={t('refined.askNila.title', {defaultValue: 'Ask Nila'})}
         back={() => cancelRecording(draft ? 'compose' : 'start')}>
         <Stack style={styles.center} gap={12}>
           <View style={styles.mic}>
             <Icon name="mic" size={34} />
           </View>
-          <Text variant="title">Listening to you</Text>
+          <Text variant="title">
+            {t('refined.askNila.listening', {defaultValue: 'Listening to you'})}
+          </Text>
           <Text tone="muted">
-            Speak naturally. Stop when you are ready to review.
+            {t('refined.askNila.listeningHint', {
+              defaultValue:
+                'Speak naturally. Stop when you are ready to review.',
+            })}
           </Text>
         </Stack>
         {language}
-        <Notice title="Microphone is on" tone="green">
-          Your question is not sent yet
+        <Notice
+          title={t('refined.askNila.micOn', {
+            defaultValue: 'Microphone is on',
+          })}
+          tone="green">
+          {t('refined.askNila.notSentYet', {
+            defaultValue: 'Your question is not sent yet',
+          })}
         </Notice>
         <Button
-          label="Stop recording"
+          label={t('refined.askNila.stopRecording', {
+            defaultValue: 'Stop recording',
+          })}
           icon="square"
           onPress={stopRecording}
           disabled={Boolean(busy)}
         />
         <Button
-          label="Cancel recording"
+          label={t('refined.askNila.cancelRecording', {
+            defaultValue: 'Cancel recording',
+          })}
           variant="secondary"
           onPress={() => cancelRecording(draft ? 'compose' : 'start')}
         />
@@ -443,23 +506,41 @@ export function AskNilaScreen({
     const retry = connection || unavailable;
     return (
       <Screen
-        title={retry ? 'Ask Nila' : 'Review your question'}
+        title={
+          retry
+            ? t('refined.askNila.title', {defaultValue: 'Ask Nila'})
+            : t('refined.askNila.reviewTitle', {
+                defaultValue: 'Review your question',
+              })
+        }
         back={() => setStage('compose')}>
         <Text variant="title">
           {unavailable
             ? 'Live data is unavailable'
             : connection
             ? 'Your question is safe here'
-            : 'Is this what you meant?'}
+            : t('refined.askNila.meantThis', {
+                defaultValue: 'Is this what you meant?',
+              })}
         </Text>
         <Text tone="muted">
           {unavailable
             ? 'Your question is saved here. You can try again later or edit it.'
             : connection
             ? 'We could not get an answer. You can try again or edit your question.'
-            : 'Correct any words before you send.'}
+            : t('refined.askNila.correctWords', {
+                defaultValue: 'Correct any words before you send.',
+              })}
         </Text>
-        <Notice title={retry ? 'Your question' : 'Your words'} tone="default">
+        <Notice
+          title={
+            retry
+              ? t('refined.askNila.yourQuestion', {
+                  defaultValue: 'Your question',
+                })
+              : t('refined.askNila.yourWords', {defaultValue: 'Your words'})
+          }
+          tone="default">
           {draft}
         </Notice>
         {error ? (
@@ -468,13 +549,25 @@ export function AskNilaScreen({
           </Text>
         ) : null}
         <Button
-          label={retry ? 'Try again' : 'Send question'}
+          label={
+            retry
+              ? t('refined.askNila.tryAgain', {defaultValue: 'Try again'})
+              : t('refined.askNila.sendQuestion', {
+                  defaultValue: 'Send question',
+                })
+          }
           icon={retry ? 'refresh-cw' : 'send'}
           onPress={send}
           disabled={Boolean(busy)}
         />
         <Button
-          label={retry ? 'Edit question' : 'Edit words'}
+          label={
+            retry
+              ? t('refined.askNila.editQuestion', {
+                  defaultValue: 'Edit question',
+                })
+              : t('refined.askNila.editWords', {defaultValue: 'Edit words'})
+          }
           icon="edit-3"
           variant="secondary"
           onPress={() => setStage('compose')}
@@ -499,24 +592,33 @@ export function AskNilaScreen({
   }
 
   return (
-    <Screen title="Ask Nila" back={back} kind="wide">
+    <Screen
+      title={t('refined.askNila.title', {defaultValue: 'Ask Nila'})}
+      back={back}
+      kind="wide">
       <Columns>
         <Stack>
-          <Text variant="title">What would help today?</Text>
+          <Text variant="title">
+            {t('refined.askNila.whatHelps', {
+              defaultValue: 'What would help today?',
+            })}
+          </Text>
           <Text tone="muted">
-            Ask about your crop, the weather, market prices or government
-            support.
+            {t('refined.askNila.subtitle', {
+              defaultValue:
+                'Ask about your crop, the weather, market prices or government support.',
+            })}
           </Text>
           <View style={styles.actions}>
             <Button
-              label="Speak"
+              label={t('refined.askNila.speak', {defaultValue: 'Speak'})}
               icon="mic"
               style={styles.grow}
               onPress={startRecording}
               disabled={Boolean(busy)}
             />
             <Button
-              label="Type"
+              label={t('refined.askNila.type', {defaultValue: 'Type'})}
               icon="edit-3"
               style={styles.grow}
               onPress={() => setStage('compose')}
@@ -528,8 +630,12 @@ export function AskNilaScreen({
           {stage === 'compose' ? (
             <Stack>
               <Field
-                label="Your question"
-                placeholder="Type your question"
+                label={t('refined.askNila.yourQuestion', {
+                  defaultValue: 'Your question',
+                })}
+                placeholder={t('refined.askNila.typePlaceholder', {
+                  defaultValue: 'Type your question',
+                })}
                 value={draft}
                 onChangeText={editDraft}
                 autoFocus={!busy && !history.length}
@@ -537,7 +643,9 @@ export function AskNilaScreen({
                 editable={!busy}
               />
               <Button
-                label="Send question"
+                label={t('refined.askNila.sendQuestion', {
+                  defaultValue: 'Send question',
+                })}
                 icon="send"
                 onPress={send}
                 disabled={!draft.trim() || Boolean(busy)}
@@ -558,7 +666,11 @@ export function AskNilaScreen({
             ))
           ) : (
             <Card>
-              <Text variant="section">Try a question</Text>
+              <Text variant="section">
+                {t('refined.askNila.tryAQuestion', {
+                  defaultValue: 'Try a question',
+                })}
+              </Text>
               {prompts.map(([question, subtitle, icon]) => (
                 <Row
                   key={question}
@@ -575,9 +687,14 @@ export function AskNilaScreen({
               ))}
             </Card>
           )}
-          <Notice title="You stay in control">
-            Review spoken words before sending. Answers show sources when
-            available.
+          <Notice
+            title={t('refined.askNila.stayInControl', {
+              defaultValue: 'You stay in control',
+            })}>
+            {t('refined.askNila.controlHint', {
+              defaultValue:
+                'Review spoken words before sending. Answers show sources when available.',
+            })}
           </Notice>
           {callbackPilot ? (
             <Row

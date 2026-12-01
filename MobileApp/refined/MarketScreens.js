@@ -8,6 +8,7 @@ import {
   Card,
   Columns,
   Field,
+  MarkdownText,
   Notice,
   Row,
   Screen,
@@ -126,7 +127,7 @@ function PriceRows({rows, source}) {
   ));
 }
 
-function MarketPrices({farm, location}) {
+function MarketPrices({farm, location, go}) {
   const {t} = useTranslation();
   const action = useAction();
   const analysis = useAction();
@@ -303,7 +304,21 @@ function MarketPrices({farm, location}) {
                     {analysis.data.asOf ? (
                       <Text variant="caption">{analysis.data.asOf}</Text>
                     ) : null}
-                    <Text>{analysis.data.analysis}</Text>
+                    <MarkdownText>{analysis.data.analysis}</MarkdownText>
+                    <Button
+                      label={t('refined.market.askNila', {
+                        defaultValue: 'Ask Nila about this',
+                      })}
+                      icon="message-circle"
+                      variant="ghost"
+                      onPress={() =>
+                        go('AskNila', {
+                          question: `What should I know about ${
+                            submitted.commodity || 'these'
+                          } mandi prices in ${submitted.state || 'my state'}?`,
+                        })
+                      }
+                    />
                   </Card>
                 ) : null}
               </Stack>
@@ -435,7 +450,7 @@ function PriceComparison({farm, location}) {
   );
 }
 
-function MarketOutlook({farm, location, switchToPrices}) {
+function MarketOutlook({farm, location, switchToPrices, go}) {
   const {t, i18n} = useTranslation();
   const action = useAction();
   const [crop, setCrop] = useState(commodityValue(farm?.crop));
@@ -541,12 +556,24 @@ function MarketOutlook({farm, location, switchToPrices}) {
                       state: action.data.state,
                     })}
                   </Text>
-                  <Text variant="small">{insight}</Text>
+                  <MarkdownText variant="small">{insight}</MarkdownText>
                   <Text variant="caption">
                     {[action.data.result?.source, action.data.result?.asOf]
                       .filter(value => firstText(value))
                       .join(' · ')}
                   </Text>
+                  <Button
+                    label={t('refined.market.askNila', {
+                      defaultValue: 'Ask Nila about this',
+                    })}
+                    icon="message-circle"
+                    variant="ghost"
+                    onPress={() =>
+                      go('AskNila', {
+                        question: `Explain the ${action.data.crop} market outlook in ${action.data.state}.`,
+                      })
+                    }
+                  />
                 </Stack>
               </Card>
             ) : null}
@@ -793,7 +820,7 @@ function MarketWorkspace({params, back, go, farm, user}) {
           onChange={setCurrent}
         />
         <View style={current !== 'Prices' && styles.hidden}>
-          <MarketPrices farm={farm} location={location} />
+          <MarketPrices farm={farm} location={location} go={go} />
         </View>
         <View style={current !== 'Compare' && styles.hidden}>
           <PriceComparison farm={farm} location={location} />
@@ -803,6 +830,7 @@ function MarketWorkspace({params, back, go, farm, user}) {
             farm={farm}
             location={location}
             switchToPrices={() => setCurrent('Prices')}
+            go={go}
           />
         </View>
         <View style={current !== 'Stores' && styles.hidden}>

@@ -836,5 +836,63 @@
     "confirm": "নিশ্চিত করুন",
     "yes": "হ্যাঁ",
     "no": "না"
+  },
+  "refined": {
+    "askNila": {
+      "title": "নীলাকে জিজ্ঞাসা করুন",
+      "whatHelps": "আজ কী সাহায্য লাগবে?",
+      "subtitle": "আপনার ফসল, আবহাওয়া, বাজারদর বা সরকারি সহায়তা সম্পর্কে জিজ্ঞাসা করুন।",
+      "speak": "বলুন",
+      "type": "লিখুন",
+      "speakingLanguage": "কথা বলার ভাষা",
+      "yourQuestion": "আপনার প্রশ্ন",
+      "typePlaceholder": "আপনার প্রশ্ন লিখুন",
+      "sendQuestion": "প্রশ্ন পাঠান",
+      "editQuestion": "প্রশ্ন সম্পাদনা করুন",
+      "editWords": "শব্দ ঠিক করুন",
+      "tryAgain": "আবার চেষ্টা করুন",
+      "nilaAnswer": "নীলার উত্তর",
+      "readAloud": "শুনুন",
+      "stopReading": "পড়া থামান",
+      "preparingAudio": "অডিও তৈরি হচ্ছে…",
+      "listening": "শোনা হচ্ছে",
+      "listeningHint": "স্বাভাবিকভাবে বলুন। যাচাই করতে প্রস্তুত হলে থামান।",
+      "micOn": "মাইক্রোফোন চালু আছে",
+      "notSentYet": "আপনার প্রশ্ন এখনো পাঠানো হয়নি",
+      "stopRecording": "রেকর্ডিং থামান",
+      "cancelRecording": "রেকর্ডিং বাতিল করুন",
+      "tryAQuestion": "একটি প্রশ্ন চেষ্টা করুন",
+      "stayInControl": "নিয়ন্ত্রণ আপনার হাতেই",
+      "controlHint": "পাঠানোর আগে বলা কথা যাচাই করুন।",
+      "reviewTitle": "আপনার প্রশ্ন যাচাই করুন",
+      "meantThis": "আপনি কি এটাই বোঝাতে চেয়েছেন?",
+      "correctWords": "পাঠানোর আগে কোনো শব্দ ভুল থাকলে ঠিক করুন।",
+      "yourWords": "আপনার কথা",
+      "promptCropTitle": "এই ফসলের যত্ন কীভাবে নেব?",
+      "promptCropDesc": "আপনার ফসল এবং যা দেখছেন তা দিয়ে শুরু করুন",
+      "promptPriceTitle": "মান্ডির দাম কত?",
+      "promptPriceDesc": "ফসল ও বাজার বেছে নিন",
+      "promptSchemeTitle": "কোন কোন প্রকল্পে আবেদন করতে পারি?",
+      "promptSchemeDesc": "আপনার রাজ্য ও খামারের তথ্য ব্যবহার করুন"
+    },
+    "cropCare": {
+      "takePhoto": "ছবি তুলুন",
+      "takeAnotherPhoto": "আরেকটি ছবি তুলুন",
+      "choosePhoto": "ছবি বেছে নিন",
+      "chooseAnotherPhoto": "অন্য ছবি বেছে নিন",
+      "reviewPhoto": "আপনার ছবি যাচাই করুন",
+      "checkPhoto": "এই ছবিটি পরীক্ষা করুন",
+      "checkingPhoto": "ছবি পরীক্ষা করা হচ্ছে…",
+      "closerLook": "ফসল কাছ থেকে দেখুন",
+      "closerLookHint": "দিনের আলোয় আক্রান্ত পাতার পরিষ্কার ছবি তুলুন।",
+      "resultTitle": "ফসলের ছবি পরীক্ষা",
+      "plant": "গাছ",
+      "possibleIssue": "সম্ভাব্য সমস্যা",
+      "leafCondition": "পাতার অবস্থা",
+      "askNila": "এই বিষয়ে নীলাকে জিজ্ঞাসা করুন"
+    },
+    "market": {
+      "askNila": "এই বিষয়ে নীলাকে জিজ্ঞাসা করুন"
+    }
   }
 }

@@ -24,6 +24,7 @@ jest.mock('./ui', () =>
       'Columns',
       'Field',
       'Icon',
+      'MarkdownText',
       'Notice',
       'Row',
       'Screen',

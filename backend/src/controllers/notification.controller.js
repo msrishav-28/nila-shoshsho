@@ -114,8 +114,29 @@ export const markNotificationRead = async (req, res) => {
 
 export const ingestWeatherAlert = async (req, res) => {
   try {
-    const lat = Number(req.user.lat);
-    const lon = Number(req.user.lon);
+    let lat = Number(req.user.lat);
+    let lon = Number(req.user.lon);
+    if (
+      !Number.isFinite(lat) ||
+      !Number.isFinite(lon) ||
+      Math.abs(lat) > 90 ||
+      Math.abs(lon) > 180 ||
+      (!lat && !lon)
+    ) {
+      const sql = getSql();
+      const [plot] = await sql`
+        SELECT lat, lon
+        FROM farm_plots
+        WHERE farmer_id = ${req.user.neon_user_id}
+          AND (lat <> 0 OR lon <> 0)
+        ORDER BY created_at DESC
+        LIMIT 1
+      `;
+      if (plot) {
+        lat = Number(plot.lat);
+        lon = Number(plot.lon);
+      }
+    }
     if (
       !Number.isFinite(lat) ||
       !Number.isFinite(lon) ||
@@ -125,7 +146,7 @@ export const ingestWeatherAlert = async (req, res) => {
     ) {
       return res.status(400).json({
         success: false,
-        message: "Add your location in profile to receive weather alerts",
+        message: "Add your location in profile or farm setup to receive weather alerts",
       });
     }
 

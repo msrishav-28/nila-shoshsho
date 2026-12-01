@@ -1,78 +1,75 @@
 {
-    "settings": "Settings",
-    "profile_complete": "Your profile is {{progress}}% complete. Let’s finish planting the details for a better experience.",
-    "update_profile": "Update Profile",
-    "document": "Documents",
-    "change_language": "Change Language",
-    "change_password": "Change Password",
-    "logout": "Logout",
-  
-    "langPage": {
-      "title": "Change Language",
-      "desc": "Choose your app language. Your spoken languages are shown below.",
-      "select": "Select Language",
-      "current": "Current: {{lang}}",
-      "btn": "Change Language",
-      "no_select_title": "No Language selected",
-      "no_select_msg": "Please select a language",
-      "success_title": "Language Changed",
-      "success_msg": "App Language set to {{lang}}",
-      "success" : "Success",
-      "err_title": "Error",
-      "err_lang" : "Error loading language",
-      "err_msg": "Could not change language",
-      "spoken_title": "Spoken Languages",
-      "no_spoken": "No spoken languages added in your profile",
-      "fail" : "Failed to change language"
-    },
-
-    "lang" :{
-        "english" : "English",
-        "hindi" : "Hindi",
-        "marathi" : "Marathi",
-        "tamil" : "Tamil",
-        "bengali" : "Bengali",
-        "kannada" : "Kannada",
-        "telugu" : "Telugu",
-        "malayalam" : "Malayalam"
-    },
-
-        "UpPage": {
-          "title": "Update Profile",
-          "desc": "Update your profile details to keep your information current.",
-          "username_placeholder": "Username*",
-          "bio_placeholder": "Bio",
-          "languages_spoken_label": "Languages Spoken",
-          "language_picker_placeholder": "Select Language",
-          "no_languages_added": "No languages added",
-          "address_placeholder": "Address",
-          "city_placeholder": "City",
-          "state_placeholder": "State",
-          "country_placeholder": "Country",
-          "pincode_placeholder": "Pincode",
-          "facebook_placeholder": "Facebook URL",
-          "instagram_placeholder": "Instagram URL",
-          "gov_id_name_placeholder": "Government ID Name (e.g., Aadhaar)",
-          "gov_id_value_placeholder": "Government ID Value",
-          "change_picture_text": "Change Picture",
-          "edit_profile_pic_error": "Image Picker Error",
-          "image_picker_error_msg": "Something went wrong while selecting the image.",
-          "profile_pic_updated": "Profile picture updated!",
-          "update_failed": "Update Failed",
-          "update_profile_button": "Update Profile",
-          "loading_text": "Updating...",
-          "profile_updated_success_msg": "Profile updated successfully",
-          "profile_updated_error_msg": "An error occurred during profile update",
-          "language_added_msg": "Language added to your profile.",
-          "language_remove_msg": "Remove Language",
-          "add" : "Add"
-        },
-    "HomePage": {
+  "settings": "Settings",
+  "profile_complete": "Your profile is {{progress}}% complete. Let’s finish planting the details for a better experience.",
+  "update_profile": "Update Profile",
+  "document": "Documents",
+  "change_language": "Change Language",
+  "change_password": "Change Password",
+  "logout": "Logout",
+  "langPage": {
+    "title": "Change Language",
+    "desc": "Choose your app language. Your spoken languages are shown below.",
+    "select": "Select Language",
+    "current": "Current: {{lang}}",
+    "btn": "Change Language",
+    "no_select_title": "No Language selected",
+    "no_select_msg": "Please select a language",
+    "success_title": "Language Changed",
+    "success_msg": "App Language set to {{lang}}",
+    "success": "Success",
+    "err_title": "Error",
+    "err_lang": "Error loading language",
+    "err_msg": "Could not change language",
+    "spoken_title": "Spoken Languages",
+    "no_spoken": "No spoken languages added in your profile",
+    "fail": "Failed to change language"
+  },
+  "lang": {
+    "english": "English",
+    "hindi": "Hindi",
+    "marathi": "Marathi",
+    "tamil": "Tamil",
+    "bengali": "Bengali",
+    "kannada": "Kannada",
+    "telugu": "Telugu",
+    "malayalam": "Malayalam"
+  },
+  "UpPage": {
+    "title": "Update Profile",
+    "desc": "Update your profile details to keep your information current.",
+    "username_placeholder": "Username*",
+    "bio_placeholder": "Bio",
+    "languages_spoken_label": "Languages Spoken",
+    "language_picker_placeholder": "Select Language",
+    "no_languages_added": "No languages added",
+    "address_placeholder": "Address",
+    "city_placeholder": "City",
+    "state_placeholder": "State",
+    "country_placeholder": "Country",
+    "pincode_placeholder": "Pincode",
+    "facebook_placeholder": "Facebook URL",
+    "instagram_placeholder": "Instagram URL",
+    "gov_id_name_placeholder": "Government ID Name (e.g., Aadhaar)",
+    "gov_id_value_placeholder": "Government ID Value",
+    "change_picture_text": "Change Picture",
+    "edit_profile_pic_error": "Image Picker Error",
+    "image_picker_error_msg": "Something went wrong while selecting the image.",
+    "profile_pic_updated": "Profile picture updated!",
+    "update_failed": "Update Failed",
+    "update_profile_button": "Update Profile",
+    "loading_text": "Updating...",
+    "profile_updated_success_msg": "Profile updated successfully",
+    "profile_updated_error_msg": "An error occurred during profile update",
+    "language_added_msg": "Language added to your profile.",
+    "language_remove_msg": "Remove Language",
+    "add": "Add"
+  },
+  "HomePage": {
     "greetings": {
       "morning": "Good Morning",
       "afternoon": "Good Afternoon",
       "evening": "Good Evening",
-      "night" : "Good Night"
+      "night": "Good Night"
     },
     "searchBar": {
       "placeholder": "Check out you Harvest Stock 🌾",
@@ -130,12 +127,12 @@
       "schemes": "Schemes",
       "fertilize": "Fertilize",
       "news": "News",
-      "sprinkler" : "Manage Water",
+      "sprinkler": "Manage Water",
       "cropSuggestion": "Crop calendar"
     },
-    "suggestion" :{
-      "title" : "Want suggestions on which crops to grow?",
-      "btn" : "Suggest"
+    "suggestion": {
+      "title": "Want suggestions on which crops to grow?",
+      "btn": "Suggest"
     },
     "chatbot": {
       "needHelp": "Ask Nila about weather, schemes, crops, or prices.",
@@ -162,25 +159,25 @@
       "sky": "Sky"
     }
   },
-    "chatbot": {
-      "headerTitle": "Ask Nila",
-      "initialMessage": "Ask about weather, schemes, crops, or mandi prices.",
-      "loadingMessage": "Hold on, we're taking you there...",
-      "prompts": {
-        "schemes": "Which government schemes can help a smallholder farmer?",
-        "cropCare": "How do I check a diseased leaf?",
-        "market": "How do I read mandi prices?"
-      },
-      "options": {
-        "governmentSchemes": "Check Government Schemes",
-        "cropCare": "Crop Care & Disease Detection",
-        "accessMarket": "Access Market",
-        "settings": "Go to Settings",
-        "viewProfile": "View My Profile",
-        "updateProfile": "Update My Profile"
-      }
+  "chatbot": {
+    "headerTitle": "Ask Nila",
+    "initialMessage": "Ask about weather, schemes, crops, or mandi prices.",
+    "loadingMessage": "Hold on, we're taking you there...",
+    "prompts": {
+      "schemes": "Which government schemes can help a smallholder farmer?",
+      "cropCare": "How do I check a diseased leaf?",
+      "market": "How do I read mandi prices?"
     },
-    "profile": {
+    "options": {
+      "governmentSchemes": "Check Government Schemes",
+      "cropCare": "Crop Care & Disease Detection",
+      "accessMarket": "Access Market",
+      "settings": "Go to Settings",
+      "viewProfile": "View My Profile",
+      "updateProfile": "Update My Profile"
+    }
+  },
+  "profile": {
     "title": "Profile",
     "description": "Your profile details are displayed below.",
     "fields": {
@@ -209,7 +206,7 @@
       "notVerified": "Not Verified",
       "notAvailable": "N/A"
     }
-  }  ,
+  },
   "postHarvest": {
     "title": "Post Harvest",
     "description": "Enter crop details to get post-harvest instructions for your region.",
@@ -218,7 +215,7 @@
       "crop": "Crop (e.g., Wheat)",
       "harvestDate": "Harvest Date (YYYY-MM-DD)",
       "region": "Region (e.g., Maharashtra)",
-      "dob" : "Date of Birth (YYYY-MM-DD)"
+      "dob": "Date of Birth (YYYY-MM-DD)"
     },
     "buttons": {
       "getInstructions": "Get Instructions",
@@ -334,7 +331,7 @@
     "scheme": "Schemes",
     "cropCare": "Crop Care",
     "market": "Market",
-    "news" : "News"
+    "news": "News"
   },
   "offlineBanner": {
     "text": "You're offline"
@@ -515,7 +512,7 @@
       }
     }
   },
-  "voice" : "Tap here to listen to the information.",
+  "voice": "Tap here to listen to the information.",
   "waterManagement": {
     "title": "Water Management",
     "description": "Plan your irrigation schedule based on crop type, field size, and irrigation method for efficient water use.",
@@ -543,66 +540,66 @@
     }
   },
   "marketPrices": {
-            "title": "Market Prices",
-            "description": "View the latest market prices for agricultural commodities across India.",
-            "filters": {
-                "allStates": "All States",
-                "allDistricts": "All Districts",
-                "allCommodities": "All Commodities",
-                "state": "State",
-                "district": "District",
-                "commodity": "Commodity",
-                "selectState": "Select state",
-                "selectDistrict": "Select district",
-                "selectCommodity": "Select commodity",
-                "search": "Search..."
-            },
-            "fields": {
-                "commodity": "Commodity",
-                "lastUpdated": "Last Updated",
-                "currentPrice": "Current Price",
-                "minPrice": "Min Price",
-                "modalPrice": "Modal Price",
-                "maxPrice": "Max Price",
-                "priceTrend": "Price Trend",
-                "aiAnalysis": "AI Market Analysis",
-                "liveComment": "Comment on these live rows only",
-                "tips": "Tips"
-            },
-            "status": {
-                "notAvailable": "N/A",
-                "noData": "No data available",
-                "updatedOn": "Updated on",
-                "commodity": "Commodity",
-                "loading": "Loading market data...",
-                "aiLoading": "Generating AI analysis...",
-                "noChartData": "No price trend data available"
-            },
-            "errors": {
-                "title": "Error",
-                "message": "Failed to fetch market data. Please try again later.",
-                "fetchFailed": "Failed to fetch data",
-                "noData": "No data available for the selected filters.",
-                "tryChangingFilters": "Try changing your filter options.",
-                "aiNotAvailable": "AI analysis not available at this moment.",
-                "aiFailed": "Unable to generate AI analysis"
-            },
-            "actions": {
-                "retry": "Retry",
-                "previous": "Prev",
-                "next": "Next"
-            },
-            "pagination": {
-                "page": "Page",
-                "of": "of"
-            },
-            "tips": {
-                "comparePrices": "Compare prices across different markets for better deals",
-                "transportCosts": "Check transportation costs before deciding where to sell",
-                "storageOptions": "Consider storage options if current prices are unfavorable",
-                "weatherForecasts": "Stay updated with weather forecasts as they affect prices"
-            }
-        },
+    "title": "Market Prices",
+    "description": "View the latest market prices for agricultural commodities across India.",
+    "filters": {
+      "allStates": "All States",
+      "allDistricts": "All Districts",
+      "allCommodities": "All Commodities",
+      "state": "State",
+      "district": "District",
+      "commodity": "Commodity",
+      "selectState": "Select state",
+      "selectDistrict": "Select district",
+      "selectCommodity": "Select commodity",
+      "search": "Search..."
+    },
+    "fields": {
+      "commodity": "Commodity",
+      "lastUpdated": "Last Updated",
+      "currentPrice": "Current Price",
+      "minPrice": "Min Price",
+      "modalPrice": "Modal Price",
+      "maxPrice": "Max Price",
+      "priceTrend": "Price Trend",
+      "aiAnalysis": "AI Market Analysis",
+      "liveComment": "Comment on these live rows only",
+      "tips": "Tips"
+    },
+    "status": {
+      "notAvailable": "N/A",
+      "noData": "No data available",
+      "updatedOn": "Updated on",
+      "commodity": "Commodity",
+      "loading": "Loading market data...",
+      "aiLoading": "Generating AI analysis...",
+      "noChartData": "No price trend data available"
+    },
+    "errors": {
+      "title": "Error",
+      "message": "Failed to fetch market data. Please try again later.",
+      "fetchFailed": "Failed to fetch data",
+      "noData": "No data available for the selected filters.",
+      "tryChangingFilters": "Try changing your filter options.",
+      "aiNotAvailable": "AI analysis not available at this moment.",
+      "aiFailed": "Unable to generate AI analysis"
+    },
+    "actions": {
+      "retry": "Retry",
+      "previous": "Prev",
+      "next": "Next"
+    },
+    "pagination": {
+      "page": "Page",
+      "of": "of"
+    },
+    "tips": {
+      "comparePrices": "Compare prices across different markets for better deals",
+      "transportCosts": "Check transportation costs before deciding where to sell",
+      "storageOptions": "Consider storage options if current prices are unfavorable",
+      "weatherForecasts": "Stay updated with weather forecasts as they affect prices"
+    }
+  },
   "logistics": {
     "header": "Jobs",
     "create": "Post a pickup",
@@ -733,6 +730,63 @@
     "plant": "Plant",
     "leafHealth": "Leaf health",
     "treatment": "Treatment"
+  },
+  "refined": {
+    "askNila": {
+      "title": "Ask Nila",
+      "whatHelps": "What would help today?",
+      "subtitle": "Ask about your crop, the weather, market prices or government support.",
+      "speak": "Speak",
+      "type": "Type",
+      "speakingLanguage": "Speaking language",
+      "yourQuestion": "Your question",
+      "typePlaceholder": "Type your question",
+      "sendQuestion": "Send question",
+      "editQuestion": "Edit question",
+      "editWords": "Edit words",
+      "tryAgain": "Try again",
+      "nilaAnswer": "Nila’s answer",
+      "readAloud": "Read aloud",
+      "stopReading": "Stop reading",
+      "preparingAudio": "Preparing audio…",
+      "listening": "Listening to you",
+      "listeningHint": "Speak naturally. Stop when you are ready to review.",
+      "micOn": "Microphone is on",
+      "notSentYet": "Your question is not sent yet",
+      "stopRecording": "Stop recording",
+      "cancelRecording": "Cancel recording",
+      "tryAQuestion": "Try a question",
+      "stayInControl": "You stay in control",
+      "controlHint": "Review spoken words before sending. Answers show sources when available.",
+      "reviewTitle": "Review your question",
+      "meantThis": "Is this what you meant?",
+      "correctWords": "Correct any words before you send.",
+      "yourWords": "Your words",
+      "promptCropTitle": "How do I care for this crop?",
+      "promptCropDesc": "Start with your crop and what you see",
+      "promptPriceTitle": "What is the mandi price?",
+      "promptPriceDesc": "Choose a crop and market",
+      "promptSchemeTitle": "Which schemes can I apply for?",
+      "promptSchemeDesc": "Use your state and farm details"
+    },
+    "cropCare": {
+      "takePhoto": "Take a photo",
+      "takeAnotherPhoto": "Take another photo",
+      "choosePhoto": "Choose a photo",
+      "chooseAnotherPhoto": "Choose another photo",
+      "reviewPhoto": "Review your photo",
+      "checkPhoto": "Check this photo",
+      "checkingPhoto": "Checking photo…",
+      "closerLook": "A closer look at your crop",
+      "closerLookHint": "Start with a clear photo of the affected leaf. Keep it in focus and use daylight.",
+      "resultTitle": "Crop photo check",
+      "plant": "Plant",
+      "possibleIssue": "Possible issue",
+      "leafCondition": "Leaf condition",
+      "askNila": "Ask Nila about this"
+    },
+    "market": {
+      "askNila": "Ask Nila about this"
+    }
   }
 }
-  

@@ -461,6 +461,26 @@ test("signed users complete account, carrier approval and private document journ
   assert.equal(updatedPlot.status, 200);
   assert.equal(updatedPlot.data.plot.areaAcres, 3);
   assert.equal(updatedPlot.data.plot.crop, "Paddy");
+  await database.query(
+    "UPDATE farmers SET lat = 0, lon = 0 WHERE neon_user_id = $1",
+    [ids[0]],
+  );
+  const plotWeatherMock = mock.method(globalThis, "fetch", (url, options) => {
+    if (url instanceof URL && url.hostname === "api.open-meteo.com") {
+      assert.equal(Number(url.searchParams.get("latitude")), plot.data.plot.lat);
+      assert.equal(Number(url.searchParams.get("longitude")), plot.data.plot.lon);
+      return Promise.resolve(
+        Response.json({
+          current: { time: weatherTime, temperature_2m: 28, wind_speed_10m: 6 },
+        }),
+      );
+    }
+    return fetchReal(url, options);
+  });
+  const plotWeather = await checkWeather();
+  assert.equal(plotWeather.status, 200);
+  assert.equal(plotWeather.data.kind, "update");
+  plotWeatherMock.mock.restore();
   assert.equal((await call(plotPath, 0, "DELETE")).status, 200);
   assert.deepEqual((await call("/api/plots", 0)).data.plots, []);
   rejectLogout = true;

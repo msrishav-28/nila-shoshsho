@@ -54,7 +54,9 @@ def ask_perplexity(question, lang):
                     "content": (
                         f"You advise Indian farmers. Answer in {lang}. "
                         "Do not invent prices, scheme amounts, or pesticide doses. "
-                        "If live data is missing, say you do not know."
+                        "If live data is missing, say you do not know. "
+                        "Format structured answers using standard Markdown "
+                        "(headings, bold labels, and bullet lists) without ASCII arrows."
                     ),
                 },
                 {"role": "user", "content": question},
@@ -83,7 +85,9 @@ def ask_openai(question, lang):
                     "content": (
                         f"You advise Indian farmers. Answer in {lang}. "
                         "Do not invent prices, scheme amounts, or pesticide doses. "
-                        "If live data is missing, say you do not know."
+                        "If live data is missing, say you do not know. "
+                        "Format structured answers using standard Markdown "
+                        "(headings, bold labels, and bullet lists) without ASCII arrows."
                     ),
                 },
                 {"role": "user", "content": question},
@@ -116,7 +120,9 @@ def ask_gemini(question, lang):
                         {
                             "text": (
                                 f"You advise Indian farmers. Answer in {lang}. "
-                                "Do not invent prices, scheme amounts, or pesticide doses.\n\n"
+                                "Do not invent prices, scheme amounts, or pesticide doses. "
+                                "Format structured answers using standard Markdown "
+                                "(headings, bold labels, and bullet lists) without ASCII arrows.\n\n"
                                 f"{question}"
                             )
                         }

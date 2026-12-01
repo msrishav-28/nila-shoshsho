@@ -1,4 +1,4 @@
-from app.live_data import indian_season
+from app.live_data import indian_season, live_facts
 from app.crop_windows import find_window, windows_for_season
 
 
@@ -26,3 +26,45 @@ def test_paddy_has_kharif_window():
 
 def test_current_season_windows_are_not_empty():
     assert windows_for_season(indian_season())
+
+
+def test_will_it_rain_uses_daily_forecast_and_plot_coordinates(monkeypatch):
+    calls = []
+
+    def fake_daily(lat, lon):
+        calls.append((lat, lon))
+        return {
+            "dates": ["2026-12-01"],
+            "precipitation": [4.2],
+            "source": "Open-Meteo",
+            "asOf": "2026-12-01",
+        }
+
+    monkeypatch.setattr("app.live_data.fetch_daily_weather", fake_daily)
+    facts, sources, unavailable = live_facts(
+        "Will it rain?",
+        {"lat": 0, "lon": 0, "state": ""},
+        plot={"lat": 22.57, "lon": 88.36, "crop": "Paddy"},
+    )
+    assert calls == [(22.57, 88.36)]
+    assert "4.2" in facts
+    assert sources == [{"source": "Open-Meteo", "asOf": "2026-12-01"}]
+    assert unavailable == []
+
+
+def test_multilingual_weather_and_market_triggers(monkeypatch):
+    monkeypatch.setattr(
+        "app.live_data.fetch_daily_weather",
+        lambda lat, lon: {"dates": ["2026-12-01"], "source": "Open-Meteo", "asOf": "2026-12-01"},
+    )
+    monkeypatch.setattr(
+        "app.live_data.fetch_mandi_page",
+        lambda **kw: {"records": [{"asOf": "2026-12-01", "modal_price": 2400}]},
+    )
+    facts_ta, _, unavail_ta = live_facts("இன்று மழை பெய்யுமா?", {"lat": 13.08, "lon": 80.27})
+    assert "Open-Meteo" in facts_ta
+    assert unavail_ta == []
+
+    facts_bn, _, unavail_bn = live_facts("আজকের বাজার দাম কত?", {"state": "West Bengal", "lat": 22.5, "lon": 88.3}, plot={"crop": "Paddy"})
+    assert "2400" in facts_bn
+    assert unavail_bn == []

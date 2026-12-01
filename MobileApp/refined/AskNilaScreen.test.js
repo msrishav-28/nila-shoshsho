@@ -17,7 +17,10 @@ jest.mock('./accountPreferences', () => ({
   readVoicePreference: async () => '',
 }));
 jest.mock('react-i18next', () => ({
-  useTranslation: () => ({i18n: {language: 'en'}}),
+  useTranslation: () => ({
+    t: (_key, {defaultValue} = {}) => defaultValue || _key,
+    i18n: {language: 'en'},
+  }),
 }));
 jest.mock('./ui', () =>
   Object.fromEntries(
@@ -27,6 +30,7 @@ jest.mock('./ui', () =>
       'Columns',
       'Field',
       'Icon',
+      'MarkdownText',
       'Notice',
       'Row',
       'Screen',
@@ -37,13 +41,14 @@ jest.mock('./ui', () =>
   ),
 );
 
-function Draft({offline = false}) {
+function Draft({offline = false, farm}) {
   const [voiceDraft, setVoiceDraft] = useState('');
   return (
     <AskNilaScreen
       voiceDraft={voiceDraft}
       setVoiceDraft={setVoiceDraft}
       offline={offline}
+      farm={farm}
     />
   );
 }
@@ -187,6 +192,117 @@ test('sends the answer and chosen language to speech playback', async () => {
     );
     await press(app, 'Stop reading');
     expect(stop).toHaveBeenCalledTimes(1);
+  } finally {
+    await act(async () => app?.unmount());
+  }
+});
+
+test('renders markdown answers and strips symbols before voice read-aloud', async () => {
+  request
+    .mockResolvedValueOnce({
+      answer: '## Wheat Tips\n* **Irrigate** -> Keep soil moist -- avoid flooding...',
+    })
+    .mockResolvedValueOnce({audio_base64: 'fixture-audio'});
+  playVoice.mockResolvedValueOnce(jest.fn());
+  let app;
+  await act(async () => {
+    app = ReactTestRenderer.create(<Draft />);
+  });
+  try {
+    await press(app, 'Type');
+    await act(async () =>
+      app.root
+        .findByType('Field')
+        .props.onChangeText('How do I water wheat?'),
+    );
+    await press(app, 'Send question');
+    expect(app.root.findByType('MarkdownText').props.children).toContain(
+      '## Wheat Tips',
+    );
+    await press(app, 'Read aloud');
+    expect(request).toHaveBeenLastCalledWith('advice', '/voice/tts', {
+      method: 'POST',
+      body: {
+        text: 'Wheat Tips. Irrigate, Keep soil moist, avoid flooding.',
+        lang: 'en',
+      },
+    });
+  } finally {
+    await act(async () => app?.unmount());
+  }
+});
+
+test('sends active plot context and recent conversation turns on follow-up questions', async () => {
+  request
+    .mockResolvedValueOnce({answer: 'Irrigate lightly in the morning.'})
+    .mockResolvedValueOnce({answer: 'Apply urea after light irrigation.'});
+  const farm = {
+    crop: 'Paddy',
+    areaAcres: 2.5,
+    sowingDate: '2026-07-10',
+    location: {lat: 22.57, lon: 88.36},
+  };
+  let app;
+  await act(async () => {
+    app = ReactTestRenderer.create(<Draft farm={farm} />);
+  });
+  try {
+    await press(app, 'Type');
+    await act(async () =>
+      app.root
+        .findByType('Field')
+        .props.onChangeText('Should I water my crop?'),
+    );
+    await press(app, 'Send question');
+    expect(request).toHaveBeenLastCalledWith(
+      'advice',
+      '/chatbot/ask',
+      expect.objectContaining({
+        body: {
+          question: 'Should I water my crop?',
+          lang: 'en',
+          has_image: false,
+          plot: {
+            crop: 'Paddy',
+            area_acres: 2.5,
+            sowing_date: '2026-07-10',
+            lat: 22.57,
+            lon: 88.36,
+          },
+        },
+      }),
+    );
+
+    await act(async () =>
+      app.root
+        .findByType('Field')
+        .props.onChangeText('What fertilizer after that?'),
+    );
+    await press(app, 'Send question');
+    expect(request).toHaveBeenLastCalledWith(
+      'advice',
+      '/chatbot/ask',
+      expect.objectContaining({
+        body: {
+          question: 'What fertilizer after that?',
+          lang: 'en',
+          has_image: false,
+          plot: {
+            crop: 'Paddy',
+            area_acres: 2.5,
+            sowing_date: '2026-07-10',
+            lat: 22.57,
+            lon: 88.36,
+          },
+          history: [
+            {
+              question: 'Should I water my crop?',
+              answer: 'Irrigate lightly in the morning.',
+            },
+          ],
+        },
+      }),
+    );
   } finally {
     await act(async () => app?.unmount());
   }

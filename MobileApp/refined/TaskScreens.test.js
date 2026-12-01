@@ -30,6 +30,7 @@ jest.mock('./ui', () =>
       'Card',
       'Field',
       'Icon',
+      'MarkdownText',
       'Notice',
       'Result',
       'Row',

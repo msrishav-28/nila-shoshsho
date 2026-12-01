@@ -87,6 +87,36 @@ def test_speech_never_silently_truncates_an_answer(client):
     assert client.post("/voice/tts", json={"text": "x" * 2401}).status_code == 400
 
 
+def test_speech_strips_markdown_and_rejects_symbol_only_text(client, monkeypatch):
+    audio = base64.b64encode(wave_bytes()).decode()
+    sent = []
+
+    def provider(request):
+        sent.append(json.loads(request.content))
+        return httpx.Response(200, json={"request_id": "fixture", "audios": [audio]})
+
+    with httpx.Client(transport=httpx.MockTransport(provider)) as transport:
+        monkeypatch.setattr(
+            speech,
+            "SarvamAI",
+            lambda **kw: SarvamAI(
+                api_subscription_key=kw["api_subscription_key"],
+                httpx_client=transport,
+            ),
+        )
+        monkeypatch.setenv("SARVAM_API_KEY", "fixture")
+        reply = client.post(
+            "/voice/tts",
+            json={"text": "## Rice\n* **Tip:** Keep dry -> store safely.", "lang": "en"},
+        )
+    assert reply.status_code == 200
+    assert sent[0]["text"] == "Rice. Tip: Keep dry, store safely."
+    assert (
+        client.post("/voice/tts", json={"text": "--- *** ###", "lang": "en"}).status_code
+        == 400
+    )
+
+
 @pytest.mark.parametrize(
     "path,field",
     [

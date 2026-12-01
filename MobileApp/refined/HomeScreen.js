@@ -297,6 +297,16 @@ function LocalPicture({
             icon="cloud"
             onPress={sourceUrl ? () => openLink(sourceUrl) : undefined}
           />
+          {weather.temperature >= 40 ||
+          weather.temperature <= 5 ||
+          weather.windspeed >= 50 ? (
+            <Row
+              title="Extreme weather alert"
+              description="Tap to review weather alerts and precautions"
+              icon="alert-triangle"
+              onPress={() => go('Notifications')}
+            />
+          ) : null}
           {forecast && licenseUrl ? (
             <Button
               label="Weather data license"
