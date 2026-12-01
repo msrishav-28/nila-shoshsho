@@ -2,6 +2,7 @@ import os
 import requests
 import re
 from app.deadline import provider_timeout
+from app.languages import language_name
 from app.logging_config import log_advice_result, log_failure
 
 FRESH_HINTS = (
@@ -166,6 +167,7 @@ def ask_gemini_vision(prompt, image_b64, *, schema):
 
 
 def route_models(question, lang, prefer_gemini=False):
+    lang = language_name(lang)
     configured = {
         ask_openai: bool(os.getenv("OPENAI_API_KEY", "").strip()),
         ask_perplexity: bool(os.getenv("PERPLEXITY_API_KEY", "").strip()),

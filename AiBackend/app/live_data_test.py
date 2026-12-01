@@ -55,17 +55,27 @@ def test_will_it_rain_uses_daily_forecast_and_plot_coordinates(monkeypatch):
 def test_multilingual_weather_and_market_triggers(monkeypatch):
     monkeypatch.setattr(
         "app.live_data.fetch_daily_weather",
-        lambda lat, lon: {"dates": ["2026-12-01"], "source": "Open-Meteo", "asOf": "2026-12-01"},
+        lambda lat, lon: {
+            "dates": ["2026-12-01"],
+            "source": "Open-Meteo",
+            "asOf": "2026-12-01",
+        },
     )
     monkeypatch.setattr(
         "app.live_data.fetch_mandi_page",
         lambda **kw: {"records": [{"asOf": "2026-12-01", "modal_price": 2400}]},
     )
-    facts_ta, _, unavail_ta = live_facts("இன்று மழை பெய்யுமா?", {"lat": 13.08, "lon": 80.27})
+    facts_ta, _, unavail_ta = live_facts(
+        "இன்று மழை பெய்யுமா?", {"lat": 13.08, "lon": 80.27}
+    )
     assert "Open-Meteo" in facts_ta
     assert unavail_ta == []
 
-    facts_bn, _, unavail_bn = live_facts("আজকের বাজার দাম কত?", {"state": "West Bengal", "lat": 22.5, "lon": 88.3}, plot={"crop": "Paddy"})
+    facts_bn, _, unavail_bn = live_facts(
+        "আজকের বাজার দাম কত?",
+        {"state": "West Bengal", "lat": 22.5, "lon": 88.3},
+        plot={"crop": "Paddy"},
+    )
     assert "2400" in facts_bn
     assert unavail_bn == []
 
@@ -83,3 +93,19 @@ def test_soil_question_uses_soil_summary_with_plot_coordinates(monkeypatch):
     assert "6.4" in facts
     assert {"source": "OpenEPI SoilGrids"} in sources
     assert unavailable == []
+
+
+def test_market_follow_up_checks_the_selected_state_and_crop(monkeypatch):
+    def prices(**filters):
+        assert filters["state"] == "Tamil Nadu"
+        assert filters["commodity"] == "Rice"
+        return {"records": [{"asOf": "2026-12-01", "modal_price": 2400}]}
+
+    monkeypatch.setattr("app.live_data.fetch_mandi_page", prices)
+    facts, _, unavailable = live_facts(
+        "இதை எப்படி புரிந்துகொள்வது?",
+        {"state": "West Bengal"},
+        context={"topic": "market", "state": "Tamil Nadu", "crop": "Rice"},
+    )
+    assert "Tamil Nadu" in facts and "2400" in facts
+    assert not unavailable

@@ -55,9 +55,13 @@ def speech_to_text():
     if not audio.stream.read(1):
         return jsonify(error="Audio recording is empty"), 400
     audio.stream.seek(0)
-    lang = _lang(request.form.get("lang"))
+    raw_language = request.form.get("lang")
+    lang = "unknown" if raw_language == "auto" else _lang(raw_language)
     if lang is None:
         return jsonify(error="Unsupported voice language"), 400
+    mode = request.form.get("mode", "transcribe")
+    if mode not in ("transcribe", "codemix"):
+        return jsonify(error="Unsupported transcription mode"), 400
     try:
         response = requests.post(
             "https://api.sarvam.ai/speech-to-text",
@@ -69,7 +73,7 @@ def speech_to_text():
                     audio.mimetype or "audio/wav",
                 )
             },
-            data={"model": "saaras:v3", "language_code": lang, "mode": "transcribe"},
+            data={"model": "saaras:v4", "language_code": lang, "mode": mode},
             timeout=provider_timeout(TIMEOUT),
             allow_redirects=False,
         )

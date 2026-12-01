@@ -233,23 +233,27 @@ def reverse_state(lat, lon):
     return address.get("state") or ""
 
 
-def live_facts(question, profile, plot=None):
+def live_facts(question, profile, plot=None, context=None):
     text = (question or "").lower()
     chunks = []
     sources = []
     unavailable = []
-    state = (profile or {}).get("state") or ""
+    context = context or {}
+    topic = context.get("topic")
+    state = context.get("state") if topic == "market" else None
+    state = state or (profile or {}).get("state") or ""
     lat = (profile or {}).get("lat") or 0
     lon = (profile or {}).get("lon") or 0
-    if (not lat or not lon) and isinstance(plot, dict):
+    if isinstance(plot, dict):
         plot_lat = plot.get("lat") or 0
         plot_lon = plot.get("lon") or 0
         if plot_lat and plot_lon:
             lat, lon = plot_lat, plot_lon
-    if _MARKET_QUESTION.search(text):
+    if topic == "market" or _MARKET_QUESTION.search(text):
         records = []
         if state:
-            commodity = next(
+            commodity = context.get("crop") if topic == "market" else None
+            commodity = commodity or next(
                 (
                     alias
                     for alias in COMMODITY_ALIASES
@@ -282,10 +286,10 @@ def live_facts(question, profile, plot=None):
             )
         else:
             unavailable.append("market_prices")
-    if _WEATHER_QUESTION.search(text):
+    if topic == "weather" or _WEATHER_QUESTION.search(text):
         weather = None
         if lat and lon:
-            if _DAILY_QUESTION.search(text):
+            if topic == "weather" or _DAILY_QUESTION.search(text):
                 weather = fetch_daily_weather(lat, lon) or fetch_current_weather(
                     lat, lon
                 )
@@ -298,7 +302,7 @@ def live_facts(question, profile, plot=None):
             sources.append({"source": weather["source"], "asOf": weather["asOf"]})
         else:
             unavailable.append("weather")
-    if _SOIL_QUESTION.search(text) and lat and lon:
+    if (topic == "soil" or _SOIL_QUESTION.search(text)) and lat and lon:
         soil = fetch_soil_summary(lat, lon)
         if soil and any(value is not None for value in soil.values()):
             chunks.append(f"SoilGrids topsoil estimate for saved location: {soil}")
