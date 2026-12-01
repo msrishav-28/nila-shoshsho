@@ -68,3 +68,18 @@ def test_multilingual_weather_and_market_triggers(monkeypatch):
     facts_bn, _, unavail_bn = live_facts("আজকের বাজার দাম কত?", {"state": "West Bengal", "lat": 22.5, "lon": 88.3}, plot={"crop": "Paddy"})
     assert "2400" in facts_bn
     assert unavail_bn == []
+
+
+def test_soil_question_uses_soil_summary_with_plot_coordinates(monkeypatch):
+    monkeypatch.setattr(
+        "app.live_data.fetch_soil_summary",
+        lambda lat, lon: {"soil_ph": 6.4, "soil_nitrogen": 0.18},
+    )
+    facts, sources, unavailable = live_facts(
+        "What fertilizer for my soil?",
+        {"lat": 0, "lon": 0},
+        plot={"lat": 22.57, "lon": 88.36},
+    )
+    assert "6.4" in facts
+    assert {"source": "OpenEPI SoilGrids"} in sources
+    assert unavailable == []

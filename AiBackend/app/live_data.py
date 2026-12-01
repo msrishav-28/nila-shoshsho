@@ -9,6 +9,7 @@ from app.mandi import COMMODITY_ALIASES, MarketError, fetch_mandi_page
 from app.cache import cached_data
 from app.logging_config import log_failure
 from app.met_forecast import near_term_forecast
+from app.soil import parse_soil_payload
 
 TIMEOUT = 20
 FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
@@ -35,6 +36,33 @@ _DAILY_QUESTION = re.compile(
     r"\b(?:tomorrow|next week|next \d+ days|this week|will it rain|rain|rainfall|forecast)\b|"
     r"कल|बारिश|वर्षा|बरसात|पाऊस|மழை|বৃষ্টি|ಮಳೆ|వర్షం|മഴ"
 )
+_SOIL_QUESTION = re.compile(
+    r"\b(?:soil|fertilizer|fertiliser|manure|compost|npk|nitrogen|ph)\b|"
+    r"मिट्टी|खाद|उर्वरक|माती|மண்|உரம்|মাটি|সার|ಮಣ್ಣು|ಗೊಬ್ಬರ|నేల|ఎరువు|മണ്ണ്|വളം"
+)
+
+
+def fetch_soil_summary(lat, lon):
+    try:
+        response = requests.get(
+            "https://api.openepi.io/soil/property",
+            params={
+                "lon": lon,
+                "lat": lat,
+                "depths": ["0-5cm", "0-30cm"],
+                "properties": ["phh2o", "nitrogen", "soc", "clay"],
+                "values": "mean",
+            },
+            timeout=provider_timeout(10),
+            allow_redirects=False,
+        )
+        if response.status_code != 200:
+            return None
+        if "json" not in (response.headers.get("Content-Type") or "").lower():
+            return None
+        return parse_soil_payload(response.json(), require_complete=False)
+    except (requests.RequestException, ValueError, TypeError):
+        return None
 
 
 def _weather_data(kind, params):
@@ -270,4 +298,9 @@ def live_facts(question, profile, plot=None):
             sources.append({"source": weather["source"], "asOf": weather["asOf"]})
         else:
             unavailable.append("weather")
+    if _SOIL_QUESTION.search(text) and lat and lon:
+        soil = fetch_soil_summary(lat, lon)
+        if soil and any(value is not None for value in soil.values()):
+            chunks.append(f"SoilGrids topsoil estimate for saved location: {soil}")
+            sources.append({"source": "OpenEPI SoilGrids"})
     return "\n".join(chunks), sources, unavailable
