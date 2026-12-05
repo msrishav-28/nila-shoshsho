@@ -1,5 +1,17 @@
 # Release checklist and evidence
 
+## Ask Nila reply and context follow-up
+
+- The follow-up update passed 65 app tests, 83 advice tests, and 26 account tests. Coverage includes a second question about a tapped plot, a missing plot, a Romanized weather question, an unavailable forecast, and a mixed answer that takes two speech requests to read aloud.
+- Local checks used synthetic recordings with Gemini and Sarvam in all eight app languages. They verified matching question and answer languages, preservation of English within seven mixed replies, and playable narration. A separate check verified a Tamil override for a Romanized Hindi-English question.
+- The new app and advice server need to be checked together through the intended release addresses. Native device playback and microphone checks are still pending for this follow-up update.
+
+## Multilingual feature branch verification on 2 December 2026
+
+- On `df60d51`, the web build opened Welcome and Login in Ego and registered its offline service worker. The Android bundle contained all four configured device architectures. The Android test package installed and opened the same screens on the emulator. The shared iPhone code compiled. Signed-in mobile journeys and a signed iPhone build still need verification.
+- App lint, type checking, 61 app tests, and 76 advice tests passed. Local checks with Sarvam and Gemini used synthetic audio to verify transcription, an answer in the requested language, and playable read-aloud in all eight app languages. Seven samples mixed an Indian language with English.
+- Before promotion, use synthetic accounts to verify an exchange from each platform through the matching advice server. Include a follow-up on a non-active plot, a second question in a tool conversation, and a weather question written in Romanized Hindi. Check plot, tool, and data-source accuracy as well as the answer language.
+
 ## Submission and Android verification on 30 November 2026
 
 - The default Docker Compose launch passed from a clean Git export without an environment file. The original homepage, web bundle, and install files loaded. Local account and advice requests explained that they need server credentials.

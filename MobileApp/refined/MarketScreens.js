@@ -2,12 +2,14 @@ import React, {useEffect, useState} from 'react';
 import {StyleSheet, View} from 'react-native';
 import {useTranslation} from 'react-i18next';
 import {adviceLang} from '../utils/lang';
+import {askAbout} from './adviceQuestion';
 import {hasMapPoint} from '../utils/place';
 import {
   Button,
   Card,
   Columns,
   Field,
+  MarkdownText,
   Notice,
   Row,
   Screen,
@@ -126,8 +128,8 @@ function PriceRows({rows, source}) {
   ));
 }
 
-function MarketPrices({farm, location}) {
-  const {t} = useTranslation();
+function MarketPrices({farm, location, go}) {
+  const {t, i18n} = useTranslation();
   const action = useAction();
   const analysis = useAction();
   const [state, setState] = useState(location.state || '');
@@ -165,7 +167,10 @@ function MarketPrices({farm, location}) {
       );
       const result = await request('advice', '/api/market-analysis', {
         method: 'POST',
-        body: {records},
+        body: {
+          records,
+          lang: adviceLang(i18n?.resolvedLanguage, i18n?.language),
+        },
       });
       if (typeof result?.analysis !== 'string' || !result.analysis.trim()) {
         throw new Error('The server did not return a market analysis.');
@@ -289,7 +294,9 @@ function MarketPrices({farm, location}) {
             ) ? (
               <Stack>
                 <Button
-                  label="Analyze prices on this page"
+                  label={t('refined.copy.analyzePricesOnThisPage', {
+                    defaultValue: 'Analyze prices on this page',
+                  })}
                   variant="secondary"
                   onPress={analyzePage}
                   disabled={analysis.pending}
@@ -303,7 +310,21 @@ function MarketPrices({farm, location}) {
                     {analysis.data.asOf ? (
                       <Text variant="caption">{analysis.data.asOf}</Text>
                     ) : null}
-                    <Text>{analysis.data.analysis}</Text>
+                    <MarkdownText>{analysis.data.analysis}</MarkdownText>
+                    <Button
+                      label={t('refined.market.askNila', {
+                        defaultValue: 'Ask Nila about this',
+                      })}
+                      icon="message-circle"
+                      variant="ghost"
+                      onPress={() =>
+                        askAbout(go, t, 'market', {
+                          crop: submitted.commodity,
+                          state: submitted.state,
+                          district: submitted.district,
+                        })
+                      }
+                    />
                   </Card>
                 ) : null}
               </Stack>
@@ -435,7 +456,7 @@ function PriceComparison({farm, location}) {
   );
 }
 
-function MarketOutlook({farm, location, switchToPrices}) {
+function MarketOutlook({farm, location, switchToPrices, go}) {
   const {t, i18n} = useTranslation();
   const action = useAction();
   const [crop, setCrop] = useState(commodityValue(farm?.crop));
@@ -541,12 +562,25 @@ function MarketOutlook({farm, location, switchToPrices}) {
                       state: action.data.state,
                     })}
                   </Text>
-                  <Text variant="small">{insight}</Text>
+                  <MarkdownText variant="small">{insight}</MarkdownText>
                   <Text variant="caption">
                     {[action.data.result?.source, action.data.result?.asOf]
                       .filter(value => firstText(value))
                       .join(' · ')}
                   </Text>
+                  <Button
+                    label={t('refined.market.askNila', {
+                      defaultValue: 'Ask Nila about this',
+                    })}
+                    icon="message-circle"
+                    variant="ghost"
+                    onPress={() =>
+                      askAbout(go, t, 'market', {
+                        crop: action.data.crop,
+                        state: action.data.state,
+                      })
+                    }
+                  />
                 </Stack>
               </Card>
             ) : null}
@@ -661,7 +695,9 @@ function NearbyStores({farm, location}) {
         <Validation text={validation} />
         {farm?.plotId && hasMapPoint({location}) ? (
           <Row
-            title="Use active plot"
+            title={t('refined.copy.useActivePlot', {
+              defaultValue: 'Use active plot',
+            })}
             description={farm.crop}
             icon="map-pin"
             onPress={action.pending ? undefined : () => findStores('plot')}
@@ -793,7 +829,7 @@ function MarketWorkspace({params, back, go, farm, user}) {
           onChange={setCurrent}
         />
         <View style={current !== 'Prices' && styles.hidden}>
-          <MarketPrices farm={farm} location={location} />
+          <MarketPrices farm={farm} location={location} go={go} />
         </View>
         <View style={current !== 'Compare' && styles.hidden}>
           <PriceComparison farm={farm} location={location} />
@@ -803,6 +839,7 @@ function MarketWorkspace({params, back, go, farm, user}) {
             farm={farm}
             location={location}
             switchToPrices={() => setCurrent('Prices')}
+            go={go}
           />
         </View>
         <View style={current !== 'Stores' && styles.hidden}>

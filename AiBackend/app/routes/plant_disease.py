@@ -7,6 +7,7 @@ from PIL import Image, ImageOps, UnidentifiedImageError
 import json
 import math
 from app.llm import ask_gemini_vision
+from app.languages import language_name
 
 
 plant_disease_bp = Blueprint("plant_disease_bp", __name__)
@@ -75,9 +76,10 @@ def detect_plant_disease():
         except (UnidentifiedImageError, OSError, ValueError):
             return jsonify(error="Use a readable JPEG, PNG or WebP photo"), 400
         encoded_image = base64.b64encode(output.getvalue()).decode("ascii")
-        lang = request.form.get("lang", "English")
-        if len(lang) > 80:
+        raw_lang = request.form.get("lang", "English")
+        if len(raw_lang) > 80:
             return jsonify(error="Invalid language"), 400
+        lang = language_name(raw_lang)
         prompt = (
             f"Look at this crop photo. Reply in {lang} as JSON only with keys "
             "plant, disease, confidence (0 to 1), leaf_health. "

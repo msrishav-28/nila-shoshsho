@@ -24,6 +24,7 @@ jest.mock('./ui', () =>
       'Columns',
       'Field',
       'Icon',
+      'MarkdownText',
       'Notice',
       'Row',
       'Screen',
@@ -151,7 +152,7 @@ test('submits displayed price records for analysis and shows the returned source
     '/api/market-analysis',
     expect.objectContaining({
       method: 'POST',
-      body: JSON.stringify({records: [record]}),
+      body: JSON.stringify({records: [record], lang: 'en'}),
     }),
   );
   const display = JSON.stringify(renderer.toJSON());

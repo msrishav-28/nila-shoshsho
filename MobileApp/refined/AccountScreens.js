@@ -124,21 +124,39 @@ function authOptions(t) {
 function AccountWelcome({go}) {
   const {t} = useTranslation();
   return (
-    <Screen title="Nila Shoshsho" eyebrow="NILA SHOSSHO" kind="auth">
+    <Screen
+      title={t('welcome.name', {defaultValue: 'Nila Shoshsho'})}
+      eyebrow="NILA SHOSSHO"
+      kind="auth">
       <Stack gap={16}>
         <Illustration name="welcome" style={styles.welcomeArt} />
-        <Text variant="title">A little guidance. A better farming day.</Text>
+        <Text variant="title">
+          {t('refined.copy.aLittleGuidanceABetterFarmingDay', {
+            defaultValue: 'A little guidance. A better farming day.',
+          })}
+        </Text>
         <Text>
-          Crop care, market information and practical help, in one place.
+          {t('refined.copy.cropCareMarketInformationAndPracticalHelpIn', {
+            defaultValue:
+              'Crop care, market information and practical help, in one place.',
+          })}
         </Text>
         <Stack gap={12}>
           <View style={styles.inline}>
             <Icon name="mic" size={20} color={theme.paddy} />
-            <Text style={styles.flex}>Ask in the language you use</Text>
+            <Text style={styles.flex}>
+              {t('refined.copy.askInTheLanguageYouUse', {
+                defaultValue: 'Ask in the language you use',
+              })}
+            </Text>
           </View>
           <View style={styles.inline}>
             <Icon name="feather" size={20} color={theme.paddy} />
-            <Text style={styles.flex}>Find your next step in the field</Text>
+            <Text style={styles.flex}>
+              {t('refined.copy.findYourNextStepInTheField', {
+                defaultValue: 'Find your next step in the field',
+              })}
+            </Text>
           </View>
         </Stack>
         <Button
@@ -150,7 +168,11 @@ function AccountWelcome({go}) {
           label={t('login.submit')}
           onPress={() => go('Login')}
         />
-        <Text variant="small">Built for farmers across India</Text>
+        <Text variant="small">
+          {t('refined.copy.builtForFarmersAcrossIndia', {
+            defaultValue: 'Built for farmers across India',
+          })}
+        </Text>
       </Stack>
     </Screen>
   );
@@ -201,19 +223,31 @@ function SignIn({go, back, create}) {
 
   return (
     <Screen
-      title={create ? 'Create your account' : 'Welcome back'}
+      title={
+        create
+          ? t('refined.copy.createYourAccount', {
+              defaultValue: 'Create your account',
+            })
+          : t('refined.copy.welcomeBack', {defaultValue: 'Welcome back'})
+      }
       back={back}
       kind="auth">
       <Stack gap={16}>
         <Text>
           {create
-            ? 'Keep your farm details and guidance together.'
-            : 'Log in to continue with your farm.'}
+            ? t('refined.copy.keepYourFarmDetailsAndGuidanceTogether', {
+                defaultValue: 'Keep your farm details and guidance together.',
+              })
+            : t('refined.copy.logInToContinueWithYourFarm', {
+                defaultValue: 'Log in to continue with your farm.',
+              })}
         </Text>
         {create && (
           <Field
-            label="Name"
-            placeholder="Your name"
+            label={t('refined.copy.name', {defaultValue: 'Name'})}
+            placeholder={t('refined.copy.yourName', {
+              defaultValue: 'Your name',
+            })}
             value={form.username}
             onChangeText={change('username')}
             autoComplete="name"
@@ -222,13 +256,23 @@ function SignIn({go, back, create}) {
         <Field
           {...emailInput}
           label={t('login.emailPlaceholder')}
-          placeholder="Enter your email"
+          placeholder={t('refined.copy.enterYourEmail', {
+            defaultValue: 'Enter your email',
+          })}
           value={form.email}
           onChangeText={change('email')}
         />
         <Field
           label={t('login.passwordPlaceholder')}
-          placeholder={create ? 'Create a password' : 'Enter your password'}
+          placeholder={
+            create
+              ? t('refined.copy.createAPassword', {
+                  defaultValue: 'Create a password',
+                })
+              : t('refined.copy.enterYourPassword', {
+                  defaultValue: 'Enter your password',
+                })
+          }
           value={form.password}
           onChangeText={change('password')}
           autoComplete={create ? 'new-password' : 'current-password'}
@@ -241,7 +285,7 @@ function SignIn({go, back, create}) {
           <View style={styles.pair}>
             <View style={styles.flex}>
               <Select
-                label="Role"
+                label={t('profile.fields.role', {defaultValue: 'Role'})}
                 placeholder={t('signup.rolePlaceholder')}
                 options={roles}
                 value={form.role}
@@ -250,7 +294,7 @@ function SignIn({go, back, create}) {
             </View>
             <View style={styles.flex}>
               <Select
-                label="Gender"
+                label={t('profile.fields.gender', {defaultValue: 'Gender'})}
                 placeholder={t('signup.genderPlaceholder')}
                 options={genders}
                 value={form.gender}
@@ -269,8 +313,10 @@ function SignIn({go, back, create}) {
           label={
             action.pending
               ? create
-                ? 'Creating account…'
-                : 'Logging in…'
+                ? t('refined.copy.creatingAccount', {
+                    defaultValue: 'Creating account…',
+                  })
+                : t('refined.copy.loggingIn', {defaultValue: 'Logging in…'})
               : t(create ? 'welcome.createAccount' : 'login.submit')
           }
           onPress={submit}
@@ -278,14 +324,20 @@ function SignIn({go, back, create}) {
         />
         {create ? (
           <Button
-            label="Already have an account? Log in"
+            label={t('refined.copy.alreadyHaveAnAccountLogIn', {
+              defaultValue: 'Already have an account? Log in',
+            })}
             variant="ghost"
             onPress={() => go('Login')}
           />
         ) : (
           <Row
-            title="Create an account"
-            description="New to Nila Shoshsho?"
+            title={t('refined.copy.createAnAccount', {
+              defaultValue: 'Create an account',
+            })}
+            description={t('refined.copy.newToNilaShoshsho', {
+              defaultValue: 'New to Nila Shoshsho?',
+            })}
             onPress={() => go('Signup')}
           />
         )}
@@ -321,59 +373,93 @@ function Settings({go, back, user}) {
     <Screen title={t('settings')} back={back}>
       <Stack gap={16}>
         <Row
-          title="Your profile"
-          description="Photo, personal details and languages"
+          title={t('refined.copy.yourProfile', {defaultValue: 'Your profile'})}
+          description={t('refined.copy.photoPersonalDetailsAndLanguages', {
+            defaultValue: 'Photo, personal details and languages',
+          })}
           onPress={() => go('Profile')}
         />
         {user?.role === 'Logistics' && user.carrierApproved === false ? (
-          <Notice title="Carrier approval required">
-            A staff review is needed before you can view or accept pickups.
+          <Notice
+            title={t('refined.copy.carrierApprovalRequired', {
+              defaultValue: 'Carrier approval required',
+            })}>
+            {t('refined.copy.aStaffReviewIsNeededBeforeYouCan', {
+              defaultValue:
+                'A staff review is needed before you can view or accept pickups.',
+            })}
           </Notice>
         ) : null}
         <Stack gap={0}>
-          <Text variant="heading">Your farm and work</Text>
+          <Text variant="heading">
+            {t('refined.copy.yourFarmAndWork', {
+              defaultValue: 'Your farm and work',
+            })}
+          </Text>
           <Row
-            title="My farms"
-            description="Crops, locations and sowing dates"
+            title={t('refined.copy.myFarms', {defaultValue: 'My farms'})}
+            description={t('refined.copy.cropsLocationsAndSowingDates', {
+              defaultValue: 'Crops, locations and sowing dates',
+            })}
             onPress={() => go('FarmMonitoring')}
           />
           <Row
-            title="Documents"
-            description="Upload, view and translate"
+            title={t('document', {defaultValue: 'Documents'})}
+            description={t('refined.copy.uploadViewAndTranslate', {
+              defaultValue: 'Upload, view and translate',
+            })}
             onPress={() => go('Documents')}
           />
           <Row
-            title="Transport jobs"
-            description="Post or accept a pickup"
+            title={t('refined.copy.transportJobs', {
+              defaultValue: 'Transport jobs',
+            })}
+            description={t('refined.copy.postOrAcceptAPickup', {
+              defaultValue: 'Post or accept a pickup',
+            })}
             onPress={() => go('TransportJobs')}
           />
         </Stack>
         <Row
-          title="Staff review"
-          description="For authorized reviewers"
+          title={t('refined.copy.staffReview', {defaultValue: 'Staff review'})}
+          description={t('refined.copy.forAuthorizedReviewers', {
+            defaultValue: 'For authorized reviewers',
+          })}
           onPress={() => go('StaffReview')}
         />
         <Stack gap={0}>
-          <Text variant="heading">Preferences</Text>
+          <Text variant="heading">
+            {t('refined.copy.preferences', {defaultValue: 'Preferences'})}
+          </Text>
           <Row
-            title="Language"
-            description="App language and voice"
+            title={t('refined.copy.language', {defaultValue: 'Language'})}
+            description={t('refined.copy.appLanguageAndVoice', {
+              defaultValue: 'App language and voice',
+            })}
             onPress={() => go('LanguageChange')}
           />
           <Row
-            title="Password"
-            description="Change your account password"
+            title={t('login.passwordPlaceholder', {defaultValue: 'Password'})}
+            description={t('refined.copy.changeYourAccountPassword', {
+              defaultValue: 'Change your account password',
+            })}
             onPress={() => go('PasswordChange')}
           />
           <Row
             title={t('notifications.header')}
-            description="Choose which updates you receive"
+            description={t('refined.copy.chooseWhichUpdatesYouReceive', {
+              defaultValue: 'Choose which updates you receive',
+            })}
             onPress={() => go('Notifications')}
           />
         </Stack>
         <InlineError error={action.error} />
         <Button
-          label={action.pending ? 'Logging out…' : 'Log out'}
+          label={
+            action.pending
+              ? t('refined.copy.loggingOut', {defaultValue: 'Logging out…'})
+              : t('refined.copy.logOut', {defaultValue: 'Log out'})
+          }
           icon="log-out"
           variant="secondary"
           disabled={action.pending}
@@ -477,6 +563,7 @@ const profileSections = [
 ];
 
 function Profile({go, back, user, portrait}) {
+  const {t: translateCopy} = useTranslation();
   const focused = useIsFocused();
   const {refreshProfile} = useContext(UserContext);
   const profile = useAction();
@@ -490,24 +577,35 @@ function Profile({go, back, user, portrait}) {
     }
   }, [focused, loadCompletion, loadProfile, refreshProfile]);
   return (
-    <Screen title="Your profile" back={back}>
+    <Screen
+      title={translateCopy('refined.copy.yourProfile', {
+        defaultValue: 'Your profile',
+      })}
+      back={back}>
       <Stack gap={16}>
         <View style={styles.inline}>
           <Avatar user={user} mode={portrait.mode} />
           <Stack gap={4} style={styles.flex}>
             <Text variant="heading">{user?.username || 'Your profile'}</Text>
-            <Text variant="small">Photo or illustration is optional</Text>
+            <Text variant="small">
+              {translateCopy('refined.copy.photoOrIllustrationIsOptional', {
+                defaultValue: 'Photo or illustration is optional',
+              })}
+            </Text>
           </Stack>
         </View>
         {Number.isFinite(completion.data?.percentage) ? (
           <Text variant="small">
-            Profile {completion.data.percentage}% complete
+            {translateCopy('profile.title', {defaultValue: 'Profile'}) + ' '}
+            {completion.data.percentage}% complete
           </Text>
         ) : null}
         <InlineError error={profile.error || completion.error} />
         <Button
           variant="secondary"
-          label="Edit profile"
+          label={translateCopy('refined.copy.editProfile', {
+            defaultValue: 'Edit profile',
+          })}
           icon="edit-3"
           onPress={() => go('UpdateProfile')}
         />
@@ -523,10 +621,19 @@ function Profile({go, back, user, portrait}) {
         </Stack>
         <Card>
           <Stack gap={8}>
-            <Text variant="label">Your picture, your choice</Text>
+            <Text variant="label">
+              {translateCopy('refined.copy.yourPictureYourChoice', {
+                defaultValue: 'Your picture, your choice',
+              })}
+            </Text>
             <Text>
-              Use initials, choose an illustration or upload a photo. Your
-              language never chooses your appearance.
+              {translateCopy(
+                'refined.copy.useInitialsChooseAnIllustrationOrUploadA',
+                {
+                  defaultValue:
+                    'Use initials, choose an illustration or upload a photo. Your language never chooses your appearance.',
+                },
+              )}
             </Text>
           </Stack>
         </Card>
@@ -688,21 +795,29 @@ function ProfileEdit({go, back, user, portrait, params}) {
   };
 
   return (
-    <Screen title="Edit profile" back={back}>
+    <Screen
+      title={t('refined.copy.editProfile', {defaultValue: 'Edit profile'})}
+      back={back}>
       <Stack gap={16}>
         <View style={styles.inline}>
           <Avatar user={user} mode={portrait.mode} />
           <View style={styles.flex}>
             <Row
-              title="Change picture"
-              description="Initials, illustration or photo"
+              title={t('refined.copy.changePicture', {
+                defaultValue: 'Change picture',
+              })}
+              description={t('refined.copy.initialsIllustrationOrPhoto', {
+                defaultValue: 'Initials, illustration or photo',
+              })}
               onPress={() => go('ChooseProfilePicture')}
             />
           </View>
         </View>
         {opened !== 'personal' && (
           <Row
-            title="Personal details"
+            title={t('refined.copy.personalDetails', {
+              defaultValue: 'Personal details',
+            })}
             description={profileSections[0].description}
             onPress={() => toggleSection('personal')}
           />
@@ -710,35 +825,49 @@ function ProfileEdit({go, back, user, portrait, params}) {
         {opened === 'personal' && (
           <>
             <Field
-              label="Name"
-              placeholder="Your name"
+              label={t('refined.copy.name', {defaultValue: 'Name'})}
+              placeholder={t('refined.copy.yourName', {
+                defaultValue: 'Your name',
+              })}
               value={values.username}
               onChangeText={change('username')}
             />
             <View style={styles.pair}>
               <View style={styles.flex}>
-                <Text variant="label">Account role</Text>
+                <Text variant="label">
+                  {t('refined.copy.accountRole', {
+                    defaultValue: 'Account role',
+                  })}
+                </Text>
                 <Text>{user?.role}</Text>
               </View>
               <View style={styles.flex}>
                 <Select
-                  label="Gender"
+                  label={t('profile.fields.gender', {defaultValue: 'Gender'})}
                   options={genders}
                   value={values.gender}
                   onChange={change('gender')}
-                  placeholder="Select"
+                  placeholder={t('refined.copy.select', {
+                    defaultValue: 'Select',
+                  })}
                 />
               </View>
             </View>
             <Field
-              label="Date of birth"
-              placeholder="DD / MM / YYYY"
+              label={t('refined.copy.dateOfBirth', {
+                defaultValue: 'Date of birth',
+              })}
+              placeholder={t('refined.copy.ddMmYyyy', {
+                defaultValue: 'DD / MM / YYYY',
+              })}
               value={values.birthday}
               onChangeText={change('birthday')}
             />
             <Field
-              label="Bio"
-              placeholder="A little about your farm"
+              label={t('UpPage.bio_placeholder', {defaultValue: 'Bio'})}
+              placeholder={t('refined.copy.aLittleAboutYourFarm', {
+                defaultValue: 'A little about your farm',
+              })}
               value={values.bio}
               onChangeText={change('bio')}
               maxLength={500}
@@ -748,14 +877,22 @@ function ProfileEdit({go, back, user, portrait, params}) {
         )}
         <Stack gap={0}>
           <Row
-            title="Languages and address"
-            description="Edit spoken languages and location"
+            title={t('refined.copy.languagesAndAddress', {
+              defaultValue: 'Languages and address',
+            })}
+            description={t('refined.copy.editSpokenLanguagesAndLocation', {
+              defaultValue: 'Edit spoken languages and location',
+            })}
             onPress={() => toggleSection('languages')}
           />
           {(opened === 'languages' || opened === 'address') && (
             <Card>
               <Stack gap={12}>
-                <Text variant="label">Languages you speak</Text>
+                <Text variant="label">
+                  {t('refined.copy.languagesYouSpeak', {
+                    defaultValue: 'Languages you speak',
+                  })}
+                </Text>
                 {spokenLanguages.map(language => (
                   <Toggle
                     key={language}
@@ -773,7 +910,9 @@ function ProfileEdit({go, back, user, portrait, params}) {
                     }
                   />
                 ))}
-                <Text variant="label">Address</Text>
+                <Text variant="label">
+                  {t('UpPage.address_placeholder', {defaultValue: 'Address'})}
+                </Text>
                 {[
                   ['address', 'Village or street address'],
                   ['city', 'City'],
@@ -792,8 +931,12 @@ function ProfileEdit({go, back, user, portrait, params}) {
                 <Button
                   label={
                     locate.pending
-                      ? 'Finding location…'
-                      : 'Use current location'
+                      ? t('refined.copy.findingLocation', {
+                          defaultValue: 'Finding location…',
+                        })
+                      : t('refined.copy.useCurrentLocation', {
+                          defaultValue: 'Use current location',
+                        })
                   }
                   icon="map-pin"
                   variant="secondary"
@@ -802,7 +945,10 @@ function ProfileEdit({go, back, user, portrait, params}) {
                 />
                 {locationFix && (
                   <Text variant="small" tone="green">
-                    Location captured. Save changes to use it for farm guidance.
+                    {t('refined.copy.locationCapturedSaveChangesToUseItFor', {
+                      defaultValue:
+                        'Location captured. Save changes to use it for farm guidance.',
+                    })}
                   </Text>
                 )}
                 <InlineError error={locate.error} />
@@ -810,23 +956,35 @@ function ProfileEdit({go, back, user, portrait, params}) {
             </Card>
           )}
           <Row
-            title="Optional details"
-            description="Social links and verification details"
+            title={t('refined.copy.optionalDetails', {
+              defaultValue: 'Optional details',
+            })}
+            description={t('refined.copy.socialLinksAndVerificationDetails', {
+              defaultValue: 'Social links and verification details',
+            })}
             onPress={() => toggleSection('about')}
           />
           {(opened === 'about' || opened === 'verification') && (
             <Card>
               <Stack gap={12}>
-                <Text variant="label">Social links</Text>
+                <Text variant="label">
+                  {t('refined.copy.socialLinks', {
+                    defaultValue: 'Social links',
+                  })}
+                </Text>
                 <Field
-                  label="Facebook URL"
+                  label={t('UpPage.facebook_placeholder', {
+                    defaultValue: 'Facebook URL',
+                  })}
                   value={values.socialLinks.facebook}
                   onChangeText={changeGroup('socialLinks', 'facebook')}
                   autoCapitalize="none"
                   keyboardType="url"
                 />
                 <Field
-                  label="Instagram URL"
+                  label={t('UpPage.instagram_placeholder', {
+                    defaultValue: 'Instagram URL',
+                  })}
                   value={values.socialLinks.instagram}
                   onChangeText={changeGroup('socialLinks', 'instagram')}
                   autoCapitalize="none"
@@ -834,17 +992,25 @@ function ProfileEdit({go, back, user, portrait, params}) {
                 />
                 <Text variant="label">
                   {user?.isVerified
-                    ? 'Verified account'
-                    : 'Verification details'}
+                    ? t('refined.copy.verifiedAccount', {
+                        defaultValue: 'Verified account',
+                      })
+                    : t('refined.copy.verificationDetails', {
+                        defaultValue: 'Verification details',
+                      })}
                 </Text>
                 <Field
-                  label="Government ID type"
+                  label={t('refined.copy.governmentIdType', {
+                    defaultValue: 'Government ID type',
+                  })}
                   value={values.governmentId.idName}
                   onChangeText={changeGroup('governmentId', 'idName')}
                   editable={!removeId}
                 />
                 <Field
-                  label="Government ID number"
+                  label={t('refined.copy.governmentIdNumber', {
+                    defaultValue: 'Government ID number',
+                  })}
                   value={values.governmentId.idValue}
                   onChangeText={changeGroup('governmentId', 'idValue')}
                   autoComplete="off"
@@ -870,10 +1036,15 @@ function ProfileEdit({go, back, user, portrait, params}) {
         {conflict ? (
           <Stack gap={8}>
             <Text>
-              Reloading replaces the changes you have entered on this screen.
+              {t('refined.copy.reloadingReplacesTheChangesYouHaveEnteredOn', {
+                defaultValue:
+                  'Reloading replaces the changes you have entered on this screen.',
+              })}
             </Text>
             <Button
-              label="Reload saved profile"
+              label={t('refined.copy.reloadSavedProfile', {
+                defaultValue: 'Reload saved profile',
+              })}
               variant="secondary"
               onPress={reloadForm}
               disabled={reload.pending}
@@ -882,7 +1053,11 @@ function ProfileEdit({go, back, user, portrait, params}) {
           </Stack>
         ) : null}
         <Button
-          label={action.pending ? 'Saving…' : 'Save changes'}
+          label={
+            action.pending
+              ? t('refined.copy.saving', {defaultValue: 'Saving…'})
+              : t('refined.copy.saveChanges', {defaultValue: 'Save changes'})
+          }
           onPress={save}
           disabled={action.pending || conflict}
         />
@@ -936,42 +1111,76 @@ function ChangeLanguage({go, back, user}) {
     }
   };
   return (
-    <Screen title="Language" back={back}>
+    <Screen
+      title={t('refined.copy.language', {defaultValue: 'Language'})}
+      back={back}>
       <Stack gap={16}>
-        <Text variant="title">Use Nila your way</Text>
-        <Text>Choose the language you want to read and speak.</Text>
+        <Text variant="title">
+          {t('refined.copy.useNilaYourWay', {
+            defaultValue: 'Use Nila your way',
+          })}
+        </Text>
+        <Text>
+          {t('refined.copy.chooseTheLanguageYouWantToReadAnd', {
+            defaultValue: 'Choose the language you want to read and speak.',
+          })}
+        </Text>
         <Select
-          label="App language"
+          label={t('refined.copy.appLanguage', {defaultValue: 'App language'})}
           placeholder={t('langPage.select')}
           value={selectedLanguage}
           onChange={setAppLanguage}
           options={languages}
         />
         <Select
-          label="Voice language"
+          label={t('refined.copy.voiceLanguage', {
+            defaultValue: 'Voice language',
+          })}
           value={voiceLanguage}
           onChange={setVoiceLanguage}
-          options={[{label: 'Use app language', value: ''}, ...languages]}
+          options={[
+            {
+              label: t('refined.askNila.matchQuestion', {
+                defaultValue: 'Match my question',
+              }),
+              value: '',
+            },
+            ...languages,
+          ]}
           disabled={!loaded}
         />
         <InlineError error={action.error} />
         <Button
-          label={action.pending ? 'Saving…' : 'Save language'}
+          label={
+            action.pending
+              ? t('refined.copy.saving', {defaultValue: 'Saving…'})
+              : t('refined.copy.saveLanguage', {defaultValue: 'Save language'})
+          }
           onPress={save}
           disabled={action.pending || !loaded}
         />
         <Card>
           <Stack gap={8}>
-            <Text variant="label">Your profile stays yours</Text>
+            <Text variant="label">
+              {t('refined.copy.yourProfileStaysYours', {
+                defaultValue: 'Your profile stays yours',
+              })}
+            </Text>
             <Text>
-              Changing language does not change your picture or personal
-              details.
+              {t('refined.copy.changingLanguageDoesNotChangeYourPictureOr', {
+                defaultValue:
+                  'Changing language does not change your picture or personal details.',
+              })}
             </Text>
           </Stack>
         </Card>
         <Row
-          title="Languages you speak"
-          description="Add or remove languages in your profile"
+          title={t('refined.copy.languagesYouSpeak', {
+            defaultValue: 'Languages you speak',
+          })}
+          description={t('refined.copy.addOrRemoveLanguagesInYourProfile', {
+            defaultValue: 'Add or remove languages in your profile',
+          })}
           onPress={() => go('UpdateProfile', {section: 'languages'})}
         />
       </Stack>
@@ -1015,7 +1224,9 @@ function ChangePassword({back}) {
         <Text>{t('password.copy')}</Text>
         <Field
           label={t('password.current')}
-          placeholder="Enter current password"
+          placeholder={t('refined.copy.enterCurrentPassword', {
+            defaultValue: 'Enter current password',
+          })}
           value={current}
           onChangeText={setCurrent}
           autoComplete="current-password"
@@ -1025,7 +1236,9 @@ function ChangePassword({back}) {
         />
         <Field
           label={t('password.next')}
-          placeholder="Enter new password"
+          placeholder={t('refined.copy.enterNewPassword', {
+            defaultValue: 'Enter new password',
+          })}
           value={next}
           onChangeText={setNext}
           autoComplete="new-password"
@@ -1034,8 +1247,12 @@ function ChangePassword({back}) {
           secureTextEntry={!show}
         />
         <Field
-          label="Confirm password"
-          placeholder="Enter it again"
+          label={t('refined.copy.confirmPassword', {
+            defaultValue: 'Confirm password',
+          })}
+          placeholder={t('refined.copy.enterItAgain', {
+            defaultValue: 'Enter it again',
+          })}
           value={confirmation}
           onChangeText={setConfirmation}
           autoComplete="new-password"
@@ -1048,7 +1265,11 @@ function ChangePassword({back}) {
         <InlineError error={action.error} />
         {action.data && <Notice tone="green">{t('password.success')}</Notice>}
         <Button
-          label={action.pending ? 'Updating…' : t('password.submit')}
+          label={
+            action.pending
+              ? t('refined.copy.updating', {defaultValue: 'Updating…'})
+              : t('password.submit')
+          }
           onPress={submit}
           disabled={action.pending}
         />
@@ -1058,6 +1279,7 @@ function ChangePassword({back}) {
 }
 
 function ChoosePicture({back, user, portrait}) {
+  const {t: translateCopy} = useTranslation();
   const {updateProfilePic} = useContext(UserContext);
   const [choice, setChoice] = useState(null);
   const [photo, setPhoto] = useState(null);
@@ -1118,10 +1340,26 @@ function ChoosePicture({back, user, portrait}) {
       ]
     : [portraitOptions.slice(0, 3), portraitOptions.slice(3)];
   return (
-    <Screen title="Your picture" back={back}>
+    <Screen
+      title={translateCopy('refined.copy.yourPicture', {
+        defaultValue: 'Your picture',
+      })}
+      back={back}>
       <Stack gap={16}>
-        <Text variant="title">Make it yours</Text>
-        <Text>Keep your initials, choose an illustration or use a photo.</Text>
+        <Text variant="title">
+          {translateCopy('refined.copy.makeItYours', {
+            defaultValue: 'Make it yours',
+          })}
+        </Text>
+        <Text>
+          {translateCopy(
+            'refined.copy.keepYourInitialsChooseAnIllustrationOrUse',
+            {
+              defaultValue:
+                'Keep your initials, choose an illustration or use a photo.',
+            },
+          )}
+        </Text>
         <Pressable
           accessibilityRole="radio"
           accessibilityState={{checked: mode === 'initials'}}
@@ -1130,8 +1368,18 @@ function ChoosePicture({back, user, portrait}) {
             <View style={styles.inline}>
               <Avatar user={user} mode="initials" round />
               <Stack gap={4} style={styles.flex}>
-                <Text variant="label">Use initials</Text>
-                {mode === 'initials' && <Text variant="small">Selected</Text>}
+                <Text variant="label">
+                  {translateCopy('refined.copy.useInitials', {
+                    defaultValue: 'Use initials',
+                  })}
+                </Text>
+                {mode === 'initials' && (
+                  <Text variant="small">
+                    {translateCopy('refined.copy.selected', {
+                      defaultValue: 'Selected',
+                    })}
+                  </Text>
+                )}
               </Stack>
               {mode === 'initials' && <Icon name="check" />}
             </View>
@@ -1173,7 +1421,9 @@ function ChoosePicture({back, user, portrait}) {
                           variant="caption"
                           tone="muted"
                           style={styles.center}>
-                          Artwork unavailable
+                          {translateCopy('refined.copy.artworkUnavailable', {
+                            defaultValue: 'Artwork unavailable',
+                          })}
                         </Text>
                       </View>
                     )}
@@ -1189,12 +1439,18 @@ function ChoosePicture({back, user, portrait}) {
         {mode === 'photo' && (
           <View style={styles.inline}>
             <Avatar user={user} mode="photo" preview={photo?.uri} round />
-            <Text variant="label">Use photo</Text>
+            <Text variant="label">
+              {translateCopy('refined.copy.usePhoto', {
+                defaultValue: 'Use photo',
+              })}
+            </Text>
           </View>
         )}
         {user?.profilePic && mode !== 'photo' && (
           <Button
-            label="Use saved photo"
+            label={translateCopy('refined.copy.useSavedPhoto', {
+              defaultValue: 'Use saved photo',
+            })}
             variant="ghost"
             onPress={() => {
               setChoice('photo');
@@ -1204,19 +1460,29 @@ function ChoosePicture({back, user, portrait}) {
           />
         )}
         <Button
-          label="Upload a photo"
+          label={translateCopy('refined.copy.uploadAPhoto', {
+            defaultValue: 'Upload a photo',
+          })}
           icon="image"
           variant="secondary"
           onPress={pickPhoto}
           disabled={action.pending}
         />
         <Text variant="small">
-          You can change your picture at any time. Initials and illustrations
-          are saved on this device.
+          {translateCopy('refined.copy.youCanChangeYourPictureAtAnyTime', {
+            defaultValue:
+              'You can change your picture at any time. Initials and illustrations are saved on this device.',
+          })}
         </Text>
         <InlineError error={selectError || action.error} />
         <Button
-          label={action.pending ? 'Saving…' : 'Save picture'}
+          label={
+            action.pending
+              ? translateCopy('refined.copy.saving', {defaultValue: 'Saving…'})
+              : translateCopy('refined.copy.savePicture', {
+                  defaultValue: 'Save picture',
+                })
+          }
           onPress={save}
           disabled={action.pending || !portrait.loaded}
         />
@@ -1291,8 +1557,16 @@ function NotificationPreferences({back, user}) {
             }
           }}
         />
-        <Text variant="title">Choose your updates</Text>
-        <Text>Turn on only the information you want.</Text>
+        <Text variant="title">
+          {t('refined.copy.chooseYourUpdates', {
+            defaultValue: 'Choose your updates',
+          })}
+        </Text>
+        <Text>
+          {t('refined.copy.turnOnOnlyTheInformationYouWant', {
+            defaultValue: 'Turn on only the information you want.',
+          })}
+        </Text>
         <Stack gap={0}>
           {notificationChoices.map(({id, title, detail}) => (
             <Toggle
@@ -1309,18 +1583,27 @@ function NotificationPreferences({back, user}) {
         </Stack>
         <Card>
           <Stack gap={8}>
-            <Text variant="label">Your choice</Text>
+            <Text variant="label">
+              {t('refined.copy.yourChoice', {defaultValue: 'Your choice'})}
+            </Text>
             <Text>
-              You can change these preferences at any time. They are saved on
-              this device. Crop and market delivery will require service
-              support.
+              {t('refined.copy.youCanChangeThesePreferencesAtAnyTime', {
+                defaultValue:
+                  'You can change these preferences at any time. They are saved on this device. Crop and market delivery will require service support.',
+              })}
             </Text>
           </Stack>
         </Card>
         {loadError && !action.data && <InlineError error={loadError} />}
         <InlineError error={action.error} />
         <Button
-          label={action.pending ? 'Saving…' : 'Save preferences'}
+          label={
+            action.pending
+              ? t('refined.copy.saving', {defaultValue: 'Saving…'})
+              : t('refined.copy.savePreferences', {
+                  defaultValue: 'Save preferences',
+                })
+          }
           onPress={save}
           disabled={!completed || action.pending}
         />
@@ -1399,7 +1682,11 @@ function NotificationUpdates({go, back, user}) {
             }
           }}
         />
-        <Text variant="title">Your farm updates</Text>
+        <Text variant="title">
+          {t('refined.copy.yourFarmUpdates', {
+            defaultValue: 'Your farm updates',
+          })}
+        </Text>
         {pending && (
           <ActivityIndicator
             color={theme.paddy}
@@ -1408,21 +1695,33 @@ function NotificationUpdates({go, back, user}) {
         )}
         <InlineError error={error || mark.error} />
         {error && (
-          <Button label="Try again" variant="secondary" onPress={load} />
+          <Button
+            label={t('refined.askNila.tryAgain', {defaultValue: 'Try again'})}
+            variant="secondary"
+            onPress={load}
+          />
         )}
         {items?.length === 0 && !pending && !error && (
           <>
             <Card>
               <Stack gap={8}>
-                <Text variant="label">No updates yet</Text>
+                <Text variant="label">
+                  {t('refined.copy.noUpdatesYet', {
+                    defaultValue: 'No updates yet',
+                  })}
+                </Text>
                 <Text>
-                  Add your farm to receive relevant weather and crop
-                  information.
+                  {t('refined.copy.addYourFarmToReceiveRelevantWeatherAnd', {
+                    defaultValue:
+                      'Add your farm to receive relevant weather and crop information.',
+                  })}
                 </Text>
               </Stack>
             </Card>
             <Button
-              label="Add your farm"
+              label={t('refined.copy.addYourFarm', {
+                defaultValue: 'Add your farm',
+              })}
               variant="secondary"
               onPress={() => go('FarmSetup')}
             />
@@ -1438,23 +1737,41 @@ function NotificationUpdates({go, back, user}) {
             <Stack gap={8}>
               <Text variant="label">{item.title}</Text>
               <Text>{item.body}</Text>
-              {!item.is_read && <Text variant="small">Unread</Text>}
+              {!item.is_read && (
+                <Text variant="small">
+                  {t('refined.copy.unread', {defaultValue: 'Unread'})}
+                </Text>
+              )}
             </Stack>
           </Card>
         ))}
         <Stack gap={0}>
-          <Row title="Weather" description="Rain and wind guidance" />
           <Row
-            title="Crop monitoring"
-            description="Updates when a usable observation is available"
+            title={t('news.categories.weather', {defaultValue: 'Weather'})}
+            description={t('refined.copy.rainAndWindGuidance', {
+              defaultValue: 'Rain and wind guidance',
+            })}
           />
           <Row
-            title="Markets"
-            description="Updates for the markets you follow"
+            title={t('refined.copy.cropMonitoring', {
+              defaultValue: 'Crop monitoring',
+            })}
+            description={t(
+              'refined.copy.updatesWhenAUsableObservationIsAvailable',
+              {defaultValue: 'Updates when a usable observation is available'},
+            )}
+          />
+          <Row
+            title={t('refined.copy.markets', {defaultValue: 'Markets'})}
+            description={t('refined.copy.updatesForTheMarketsYouFollow', {
+              defaultValue: 'Updates for the markets you follow',
+            })}
           />
         </Stack>
         <Text variant="small">
-          You choose which updates to receive in Preferences.
+          {t('refined.copy.youChooseWhichUpdatesToReceiveInPreferences', {
+            defaultValue: 'You choose which updates to receive in Preferences.',
+          })}
         </Text>
       </Stack>
     </Screen>

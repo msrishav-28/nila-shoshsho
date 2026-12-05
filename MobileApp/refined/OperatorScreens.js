@@ -1,3 +1,4 @@
+import {useTranslation} from 'react-i18next';
 import React, {useEffect, useRef, useState} from 'react';
 import {
   readAccountPreference,
@@ -13,6 +14,7 @@ export const callbackPilot =
 const uuidPattern = /^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i;
 
 export function StaffReviewScreen({back, user}) {
+  const {t: translateCopy} = useTranslation();
   const [account, setAccount] = useState('');
   const [kind, setKind] = useState('carrier');
   const [decision, setDecision] = useState('');
@@ -66,14 +68,22 @@ export function StaffReviewScreen({back, user}) {
     });
 
   return (
-    <Screen title="Staff review" back={back}>
+    <Screen
+      title={translateCopy('refined.copy.staffReview', {
+        defaultValue: 'Staff review',
+      })}
+      back={back}>
       <Stack>
         <Text>
-          Use the account UUID from your staff review process. The server checks
-          reviewer access and records the decision.
+          {translateCopy('refined.copy.useTheAccountUuidFromYourStaffReview', {
+            defaultValue:
+              'Use the account UUID from your staff review process. The server checks reviewer access and records the decision.',
+          })}
         </Text>
         <Field
-          label="Account UUID"
+          label={translateCopy('refined.copy.accountUuid', {
+            defaultValue: 'Account UUID',
+          })}
           value={account}
           onChangeText={setAccount}
           autoCapitalize="none"
@@ -82,7 +92,9 @@ export function StaffReviewScreen({back, user}) {
           editable={!confirmed}
         />
         <Select
-          label="Review type"
+          label={translateCopy('refined.copy.reviewType', {
+            defaultValue: 'Review type',
+          })}
           value={kind}
           onChange={setKind}
           options={[
@@ -92,7 +104,9 @@ export function StaffReviewScreen({back, user}) {
           disabled={Boolean(confirmed)}
         />
         <Select
-          label="Decision"
+          label={translateCopy('refined.copy.decision', {
+            defaultValue: 'Decision',
+          })}
           value={decision}
           onChange={setDecision}
           options={[
@@ -102,7 +116,7 @@ export function StaffReviewScreen({back, user}) {
           disabled={Boolean(confirmed)}
         />
         <Field
-          label="Reason"
+          label={translateCopy('refined.copy.reason', {defaultValue: 'Reason'})}
           value={reason}
           onChangeText={setReason}
           maxLength={500}
@@ -111,17 +125,30 @@ export function StaffReviewScreen({back, user}) {
         />
         {confirmed ? (
           <Stack>
-            <Notice title="Confirm this review">
-              {confirmed.approved ? 'Approve' : 'Deny or revoke approval for'}{' '}
+            <Notice
+              title={translateCopy('refined.copy.confirmThisReview', {
+                defaultValue: 'Confirm this review',
+              })}>
+              {confirmed.approved
+                ? translateCopy('refined.copy.approve', {
+                    defaultValue: 'Approve',
+                  })
+                : translateCopy('refined.copy.denyOrRevokeApprovalFor', {
+                    defaultValue: 'Deny or revoke approval for',
+                  })}{' '}
               {confirmed.target}.
             </Notice>
             <Button
-              label="Record decision"
+              label={translateCopy('refined.copy.recordDecision', {
+                defaultValue: 'Record decision',
+              })}
               onPress={submit}
               disabled={action.pending}
             />
             <Button
-              label="Edit decision"
+              label={translateCopy('refined.copy.editDecision', {
+                defaultValue: 'Edit decision',
+              })}
               variant="secondary"
               onPress={() => setConfirmed(null)}
               disabled={action.pending}
@@ -129,14 +156,20 @@ export function StaffReviewScreen({back, user}) {
           </Stack>
         ) : (
           <Button
-            label="Review decision"
+            label={translateCopy('refined.copy.reviewDecision', {
+              defaultValue: 'Review decision',
+            })}
             onPress={review}
             disabled={action.pending}
           />
         )}
         <Result error={action.error} pending={action.pending} />
         {action.data?.success === true ? (
-          <Notice title="Decision recorded" />
+          <Notice
+            title={translateCopy('refined.copy.decisionRecorded', {
+              defaultValue: 'Decision recorded',
+            })}
+          />
         ) : null}
       </Stack>
     </Screen>
@@ -167,6 +200,7 @@ function readCallback(data, key) {
 }
 
 export function VoiceCallbackScreen({back, user, offline}) {
+  const {t: translateCopy} = useTranslation();
   const [record, setRecord] = useState(null);
   const [consent, setConsent] = useState(false);
   const [pollError, setPollError] = useState(null);
@@ -301,12 +335,26 @@ export function VoiceCallbackScreen({back, user, offline}) {
     });
 
   return (
-    <Screen title="Telephone callback pilot" back={back}>
+    <Screen
+      title={translateCopy('refined.copy.telephoneCallbackPilot', {
+        defaultValue: 'Telephone callback pilot',
+      })}
+      back={back}>
       <Stack>
         <Notice
-          title={callbackPilot ? 'One automated call' : 'Pilot unavailable'}>
-          This pilot uses the number enrolled by your operator. A new request
-          authorizes one automated call to that number.
+          title={
+            callbackPilot
+              ? translateCopy('refined.copy.oneAutomatedCall', {
+                  defaultValue: 'One automated call',
+                })
+              : translateCopy('refined.copy.pilotUnavailable', {
+                  defaultValue: 'Pilot unavailable',
+                })
+          }>
+          {translateCopy('refined.copy.thisPilotUsesTheNumberEnrolledByYour', {
+            defaultValue:
+              'This pilot uses the number enrolled by your operator. A new request authorizes one automated call to that number.',
+          })}
         </Notice>
         <Result
           error={load.error || submit.error || pollError}
@@ -314,30 +362,59 @@ export function VoiceCallbackScreen({back, user, offline}) {
         />
         {!offline && status ? <Notice title={callStatus[status]} /> : null}
         {offline ? (
-          <Notice title="Connect to check or request a callback" />
+          <Notice
+            title={translateCopy(
+              'refined.copy.connectToCheckOrRequestACallback',
+              {defaultValue: 'Connect to check or request a callback'},
+            )}
+          />
         ) : null}
         {status === 'unknown' ? (
           <Text>
-            Check with your pilot operator before requesting another call.
+            {translateCopy(
+              'refined.copy.checkWithYourPilotOperatorBeforeRequestingAnother',
+              {
+                defaultValue:
+                  'Check with your pilot operator before requesting another call.',
+              },
+            )}
           </Text>
         ) : null}
         {callbackPilot && load.data && !record ? (
           <Button
-            label={consent ? 'Consent given' : 'I agree to receive one call'}
+            label={
+              consent
+                ? translateCopy('refined.copy.consentGiven', {
+                    defaultValue: 'Consent given',
+                  })
+                : translateCopy('refined.copy.iAgreeToReceiveOneCall', {
+                    defaultValue: 'I agree to receive one call',
+                  })
+            }
             variant="secondary"
             onPress={() => setConsent(!consent)}
           />
         ) : null}
         {callbackPilot && load.data && !callbackId ? (
           <Button
-            label={key ? 'Retry same callback request' : 'Request one call'}
+            label={
+              key
+                ? translateCopy('refined.copy.retrySameCallbackRequest', {
+                    defaultValue: 'Retry same callback request',
+                  })
+                : translateCopy('refined.copy.requestOneCall', {
+                    defaultValue: 'Request one call',
+                  })
+            }
             onPress={send}
             disabled={offline || submit.pending || !(key || consent)}
           />
         ) : null}
         {status === 'completed' || status === 'failed' ? (
           <Button
-            label="Start a new request"
+            label={translateCopy('refined.copy.startANewRequest', {
+              defaultValue: 'Start a new request',
+            })}
             variant="secondary"
             onPress={reset}
             disabled={submit.pending}

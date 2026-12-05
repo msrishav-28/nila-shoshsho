@@ -49,20 +49,20 @@
     "pincode_placeholder": "পিনকোড",
     "facebook_placeholder": "ফেসবুক URL",
     "instagram_placeholder": "ইনস্টাগ্রাম URL",
-    "gov_id_name_placeholder": "Government ID Name (e.g., Aadhaar)",
-    "gov_id_value_placeholder": "Government ID Value",
-    "change_picture_text": "Change Picture",
-    "edit_profile_pic_error": "Image Picker Error",
-    "image_picker_error_msg": "Something went wrong while selecting the image.",
+    "gov_id_name_placeholder": "সরকারি আইডির নাম (যেমন, আধার)",
+    "gov_id_value_placeholder": "সরকারি আইডির নম্বর",
+    "change_picture_text": "ছবি পরিবর্তন করুন",
+    "edit_profile_pic_error": "ইমেজ পিকার ত্রুটি",
+    "image_picker_error_msg": "ছবি নির্বাচন করার সময় কিছু ভুল হয়েছে।",
     "profile_pic_updated": "প্রোফাইল ছবি আপডেট হয়েছে।",
-    "update_failed": "Update Failed",
-    "update_profile_button": "Update Profile",
-    "loading_text": "Updating...",
-    "profile_updated_success_msg": "Profile updated successfully",
-    "profile_updated_error_msg": "An error occurred during profile update",
+    "update_failed": "আপডেট ব্যর্থ হয়েছে",
+    "update_profile_button": "প্রোফাইল আপডেট করুন",
+    "loading_text": "আপডেট করা হচ্ছে...",
+    "profile_updated_success_msg": "প্রোফাইল সফলভাবে আপডেট করা হয়েছে",
+    "profile_updated_error_msg": "প্রোফাইল আপডেট করার সময় একটি ত্রুটি ঘটেছে",
     "language_added_msg": "ভাষা প্রোফাইলে যোগ করা হয়েছে।",
     "language_remove_msg": "ভাষা মুছে ফেলুন",
-    "add": "Add",
+    "add": "যোগ করুন",
     "twitter_placeholder": "টুইটার URL",
     "linkedIn_placeholder": "লিংকডইন URL",
     "save_btn": "সংরক্ষণ করুন",
@@ -84,93 +84,93 @@
   },
   "HomePage": {
     "greetings": {
-      "morning": "Good Morning",
-      "afternoon": "Good Afternoon",
-      "evening": "Good Evening",
-      "night": "Good Night"
+      "morning": "শুভ সকাল",
+      "afternoon": "শুভ দুপুর",
+      "evening": "শুভ সন্ধ্যা",
+      "night": "শুভ রাত্রি"
     },
     "searchBar": {
-      "placeholder": "Check out you Harvest Stock 🌾",
+      "placeholder": "আপনার ফসলের স্টক দেখে নিন 🌾",
       "caption": "অ্যাপের একটি টুলে নিয়ে যায়। এটি ওয়েব সার্চ নয়।"
     },
     "weather": {
-      "fetching": "Fetching weather...",
-      "location": "Location",
-      "windSpeed": "km/h",
-      "openMeteo": "Open-Meteo",
-      "imdChip": "IMD",
+      "fetching": "আবহাওয়া আনা হচ্ছে...",
+      "location": "অবস্থান",
+      "windSpeed": "কিমি/ঘণ্টা",
+      "openMeteo": "ওপেন-মিটিও",
+      "imdChip": "আইএমডি",
       "forecast": {
-        "title": "Weather Forecast"
+        "title": "আবহাওয়ার পূর্বাভাস"
       },
       "codes": {
-        "0": "Clear",
-        "1": "Mainly Clear",
-        "2": "Partly Cloudy",
-        "3": "Overcast",
-        "45": "Fog",
-        "48": "Depositing Rime Fog",
-        "51": "Drizzle: Light",
-        "53": "Drizzle: Moderate",
-        "55": "Drizzle: Dense",
-        "56": "Freezing Drizzle: Light",
-        "57": "Freezing Drizzle: Dense",
-        "61": "Rain: Slight",
-        "63": "Rain: Moderate",
-        "65": "Rain: Heavy",
-        "66": "Freezing Rain: Light",
-        "67": "Freezing Rain: Heavy",
-        "71": "Snow fall: Slight",
-        "73": "Snow fall: Moderate",
-        "75": "Snow fall: Heavy",
-        "77": "Snow grains",
-        "80": "Rain showers: Slight",
-        "81": "Rain showers: Moderate",
-        "82": "Rain showers: Violent",
-        "85": "Snow showers: Slight",
-        "86": "Snow showers: Heavy",
-        "95": "Thunderstorm: Slight/Moderate",
-        "96": "Thunderstorm: Hail",
-        "99": "Thunderstorm: Heavy Hail"
+        "0": "পরিষ্কার",
+        "1": "প্রধানত পরিষ্কার",
+        "2": "আংশিক মেঘলা",
+        "3": "মেঘাচ্ছন্ন",
+        "45": "কুয়াশা",
+        "48": "বরফ জমা কুয়াশা",
+        "51": "গুঁড়ি গুঁড়ি বৃষ্টি: হালকা",
+        "53": "গুঁড়ি গুঁড়ি বৃষ্টি: মাঝারি",
+        "55": "গুঁড়ি গুঁড়ি বৃষ্টি: ভারী",
+        "56": "হিমশীতল গুঁড়ি গুঁড়ি বৃষ্টি: হালকা",
+        "57": "হিমশীতল গুঁড়ি গুঁড়ি বৃষ্টি: ভারী",
+        "61": "বৃষ্টি: হালকা",
+        "63": "বৃষ্টি: মাঝারি",
+        "65": "বৃষ্টি: ভারী",
+        "66": "হিমশীতল বৃষ্টি: হালকা",
+        "67": "হিমশীতল বৃষ্টি: ভারী",
+        "71": "তুষারপাত: হালকা",
+        "73": "তুষারপাত: মাঝারি",
+        "75": "তুষারপাত: ভারী",
+        "77": "তুষার কণা",
+        "80": "বৃষ্টির ঝাপ্টা: হালকা",
+        "81": "বৃষ্টির ঝাপ্টা: মাঝারি",
+        "82": "বৃষ্টির ঝাপ্টা: প্রবল",
+        "85": "তুষারঝাপ্টা: হালকা",
+        "86": "তুষারঝাপ্টা: ভারী",
+        "95": "কালবৈশাখী/বজ্রঝড়: হালকা/মাঝারি",
+        "96": "বজ্রঝড় সহ শিলাবৃষ্টি",
+        "99": "বজ্রঝড় সহ ভারী শিলাবৃষ্টি"
       }
     },
     "sections": {
-      "farmServices": "Farm Services",
-      "govSchemes": "Government Schemes",
-      "learnMore": "Learn More"
+      "farmServices": "কৃষি পরিষেবা",
+      "govSchemes": "সরকারি স্কিম",
+      "learnMore": "আরও জানুন"
     },
     "features": {
-      "cropCare": "Crop Care",
-      "postHarvest": "Post Harvest",
-      "market": "Market",
-      "schemes": "Schemes",
-      "fertilize": "Fertilize",
-      "news": "News",
-      "sprinkler": "Manage Water",
-      "cropSuggestion": "Crop calendar"
+      "cropCare": "ফসল যত্ন",
+      "postHarvest": "ফসল কাটা-পরবর্তী",
+      "market": "বাজার",
+      "schemes": "স্কিমসমূহ",
+      "fertilize": "সার প্রয়োগ",
+      "news": "খবর",
+      "sprinkler": "জল পরিচালনা",
+      "cropSuggestion": "ফসলের ক্যালেন্ডার"
     },
     "suggestion": {
-      "title": "Want suggestions on which crops to grow?",
-      "btn": "Suggest"
+      "title": "কোন ফসল চাষ করবেন সে বিষয়ে পরামর্শ চান?",
+      "btn": "পরামর্শ নিন"
     },
     "chatbot": {
-      "needHelp": "Ask Nila about weather, schemes, crops, or prices.",
-      "chatButton": "Ask Nila"
+      "needHelp": "আবহাওয়া, স্কিম, ফসল বা দাম সম্পর্কে নীলাকে জিজ্ঞাসা করুন।",
+      "chatButton": "নীলাকে জিজ্ঞাসা করুন"
     },
     "branding": {
-      "nilaName": "Nila",
-      "shoshshoName": "Shoshsho",
-      "tagline": "Crafted with ❤️ in Bengaluru, India"
+      "nilaName": "নীলা",
+      "shoshshoName": "শস্য",
+      "tagline": "বেঙ্গালুরু, ভারতে ❤️ দিয়ে তৈরি"
     },
     "loading": {
-      "userInfo": "Loading user information..."
+      "userInfo": "ব্যবহারকারীর তথ্য লোড হচ্ছে..."
     },
     "errors": {
-      "weatherPermission": "Permission to access location was denied",
-      "weatherFetch": "Could not fetch weather data.",
-      "locationError": "Location error: ",
-      "weatherLocationFetch": "Could not fetch weather/location.",
-      "addVillage": "Add your village in Update Profile.",
-      "openProfile": "Open Update Profile"
+      "weatherPermission": "অবস্থান অ্যাক্সেস করার অনুমতি দেওয়া হয়নি",
+      "weatherFetch": "আবহাওয়ার ডেটা আনা যায়নি।",
+      "locationError": "অবস্থানের ত্রুটি: ",
+      "weatherLocationFetch": "আবহাওয়া/অবস্থান আনা যায়নি।",
+      "addVillage": "প্রোফাইল আপডেট-এ আপনার গ্রাম যোগ করুন।",
+      "openProfile": "প্রোফাইল আপডেট খুলুন"
     },
     "forecast": {
       "rain": "বৃষ্টি",
@@ -178,181 +178,181 @@
     }
   },
   "chatbot": {
-    "headerTitle": "Ask Nila",
-    "initialMessage": "Ask about weather, schemes, crops, or mandi prices.",
-    "loadingMessage": "Hold on, we're taking you there...",
+    "headerTitle": "নীলাকে জিজ্ঞাসা করুন",
+    "initialMessage": "আবহাওয়া, স্কিম, ফসল বা মন্ডির দর সম্পর্কে জিজ্ঞাসা করুন।",
+    "loadingMessage": "দাঁড়ান, আমরা আপনাকে সেখানে নিয়ে যাচ্ছি...",
     "prompts": {
       "schemes": "কোন সরকারি প্রকল্প ছোট কৃষককে সাহায্য করে?",
       "cropCare": "অসুস্থ পাতা কীভাবে দেখব?",
       "market": "মণ্ডি দাম কীভাবে পড়ি?"
     },
     "options": {
-      "governmentSchemes": "Check Government Schemes",
-      "cropCare": "Crop Care & Disease Detection",
-      "accessMarket": "Access Market",
-      "settings": "Go to Settings",
-      "viewProfile": "View My Profile",
-      "updateProfile": "Update My Profile"
+      "governmentSchemes": "সরকারি স্কিমগুলি দেখুন",
+      "cropCare": "ফসলের যত্ন ও রোগ সনাক্তকরণ",
+      "accessMarket": "বাজারে প্রবেশ করুন",
+      "settings": "সেটিংস-এ যান",
+      "viewProfile": "আমার প্রোফাইল দেখুন",
+      "updateProfile": "আমার প্রোফাইল আপডেট করুন"
     }
   },
   "profile": {
-    "title": "Profile",
-    "description": "Your profile details are displayed below.",
+    "title": "প্রোফাইল",
+    "description": "আপনার প্রোফাইলের বিবরণ নিচে দেখানো হয়েছে।",
     "fields": {
-      "username": "Username",
-      "role": "Role",
-      "gender": "Gender",
-      "bio": "Bio",
-      "address": "Address",
-      "city": "City",
-      "state": "State",
-      "country": "Country",
-      "pincode": "Pincode",
-      "facebookUrl": "Facebook URL",
-      "instagramUrl": "Instagram URL",
-      "governmentIdName": "Government ID Name",
-      "governmentIdValue": "Government ID Value",
-      "email": "Email",
-      "phoneNumber": "Phone Number",
-      "verificationStatus": "Verification Status",
-      "languagesSpoken": "Languages Spoken",
-      "createdAt": "Created At",
-      "updatedAt": "Updated At"
+      "username": "ব্যবহারকারীর নাম",
+      "role": "ভূমিকা",
+      "gender": "লিঙ্গ",
+      "bio": "বায়ো",
+      "address": "ঠিকানা",
+      "city": "শহর",
+      "state": "রাজ্য",
+      "country": "দেশ",
+      "pincode": "পিনকোড",
+      "facebookUrl": "ফেসবুক ইউআরএল",
+      "instagramUrl": "ইনস্টাগ্রাম ইউআরএল",
+      "governmentIdName": "সরকারি আইডির নাম",
+      "governmentIdValue": "সরকারি আইডির নম্বর",
+      "email": "ইমেল",
+      "phoneNumber": "ফোন নম্বর",
+      "verificationStatus": "যাচাইকরণের স্থিতি",
+      "languagesSpoken": "কথ্য ভাষাসমূহ",
+      "createdAt": "তৈরি করা হয়েছে",
+      "updatedAt": "আপডেট করা হয়েছে"
     },
     "status": {
-      "verified": "Verified",
-      "notVerified": "Not Verified",
+      "verified": "যাচাইকৃত",
+      "notVerified": "যাচাইকৃত নয়",
       "notAvailable": "N/A"
     }
   },
   "postHarvest": {
-    "title": "Post Harvest",
-    "description": "Enter crop details to get post-harvest instructions for your region.",
+    "title": "ফসল কাটা-পরবর্তী",
+    "description": "আপনার অঞ্চলের জন্য ফসল কাটার পরবর্তী নির্দেশাবলী পেতে ফসলের বিবরণ লিখুন।",
     "fields": {
-      "crop": "Crop (e.g., Wheat)",
-      "harvestDate": "Harvest Date (YYYY-MM-DD)",
-      "region": "Region (e.g., Maharashtra)",
-      "dob": "Date of Birth (YYYY-MM-DD)"
+      "crop": "ফসল (যেমন, গম)",
+      "harvestDate": "ফসল কাটার তারিখ (YYYY-MM-DD)",
+      "region": "অঞ্চল (যেমন, মহারাষ্ট্র)",
+      "dob": "জন্ম তারিখ (YYYY-MM-DD)"
     },
     "buttons": {
-      "getInstructions": "Get Instructions",
-      "loading": "Loading..."
+      "getInstructions": "নির্দেশিকা পান",
+      "loading": "লোড হচ্ছে..."
     },
     "results": {
-      "success": "Success",
-      "successMessage": "Instructions retrieved successfully",
-      "error": "Error",
-      "noInstructions": "No instructions received",
-      "errorOccurred": "An error occurred"
+      "success": "সফল",
+      "successMessage": "নির্দেশিকা সফলভাবে পাওয়া গেছে",
+      "error": "ত্রুটি",
+      "noInstructions": "কোনো নির্দেশিকা পাওয়া যায়নি",
+      "errorOccurred": "একটি ত্রুটি ঘটেছে"
     },
     "sections": {
-      "postHarvestPlan": "Post-Harvest Plan",
-      "weatherForecast": "Weather Forecast"
+      "postHarvestPlan": "ফসল তোলার পরের পরিকল্পনা",
+      "weatherForecast": "আবহাওয়ার পূর্বাভাস"
     },
     "weather": {
       "temperature": "°C",
       "humidity": "%",
-      "precipitation": "mm",
-      "windSpeed": "km/h"
+      "precipitation": "মিমি",
+      "windSpeed": "কিমি/ঘণ্টা"
     },
-    "disclaimer": "Weather plus advice, not a sensor."
+    "disclaimer": "আবহাওয়া এবং পরামর্শ, কোনো সেন্সর নয়।"
   },
   "schemes": {
-    "header": "Schemes",
-    "botGreeting": "Hello! Ask me about government schemes for farmers.",
-    "inputPlaceholder": "Ask about a scheme...",
-    "send": "Send",
+    "header": "স্কিমসমূহ",
+    "botGreeting": "নমস্কার! কৃষকদের জন্য সরকারি স্কিম সম্পর্কে আমাকে জিজ্ঞাসা করুন।",
+    "inputPlaceholder": "একটি স্কিম সম্পর্কে জিজ্ঞাসা করুন...",
+    "send": "পাঠান",
     "error": {
-      "network": "Network error. Please try again.",
-      "noData": "Sorry, I could not find any information."
+      "network": "নেটওয়ার্ক ত্রুটি। আবার চেষ্টা করুন।",
+      "noData": "দুঃখিত, কোনো তথ্য পাওয়া যায়নি।"
     },
-    "openMyscheme": "Open myScheme.gov.in",
-    "sourceLabel": "Source",
-    "noSchemes": "No matching schemes. You can search on myScheme."
+    "openMyscheme": "myScheme.gov.in খুলুন",
+    "sourceLabel": "সূত্র",
+    "noSchemes": "কোনো মিলে যাওয়া স্কিম নেই। আপনি myScheme-এ অনুসন্ধান করতে পারেন।"
   },
   "cropCare": {
-    "header": "Crop Care",
-    "uploadImage": "Upload Image",
-    "changeImage": "Change Image",
-    "takePhoto": "Take Photo",
-    "analyzing": "Analyzing plant image...",
-    "unknownPlant": "Unknown Plant",
-    "noDisease": "No Disease Detected",
+    "header": "ফসল যত্ন",
+    "uploadImage": "ছবি আপলোড করুন",
+    "changeImage": "ছবি পরিবর্তন করুন",
+    "takePhoto": "ছবি তুলুন",
+    "analyzing": "গাছের ছবি বিশ্লেষণ করা হচ্ছে...",
+    "unknownPlant": "অজানা উদ্ভিদ",
+    "noDisease": "কোনো রোগ ধরা পড়েনি",
     "treatment": {
-      "required": "Treatment Required",
-      "type": "Disease Type: {{type}}",
-      "procedure": "Treatment Procedure"
+      "required": "চিকিৎসা প্রয়োজন",
+      "type": "রোগের ধরন: {{type}}",
+      "procedure": "চিকিৎসার পদ্ধতি"
     },
     "health": {
-      "plantHealth": "Plant Health:",
-      "leafHealth": "Leaf Health:",
+      "plantHealth": "গাছের স্বাস্থ্য:",
+      "leafHealth": "পাতার স্বাস্থ্য:",
       "statuses": {
-        "healthy": "Healthy",
-        "mildlyAffected": "Mildly Affected",
-        "severelyAffected": "Severely Affected",
-        "dead": "Dead"
+        "healthy": "সুস্থ",
+        "mildlyAffected": "সামান্য আক্রান্ত",
+        "severelyAffected": "গুরুতরভাবে আক্রান্ত",
+        "dead": "মৃত"
       }
     },
-    "symptoms": "Symptoms",
+    "symptoms": "লক্ষণ",
     "errors": {
-      "imagePicker": "Image picker error: {{message}}",
-      "failedImagePicker": "Failed to open image picker",
-      "camera": "Camera error: {{message}}",
-      "failedCamera": "Failed to open camera",
-      "invalidResponse": "Invalid response from server",
-      "serverError": "Server error: {{status}}. {{message}}",
-      "noResponse": "No response from server. Please check your connection.",
-      "requestError": "Request error: {{message}}"
+      "imagePicker": "ইমেজ পিকার ত্রুটি: {{message}}",
+      "failedImagePicker": "ইমেজ পিকার খুলতে ব্যর্থ হয়েছে",
+      "camera": "ক্যামেরা ত্রুটি: {{message}}",
+      "failedCamera": "ক্যামেরা খুলতে ব্যর্থ হয়েছে",
+      "invalidResponse": "সার্ভার থেকে অবৈধ প্রতিক্রিয়া",
+      "serverError": "সার্ভার ত্রুটি: {{status}}. {{message}}",
+      "noResponse": "সার্ভার থেকে কোনো প্রতিক্রিয়া নেই। আপনার সংযোগ পরীক্ষা করুন।",
+      "requestError": "অনুরোধের ত্রুটি: {{message}}"
     }
   },
   "news": {
-    "header": "Agriculture News",
-    "search": "Search news...",
-    "category": "Category",
-    "selectCategory": "Select category",
-    "state": "State",
-    "selectState": "Select state",
-    "searchState": "Search state",
-    "retry": "Try Again",
-    "noResults": "No news found",
+    "header": "কৃষি সংবাদ",
+    "search": "খবর খুঁজুন...",
+    "category": "বিভাগ",
+    "selectCategory": "বিভাগ নির্বাচন করুন",
+    "state": "রাজ্য",
+    "selectState": "রাজ্য নির্বাচন করুন",
+    "searchState": "রাজ্য খুঁজুন",
+    "retry": "আবার চেষ্টা করুন",
+    "noResults": "কোনো খবর পাওয়া যায়নি",
     "errors": {
-      "fetchError": "Failed to load news",
-      "noResults": "No news matching your criteria"
+      "fetchError": "খবর লোড করতে ব্যর্থ হয়েছে",
+      "noResults": "আপনার প্রমাণের সাথে মিল আছে এমন কোনো খবর নেই"
     },
     "categories": {
-      "all": "All Categories",
-      "crops": "Crops",
-      "weather": "Weather",
-      "market": "Market",
-      "technology": "Technology",
-      "government": "Government"
+      "all": "সকল বিভাগ",
+      "crops": "ফসলাদি",
+      "weather": "আবহাওয়া",
+      "market": "বাজার",
+      "technology": "প্রযুক্তি",
+      "government": "সরকার"
     },
     "states": {
-      "all": "All States",
-      "andhraPradesh": "Andhra Pradesh",
-      "punjab": "Punjab",
-      "haryana": "Haryana",
-      "maharashtra": "Maharashtra",
-      "karnataka": "Karnataka",
-      "madhyaPradesh": "Madhya Pradesh",
-      "gujarat": "Gujarat",
-      "rajasthan": "Rajasthan",
-      "uttarPradesh": "Uttar Pradesh",
-      "tamilNadu": "Tamil Nadu",
-      "westBengal": "West Bengal",
-      "bihar": "Bihar",
-      "telangana": "Telangana"
+      "all": "সকল রাজ্য",
+      "andhraPradesh": "অন্ধ্রপ্রদেশ",
+      "punjab": "পাঞ্জাব",
+      "haryana": "হরিয়ানা",
+      "maharashtra": "মহারাষ্ট্র",
+      "karnataka": "কর্ণাটক",
+      "madhyaPradesh": "মধ্যপ্রদেশ",
+      "gujarat": "গুজরাট",
+      "rajasthan": "রাজস্থান",
+      "uttarPradesh": "উত্তরপ্রদেশ",
+      "tamilNadu": "তামিলনাড়ু",
+      "westBengal": "পশ্চিমবঙ্গ",
+      "bihar": "বিহার",
+      "telangana": "তেলেঙ্গানা"
     }
   },
   "navigation": {
-    "home": "Home",
+    "home": "হোম",
     "scheme": "Scheme",
-    "cropCare": "Crop Care",
-    "market": "Market",
-    "news": "News"
+    "cropCare": "ফসল যত্ন",
+    "market": "বাজার",
+    "news": "খবর"
   },
   "offlineBanner": {
-    "text": "You're offline"
+    "text": "আপনি অফলাইনে আছেন"
   },
   "notifications": {
     "header": "सूचनाएँ",
@@ -362,260 +362,260 @@
     "emptyBody": "गाँव प्रोफ़ाइल पर होने के बाद मौसम चेतावनियाँ यहाँ आएंगी।"
   },
   "fertilizer": {
-    "header": "Fertilizer Recommendation",
-    "description": "Enter crop and soil details to get tailored fertilizer recommendations.",
+    "header": "সার সুপারিশ",
+    "description": "উপযুক্ত সার সুপারিশ পেতে ফসলের এবং মাটির বিবরণ দিন।",
     "inputs": {
-      "cropName": "Crop Name (e.g., Jwari)",
-      "soilPh": "Soil pH (e.g., 6.5)",
-      "soilNitrogen": "Soil Nitrogen (%)",
-      "carbon": "Carbon (%)",
-      "carbonStock": "Carbon Stock (Mg/ha)",
-      "soilClay": "Soil Clay (%)"
+      "cropName": "ফসলের নাম (যেমন, জোয়ার)",
+      "soilPh": "মাটির পিএইচ (pH) (যেমন, 6.5)",
+      "soilNitrogen": "মাটির নাইট্রোজেন (%)",
+      "carbon": "কার্বন (%)",
+      "carbonStock": "কার্বন স্টক (Mg/ha)",
+      "soilClay": "মাটির কাদা/কাদামাটি (%)"
     },
     "button": {
-      "getRecommendations": "Get Recommendations",
-      "loading": "Loading..."
+      "getRecommendations": "সুপারিশ পান",
+      "loading": "লোড হচ্ছে..."
     },
     "results": {
-      "fertilizerRecommendations": "Fertilizer Recommendations",
-      "weatherConditions": "Weather Conditions",
-      "currentWeather": "Current Weather",
-      "summaryTable": "Summary Table"
+      "fertilizerRecommendations": "সার সুপারিশ",
+      "weatherConditions": "আবহাওয়ার পরিস্থিতি",
+      "currentWeather": "বর্তমান আবহাওয়া",
+      "summaryTable": "সারসংক্ষেপ সারণী"
     },
     "errors": {
-      "fillAllFields": "Please fill all fields",
-      "invalidInput": "Invalid Input",
-      "mustBeValidNumber": "must be a valid positive number",
-      "noRecommendations": "No fertilizer recommendations available",
-      "anErrorOccurred": "An error occurred"
+      "fillAllFields": "দয়া করে সমস্ত ক্ষেত্র পূরণ করুন",
+      "invalidInput": "অবৈধ ইনপুট",
+      "mustBeValidNumber": "একটি বৈধ ধনাত্মক সংখ্যা হতে হবে",
+      "noRecommendations": "কোনো সার সুপারিশ উপলব্ধ নেই",
+      "anErrorOccurred": "একটি ত্রুটি ঘটেছে"
     },
     "success": {
-      "recommendationsGenerated": "Fertilizer recommendations generated successfully"
+      "recommendationsGenerated": "সার সুপারিশ সফলভাবে তৈরি করা হয়েছে"
     },
     "sections": {
-      "soilAnalysis": "Soil Analysis Interpretation",
-      "recommendedFertilizer": "Recommended Fertilizer Types & Ratios",
-      "applicationRates": "Application Rates & Units",
-      "timingMethod": "Timing & Method",
+      "soilAnalysis": "মাটি বিশ্লেষণ ব্যাখ্যা",
+      "recommendedFertilizer": "সুপারিশকৃত সারের প্রকার ও অনুপাত",
+      "applicationRates": "প্রয়োগের হার ও একক",
+      "timingMethod": "সময় ও পদ্ধতি",
       "localContext": "Local Context & Cost Considerations",
-      "environmentalSafety": "Environmental & Safety Precautions",
-      "additionalAmendments": "Additional Soil Amendments",
-      "expectedOutcomes": "Expected Outcomes"
+      "environmentalSafety": "পরিবেশগত ও নিরাপত্তা সতর্কতা",
+      "additionalAmendments": "অতিরিক্ত মাটি সংশোধন",
+      "expectedOutcomes": "প্রত্যাশিত ফলাফল"
     },
-    "soilSource": "Soil source",
-    "soilCardHelp": "Optional. Copy numbers from your Soil Health Card.",
-    "soilCardLink": "Open soilhealth.dac.gov.in"
+    "soilSource": "মাটির উৎস",
+    "soilCardHelp": "ঐচ্ছিক। আপনার সয়েল হেলথ কার্ড থেকে নম্বরগুলি অনুলিপি করুন।",
+    "soilCardLink": "soilhealth.dac.gov.in খুলুন"
   },
   "cropSuggestion": {
-    "header": "Crop Suggestion",
+    "header": "ফসল পরামর্শ",
     "description": "Enter your location and land size to get personalized crop recommendations for the current season.",
     "calendarDescription": "Enter a crop name to generate a detailed crop calendar plan.",
     "inputs": {
-      "city": "City",
-      "state": "State",
-      "landAcres": "Land Size (Acres)",
-      "cropName": "Crop Name"
+      "city": "শহর",
+      "state": "রাজ্য",
+      "landAcres": "জমির পরিমাণ (একর)",
+      "cropName": "ফসলের নাম"
     },
     "button": {
-      "getRecommendations": "Get Crop Recommendations",
-      "generateCalendar": "Generate Crop Calendar",
-      "loading": "Loading..."
+      "getRecommendations": "ফসলের সুপারিশ পান",
+      "generateCalendar": "ফসল ক্যালেন্ডার তৈরি করুন",
+      "loading": "লোড হচ্ছে..."
     },
     "errors": {
-      "invalidInput": "Invalid Input",
-      "fillAllFields": "Please fill all fields.",
-      "landAcresInvalid": "Land acres must be a valid positive number.",
-      "noRecommendations": "No crop recommendations available.",
-      "noCalendarData": "No calendar data available for the selected crop.",
-      "enterCropName": "Please enter a crop name.",
-      "anErrorOccurred": "An error occurred. Please try again."
+      "invalidInput": "অবৈধ ইনপুট",
+      "fillAllFields": "দয়া করে সমস্ত ক্ষেত্র পূরণ করুন।",
+      "landAcresInvalid": "জমির একর একটি বৈধ ধনাত্মক সংখ্যা হতে হবে।",
+      "noRecommendations": "কোনো ফসল সুপারিশ উপলব্ধ নেই।",
+      "noCalendarData": "নির্বাচিত ফসলের জন্য কোনো ক্যালেন্ডার ডেটা উপলব্ধ নেই।",
+      "enterCropName": "দয়া করে ফসলের নাম লিখুন।",
+      "anErrorOccurred": "একটি ত্রুটি ঘটেছে। আবার চেষ্টা করুন।"
     },
     "success": {
-      "recommendationsGenerated": "Fertilizer recommendations generated successfully",
-      "calendarGenerated": "Crop calendar generated successfully"
+      "recommendationsGenerated": "সার সুপারিশ সফলভাবে তৈরি করা হয়েছে",
+      "calendarGenerated": "ফসলের ক্যালেন্ডার সফলভাবে তৈরি করা হয়েছে"
     },
     "results": {
-      "cropRecommendations": "Crop Recommendations",
-      "reason": "Reason for Recommendations",
-      "recommendations": "Recommended Crops",
-      "regionSeason": "Region and Season",
-      "region": "Region",
-      "season": "Season",
-      "weatherConditions": "Weather Conditions",
-      "weatherPlaceholder": "Weather Information",
-      "noWeatherData": "Weather data not available.",
-      "calendarFor": "Crop Calendar for {{crop}}",
-      "duration": "Duration",
-      "weeks": "Weeks",
-      "weatherSummary": "Weather Summary",
-      "week": "Week",
+      "cropRecommendations": "ফসলের সুপারিশ",
+      "reason": "সুপারিশের কারণ",
+      "recommendations": "সুপারিশকৃত ফসল",
+      "regionSeason": "অঞ্চল ও মৌসুম",
+      "region": "অঞ্চল",
+      "season": "মৌসুম",
+      "weatherConditions": "আবহাওয়ার পরিস্থিতি",
+      "weatherPlaceholder": "আবহাওয়ার তথ্য",
+      "noWeatherData": "আবহাওয়ার তথ্য উপলব্ধ নেই।",
+      "calendarFor": "{{crop}}-এর ফসলের ক্যালেন্ডার",
+      "duration": "সময়কাল",
+      "weeks": "সপ্তাহ",
+      "weatherSummary": "আবহাওয়ার সারসংক্ষেপ",
+      "week": "সপ্তাহ",
       "table": {
-        "crop": "Crop",
-        "totalYield": "Total Yield",
-        "yieldPerAcre": "Yield per Acre",
-        "risk": "Risk",
-        "action": "Action"
+        "crop": "ফসল",
+        "totalYield": "মোট ফলন",
+        "yieldPerAcre": "প্রতি একরে ফলন",
+        "risk": "ঝুঁকি",
+        "action": "পদক্ষেপ"
       },
-      "seasonWindows": "Season windows",
-      "nationalTypical": "National typical, local KVK may differ",
-      "landSize": "Land size",
-      "acres": "acres",
-      "sowMonths": "Sow",
-      "harvestMonths": "Harvest"
+      "seasonWindows": "মৌসুমের সময়সীমা",
+      "nationalTypical": "জাতীয় সাধারণ, স্থানীয় কেভিকি (KVK) ভিন্ন হতে পারে",
+      "landSize": "জমির পরিমাণ",
+      "acres": "একর",
+      "sowMonths": "বপন",
+      "harvestMonths": "কাটামাচাই/ফসল কাটা"
     },
     "tabs": {
-      "suggest": "Suggest Crops",
-      "calendar": "Crop Calendar"
+      "suggest": "ফসল সুপারিশ",
+      "calendar": "ফসলের ক্যালেন্ডার"
     }
   },
   "documents": {
-    "header": "Documents",
+    "header": "নথিপত্র",
     "tabs": {
-      "myDocs": "MyDocs",
-      "translate": "Translate"
+      "myDocs": "আমার নথিপত্র",
+      "translate": "অনুবাদ করুন"
     },
     "upload": {
-      "description": "Upload your documents here.",
-      "noFileSelected": "No file selected",
-      "uploadButton": "Upload",
-      "loading": "Loading.."
+      "description": "এখানে আপনার নথিপত্র আপলোড করুন।",
+      "noFileSelected": "কোনো ফাইল নির্বাচিত হয়নি",
+      "uploadButton": "আপলোড",
+      "loading": "লোড হচ্ছে.."
     },
     "previousDocs": {
-      "title": "'s Previous Documents"
+      "title": "'এর পূর্ববর্তী নথিপত্র"
     },
     "translate": {
-      "title": "Translate Document",
-      "description": "Choose a document to translate.",
-      "button": "Translate",
-      "translating": "Translating..",
-      "noFileSelected": "No file selected",
-      "translatedDocument": "Translated Document"
+      "title": "নথি অনুবাদ করুন",
+      "description": "অনুবাদ করার জন্য একটি নথি বেছে নিন।",
+      "button": "অনুবাদ করুন",
+      "translating": "অনুবাদ করা হচ্ছে..",
+      "noFileSelected": "কোনো ফাইল নির্বাচিত হয়নি",
+      "translatedDocument": "অনূদিত নথি"
     },
     "alerts": {
       "invalidFile": {
-        "title": "Invalid File",
-        "message": "Only PDF files are allowed."
+        "title": "অবলৈধ ফাইল",
+        "message": "শুধুমাত্র PDF ফাইল অনুমোদিত।"
       },
       "docNotSelected": {
-        "title": "Document not selected",
-        "message": "Please select a document first"
+        "title": "নথি নির্বাচন করা হয়নি",
+        "message": "দয়া করে প্রথমে একটি নথি নির্বাচন করুন"
       },
       "uploadSuccess": {
-        "title": "Document uploaded",
-        "message": "Document has been uploaded successfully"
+        "title": "নথি আপলোড হয়েছে",
+        "message": "নথি সফলভাবে আপলোড করা হয়েছে"
       },
       "uploadFailed": {
-        "title": "Document uploading failed",
-        "message": "Failed to upload document"
+        "title": "নথি আপলোড ব্যর্থ হয়েছে",
+        "message": "নথি আপলোড করতে ব্যর্থ হয়েছে"
       },
       "viewFailed": {
-        "title": "View Failed",
-        "message": "Unable to open document"
+        "title": "দেখতে ব্যর্থ",
+        "message": "নথি খোলা যাচ্ছে না"
       },
       "fileFormatFailed": {
-        "title": "File format failed",
-        "message": "Only PDF document is allowed"
+        "title": "ফাইলের বিন্যাস ব্যর্থ",
+        "message": "শুধুমাত্র PDF নথি অনুমোদিত"
       },
       "translateNotSelected": {
-        "title": "Document not selected",
-        "message": "Please select a document to translate"
+        "title": "নথি নির্বাচন করা হয়নি",
+        "message": "অনুগ্রহ করে অনুবাদ করার জন্য একটি নথি নির্বাচন করুন"
       },
       "translateSuccess": {
-        "title": "Translation Successful",
-        "message": "Document has been translated"
+        "title": "অনুবাদ সফল হয়েছে",
+        "message": "নথি অনুবাদ করা হয়েছে"
       },
       "translateFailed": {
-        "title": "Translation Failed",
-        "message": "Unable to translate document"
+        "title": "অনুবাদ ব্যর্থ হয়েছে",
+        "message": "নথি অনুবাদ করা সম্ভব হয়নি"
       }
     }
   },
-  "voice": "Tap here to listen to the information.",
+  "voice": "তথ্য শুনতে এখানে ট্যাপ করুন।",
   "waterManagement": {
-    "title": "Water Management",
-    "description": "Plan your irrigation schedule based on crop type, field size, and irrigation method for efficient water use.",
+    "title": "জল ব্যবস্থাপনা",
+    "description": "দক্ষতার সাথে জল ব্যবহারের জন্য ফসলের ধরণ, জমির আকার এবং জলসেচের পদ্ধতির উপর ভিত্তি করে আপনার জলসেচের সময়সূচী পরিকল্পনা করুন।",
     "fields": {
-      "crop": "Crop Name",
-      "fieldSize": "Field Size (Acres)",
-      "irrigationMethod": "Select Irrigation Method"
+      "crop": "ফসলের নাম",
+      "fieldSize": "জমির আকার (একর)",
+      "irrigationMethod": "জলসেচের পদ্ধতি নির্বাচন করুন"
     },
     "buttons": {
-      "loading": "Loading...",
-      "getPlan": "Get Irrigation Plan"
+      "loading": "লোড হচ্ছে...",
+      "getPlan": "জলসেচের পরিকল্পনা পান"
     },
     "results": {
-      "error": "Error",
-      "noInstructions": "Please fill all fields to get the irrigation plan.",
-      "success": "Success",
-      "successMessage": "Irrigation plan generated successfully.",
-      "errorOccurred": "An error occurred while fetching the plan.",
-      "totalWater": "Total Water"
+      "error": "ত্রুটি",
+      "noInstructions": "জলসেচের পরিকল্পনা পেতে সমস্ত ক্ষেত্র পূরণ করুন।",
+      "success": "সফল",
+      "successMessage": "জলসেচের পরিকল্পনা সফলভাবে তৈরি করা হয়েছে।",
+      "errorOccurred": "পরিকল্পনা আনতে গিয়ে একটি ত্রুটি ঘটেছে।",
+      "totalWater": "মোট জল"
     },
     "sections": {
-      "irrigationSchedule": "Irrigation Schedule",
-      "waterSavingTips": "Water-Saving Tips"
+      "irrigationSchedule": "জলসেচের সময়সূচী",
+      "waterSavingTips": "জল সাশ্রয়ের টিপস"
     },
-    "disclaimer": "Weather plus advice, not a sensor."
+    "disclaimer": "আবহাওয়া এবং পরামর্শ, কোনো সেন্সর নয়।"
   },
   "marketPrices": {
-    "title": "Market Prices",
-    "description": "View the latest market prices for agricultural commodities across India.",
+    "title": "বাজারদর",
+    "description": "ভারতজুড়ে কৃষিপণ্যের সর্বশেষ বাজারদর দেখুন।",
     "filters": {
-      "allStates": "All States",
-      "allDistricts": "All Districts",
-      "allCommodities": "All Commodities",
-      "state": "State",
-      "district": "District",
-      "commodity": "Commodity",
-      "selectState": "Select state",
-      "selectDistrict": "Select district",
-      "selectCommodity": "Select commodity",
-      "search": "Search..."
+      "allStates": "সকল রাজ্য",
+      "allDistricts": "সমস্ত জেলা",
+      "allCommodities": "সমস্ত পণ্য",
+      "state": "রাজ্য",
+      "district": "জেলা",
+      "commodity": "পণ্য",
+      "selectState": "রাজ্য নির্বাচন করুন",
+      "selectDistrict": "জেলা নির্বাচন করুন",
+      "selectCommodity": "পণ্য নির্বাচন করুন",
+      "search": "অনুসন্ধান করুন..."
     },
     "fields": {
-      "commodity": "Commodity",
-      "lastUpdated": "Last Updated",
-      "currentPrice": "Current Price",
-      "minPrice": "Min Price",
-      "modalPrice": "Modal Price",
-      "maxPrice": "Max Price",
-      "priceTrend": "Price Trend",
-      "aiAnalysis": "AI Market Analysis",
-      "tips": "Tips",
-      "liveComment": "Comment on these live rows only"
+      "commodity": "পণ্য",
+      "lastUpdated": "সর্বশেষ আপডেট",
+      "currentPrice": "বর্তমান মূল্য",
+      "minPrice": "সর্বনিম্ন মূল্য",
+      "modalPrice": "স্বাভাবিক মূল্য",
+      "maxPrice": "সর্বোচ্চ মূল্য",
+      "priceTrend": "মূল্যের প্রবণতা",
+      "aiAnalysis": "এআই (AI) বাজার বিশ্লেষণ",
+      "tips": "পরামর্শ",
+      "liveComment": "শুধুমাত্র এই লাইভ সারির উপর মন্তব্য করুন"
     },
     "status": {
       "notAvailable": "N/A",
-      "noData": "No data available",
-      "updatedOn": "Updated on",
-      "commodity": "Commodity",
-      "loading": "Loading market data...",
-      "aiLoading": "Generating AI analysis...",
-      "noChartData": "No price trend data available"
+      "noData": "কোনো ডেটা উপলব্ধ নেই",
+      "updatedOn": "আপডেট করা হয়েছে",
+      "commodity": "পণ্য",
+      "loading": "বাজারের ডেটা লোড হচ্ছে...",
+      "aiLoading": "এআই বিশ্লেষণ তৈরি করা হচ্ছে...",
+      "noChartData": "মূল্যের প্রবণতার কোনো ডেটা উপলব্ধ নেই"
     },
     "errors": {
-      "title": "Error",
-      "message": "Failed to fetch market data. Please try again later.",
-      "fetchFailed": "Failed to fetch data",
-      "noData": "No data available for the selected filters.",
-      "tryChangingFilters": "Try changing your filter options.",
-      "aiNotAvailable": "AI analysis not available at this moment.",
-      "aiFailed": "Unable to generate AI analysis"
+      "title": "ত্রুটি",
+      "message": "বাজারের ডেটা আনতে ব্যর্থ হয়েছে। অনুগ্রহ করে পরে আবার চেষ্টা করুন।",
+      "fetchFailed": "ডেটা আনতে ব্যর্থ",
+      "noData": "নির্বাচিত ফিল্টারগুলির জন্য কোনো ডেটা নেই।",
+      "tryChangingFilters": "আপনার ফিল্টার বিকল্পগুলি পরিবর্তন করার চেষ্টা করুন।",
+      "aiNotAvailable": "এই মুহূর্তে এআই বিশ্লেষণ উপলব্ধ নেই।",
+      "aiFailed": "এআই বিশ্লেষণ তৈরি করতে অক্ষম"
     },
     "actions": {
-      "retry": "Retry",
-      "previous": "Prev",
-      "next": "Next"
+      "retry": "পুনরায় চেষ্টা করুন",
+      "previous": "পূর্ববর্তী",
+      "next": "পরবর্তী"
     },
     "pagination": {
-      "page": "Page",
-      "of": "of"
+      "page": "পৃষ্ঠা",
+      "of": "এর"
     },
     "tips": {
-      "comparePrices": "Compare prices across different markets for better deals",
-      "transportCosts": "Check transportation costs before deciding where to sell",
-      "storageOptions": "Consider storage options if current prices are unfavorable",
-      "weatherForecasts": "Stay updated with weather forecasts as they affect prices"
+      "comparePrices": "ভালো দামের জন্য বিভিন্ন বাজারের দামের তুলনা করুন",
+      "transportCosts": "কোথায় বিক্রি করবেন তা নির্ধারণ করার আগে যাতায়াত খরচ পরীক্ষা করুন",
+      "storageOptions": "বর্তমান দাম প্রতিকূল হলে সংরক্ষণের বিকল্পগুলি বিবেচনা করুন",
+      "weatherForecasts": "আবহাওয়ার পূর্বাভাসের সাথে আপডেট থাকুন কারণ এগুলি দামকে প্রভাবিত করে"
     }
   },
   "logistics": {
@@ -733,7 +733,7 @@
     "unavailable": "जानकारी उपलब्ध नहीं है",
     "emptyTitle": "केवल जीवित पंक्तियाँ",
     "emptyBody": "जानकारी उसी फसल और राज्य की मंडी पंक्तियों से बनती है।",
-    "liveComment": "Comment on these live rows only"
+    "liveComment": "শুধুমাত্র এই লাইভ সারির উপর মন্তব্য করুন"
   },
   "header": {
     "back": "ফিরে যান"
@@ -836,5 +836,419 @@
     "confirm": "নিশ্চিত করুন",
     "yes": "হ্যাঁ",
     "no": "না"
+  },
+  "refined": {
+    "askNila": {
+      "title": "নীলাকে জিজ্ঞাসা করুন",
+      "whatHelps": "আজ কী সাহায্য লাগবে?",
+      "subtitle": "আপনার ফসল, আবহাওয়া, বাজারদর বা সরকারি সহায়তা সম্পর্কে জিজ্ঞাসা করুন।",
+      "speak": "বলুন",
+      "type": "লিখুন",
+      "speakingLanguage": "কথা বলার ভাষা",
+      "yourQuestion": "আপনার প্রশ্ন",
+      "typePlaceholder": "আপনার প্রশ্ন লিখুন",
+      "sendQuestion": "প্রশ্ন পাঠান",
+      "editQuestion": "প্রশ্ন সম্পাদনা করুন",
+      "editWords": "শব্দ ঠিক করুন",
+      "tryAgain": "আবার চেষ্টা করুন",
+      "nilaAnswer": "নীলার উত্তর",
+      "readAloud": "শুনুন",
+      "stopReading": "পড়া থামান",
+      "preparingAudio": "অডিও তৈরি হচ্ছে…",
+      "listening": "শোনা হচ্ছে",
+      "listeningHint": "স্বাভাবিকভাবে বলুন। যাচাই করতে প্রস্তুত হলে থামান।",
+      "micOn": "মাইক্রোফোন চালু আছে",
+      "notSentYet": "আপনার প্রশ্ন এখনো পাঠানো হয়নি",
+      "stopRecording": "রেকর্ডিং থামান",
+      "cancelRecording": "রেকর্ডিং বাতিল করুন",
+      "tryAQuestion": "একটি প্রশ্ন চেষ্টা করুন",
+      "stayInControl": "নিয়ন্ত্রণ আপনার হাতেই",
+      "controlHint": "পাঠানোর আগে বলা কথা যাচাই করুন।",
+      "reviewTitle": "আপনার প্রশ্ন যাচাই করুন",
+      "meantThis": "আপনি কি এটাই বোঝাতে চেয়েছেন?",
+      "correctWords": "পাঠানোর আগে কোনো শব্দ ভুল থাকলে ঠিক করুন।",
+      "yourWords": "আপনার কথা",
+      "promptCropTitle": "এই ফসলের যত্ন কীভাবে নেব?",
+      "promptCropDesc": "আপনার ফসল এবং যা দেখছেন তা দিয়ে শুরু করুন",
+      "promptPriceTitle": "মান্ডির দাম কত?",
+      "promptPriceDesc": "ফসল ও বাজার বেছে নিন",
+      "promptSchemeTitle": "কোন কোন প্রকল্পে আবেদন করতে পারি?",
+      "promptSchemeDesc": "আপনার রাজ্য ও খামারের তথ্য ব্যবহার করুন",
+      "matchQuestion": "আমার প্রশ্নের ভাষায়",
+      "answerLanguage": "উত্তরের ভাষা",
+      "mixedHint": "আপনি ভাষা মিশিয়ে ব্যবহার করতে পারেন। পাঠানোর আগে শব্দগুলো দেখে নিন।",
+      "backgroundStopped": "অ্যাপটি ব্যাকগ্রাউন্ডে থাক ায় রেকর্ডিং বন্ধ হয়ে গেছে। আবার চেষ্টা করুন অথবা লিখে জানান।",
+      "connectionNeeded": "ভয়েসের জন্য ইন্টারনেট সংযোগ প্রয়োজন। আপনার প্রশ্নটি এখন লিখে রাখুন এবং পরে পাঠান।",
+      "startingMic": "মাইক্রোফোন চালু হচ্ছে…",
+      "transcribing": "লেখা হচ্ছে…",
+      "noSpeech": "কোনো কথা শোনা যায়নি। আবার চেষ্টা করুন বা প্রশ্ন লিখুন।",
+      "retrySeconds": "{{seconds}} সেকেন্ড পরে আবার চেষ্টা করুন।",
+      "sending": "প্রশ্ন পাঠানো হচ্ছে…",
+      "emptyAnswer": "নিলা কোনো উত্তর পায়নি। আপনি আবার চেষ্টা করতে পারেন।",
+      "feedMarket": "মান্ডির দাম",
+      "feedWeather": "আবহাওয়া",
+      "unavailableFeeds": "অনুপলব্ধ ফিড: {{feeds}}।",
+      "followUp": {
+        "crop": "এই ফসলের জন্য পরবর্তীতে আমার কী পরীক্ষা করা উচিত?",
+        "document": "নথিপত্রটি আমি সঠিকভাবে বুঝতে পেরেছি কিনা তা কীভাবে যাচাই করব?",
+        "market": "মান্ডির এই দামগুলো থেকে কী বোঝা যায়?",
+        "scheme": "যোগ্যতা কীভাবে যাচাই করব এবং কোথায় আবেদন করতে হবে?",
+        "soil": "পুষ্টি সংক্রান্ত এই নির্দেশিকা মেনে চলার আগে আমার কী পরীক্ষা করা উচিত?",
+        "storage": "এই ফসল নিরাপদে সংরক্ষণের জন্য আমার পরবর্তী কী করা উচিত?",
+        "weather": "স্থানীয় আবহাওয়া আমার খামারের জন্য কী ইঙ্গিত দেয়?",
+        "water": "জল সেচ দেওয়ার আগে আমার কী পরীক্ষা করা উচিত?"
+      }
+    },
+    "cropCare": {
+      "takePhoto": "ছবি তুলুন",
+      "takeAnotherPhoto": "আরেকটি ছবি তুলুন",
+      "choosePhoto": "ছবি বেছে নিন",
+      "chooseAnotherPhoto": "অন্য ছবি বেছে নিন",
+      "reviewPhoto": "আপনার ছবি যাচাই করুন",
+      "checkPhoto": "এই ছবিটি পরীক্ষা করুন",
+      "checkingPhoto": "ছবি পরীক্ষা করা হচ্ছে…",
+      "closerLook": "ফসল কাছ থেকে দেখুন",
+      "closerLookHint": "দিনের আলোয় আক্রান্ত পাতার পরিষ্কার ছবি তুলুন।",
+      "resultTitle": "ফসলের ছবি পরীক্ষা",
+      "plant": "গাছ",
+      "possibleIssue": "সম্ভাব্য সমস্যা",
+      "leafCondition": "পাতার অবস্থা",
+      "askNila": "এই বিষয়ে নীলাকে জিজ্ঞাসা করুন"
+    },
+    "market": {
+      "askNila": "এই বিষয়ে নীলাকে জিজ্ঞাসা করুন"
+    },
+    "copy": {
+      "aLittleGuidanceABetterFarmingDay": "সামান্য নির্দেশিকা। চাষাবাদের একটি ভালো দিন।",
+      "cropCareMarketInformationAndPracticalHelpIn": "ফসলের যত্ন, বাজারের তথ্য এবং ব্যবহারিক সহায়তা, এক জায়গায়।",
+      "askInTheLanguageYouUse": "আপনার পছন্দের ভাষাতেই প্রশ্ন করুন",
+      "findYourNextStepInTheField": "ক্ষেতের কাজকর্মে আপনার পরবর্তী পদক্ষেপ খুঁজে নিন",
+      "builtForFarmersAcrossIndia": "সারা ভারতের কৃষকদের জন্য তৈরি",
+      "createYourAccount": "আপনার অ্যাকাউন্ট তৈরি করুন",
+      "welcomeBack": "স্বাগতম",
+      "keepYourFarmDetailsAndGuidanceTogether": "আপনার চাষাবাদের বিবরণ এবং নির্দেশিকা একসাথে রাখুন।",
+      "logInToContinueWithYourFarm": "আপনার খামার সংক্রান্ত কাজ চালিয়ে যেতে লগ ইন করুন।",
+      "name": "নাম",
+      "yourName": "আপনার নাম",
+      "enterYourEmail": "আপনার ইমেল লিখুন",
+      "createAPassword": "একটি পাসওয়ার্ড তৈরি করুন",
+      "enterYourPassword": "আপনার পাসওয়ার্ড লিখুন",
+      "creatingAccount": "অ্যাকাউন্ট তৈরি করা হচ্ছে...",
+      "loggingIn": "লগ ইন করা হচ্ছে...",
+      "alreadyHaveAnAccountLogIn": "ইতিমধ্যেই অ্যাকাউন্ট আছে? লগ ইন করুন",
+      "createAnAccount": "একটি অ্যাকাউন্ট তৈরি করুন",
+      "newToNilaShoshsho": "নীলা শস্যে নতুন?",
+      "yourProfile": "আপনার প্রোফাইল",
+      "photoPersonalDetailsAndLanguages": "ছবি, ব্যক্তিগত বিবরণ এবং ভাষা",
+      "carrierApprovalRequired": "ক্যারিয়ারের অনুমোদন প্রয়োজন",
+      "aStaffReviewIsNeededBeforeYouCan": "পিক-আপ দেখতে বা গ্রহণ করার আগে স্টাফের পর্যালোচনা প্রয়োজন।",
+      "yourFarmAndWork": "আপনার খামার এবং কাজ",
+      "myFarms": "আমার খামারগুলি",
+      "cropsLocationsAndSowingDates": "ফসল, স্থান এবং বীজ বোনার তারিখ",
+      "uploadViewAndTranslate": "আপলোড করুন, দেখুন এবং অনুবাদ করুন",
+      "transportJobs": "পরিবহন কাজ",
+      "postOrAcceptAPickup": "একটি পিক-আপ পোস্ট করুন বা গ্রহণ করুন",
+      "staffReview": "স্টাফ পর্যালোচনা",
+      "forAuthorizedReviewers": "অনুমোদিত পর্যালোচকদের জন্য",
+      "preferences": "পছন্দসমূহ",
+      "language": "ভাষা",
+      "appLanguageAndVoice": "অ্যাপের ভাষা এবং ভয়েস",
+      "changeYourAccountPassword": "আপনার অ্যাকাউন্টের পাসওয়ার্ড পরিবর্তন করুন",
+      "chooseWhichUpdatesYouReceive": "আপনি কোন আপডেটগুলি পেতে চান তা চয়ন করুন",
+      "loggingOut": "লগ আউট হচ্ছে...",
+      "logOut": "লগ আউট করুন",
+      "photoOrIllustrationIsOptional": "ছবি বা চিত্র ঐচ্ছিক",
+      "editProfile": "প্রোফাইল সম্পাদনা করুন",
+      "yourPictureYourChoice": "আপনার ছবি, আপনার পছন্দ",
+      "useInitialsChooseAnIllustrationOrUploadA": "নামের আদ্যক্ষর ব্যবহার করুন, একটি চিত্র বাছুন অথবা ছবি আপলোড করুন। আপনার ভাষা আপনার রূপ নির্ধারণ করে না।",
+      "changePicture": "ছবি পরিবর্তন করুন",
+      "initialsIllustrationOrPhoto": "আদ্যক্ষর, চিত্র বা ছবি",
+      "personalDetails": "ব্যক্তিগত বিবরণ",
+      "accountRole": "অ্যাকাউন্টের ভূমিকা",
+      "select": "নির্বাচন করুন",
+      "dateOfBirth": "জন্মতারিখ",
+      "ddMmYyyy": "দিন / মাস / বছর",
+      "aLittleAboutYourFarm": "আপনার খামার সম্পর্কে কিছু তথ্য",
+      "languagesAndAddress": "ভাষা এবং ঠিকানা",
+      "editSpokenLanguagesAndLocation": "কথ্য ভাষা এবং অবস্থান সম্পাদনা করুন",
+      "languagesYouSpeak": "আপনি যে ভাষাগুলিতে কথা বলেন",
+      "findingLocation": "অবস্থান খোঁজা হচ্ছে...",
+      "useCurrentLocation": "বর্তমান অবস্থান ব্যবহার করুন",
+      "locationCapturedSaveChangesToUseItFor": "অবস্থান নেওয়া হয়েছে। খামারের নির্দেশিকার জন্য এটি ব্যবহার করতে পরিবর্তনগুলি সংরক্ষণ করুন।",
+      "optionalDetails": "ঐচ্ছিক বিবরণ",
+      "socialLinksAndVerificationDetails": "সোশ্যাল লিঙ্ক এবং যাচাইকরণের বিবরণ",
+      "socialLinks": "সোশ্যাল লিঙ্ক",
+      "verifiedAccount": "যাচাইকৃত অ্যাকাউন্ট",
+      "verificationDetails": "যাচাইকরণের বিবরণ",
+      "governmentIdType": "সরকারি আইডির প্রকার",
+      "governmentIdNumber": "সরকারি আইডি নম্বর",
+      "reloadingReplacesTheChangesYouHaveEnteredOn": "রিলোড করলে এই স্ক্রিনে আপনার দেওয়া পরিবর্তনগুলি প্রতিস্থাপিত হয়ে যাবে।",
+      "reloadSavedProfile": "সংরক্ষিত প্রোফাইল রিলোড করুন",
+      "saving": "সংরক্ষণ করা হচ্ছে...",
+      "saveChanges": "পরিবর্তনগুলি সংরক্ষণ করুন",
+      "useNilaYourWay": "আপনার মতো করে নীলা ব্যবহার করুন",
+      "chooseTheLanguageYouWantToReadAnd": "আপনি যে ভাষায় পড়তে এবং কথা বলতে চান তা বেছে নিন।",
+      "appLanguage": "অ্যাপের ভাষা",
+      "voiceLanguage": "ভয়েসের ভাষা",
+      "saveLanguage": "ভাষা সংরক্ষণ করুন",
+      "yourProfileStaysYours": "আপনার প্রোফাইল আপনারই থাকবে",
+      "changingLanguageDoesNotChangeYourPictureOr": "ভাষা পরিবর্তন করলে আপনার ছবি বা ব্যক্তিগত বিবরণ পরিবর্তিত হয় না।",
+      "addOrRemoveLanguagesInYourProfile": "আপনার প্রোফাইলে ভাষা যোগ করুন বা সরান",
+      "enterCurrentPassword": "বর্তমান পাসওয়ার্ড লিখুন",
+      "enterNewPassword": "নতুন পাসওয়ার্ড লিখুন",
+      "confirmPassword": "পাসওয়ার্ড নিশ্চিত করুন",
+      "enterItAgain": "এটি আবার লিখুন",
+      "updating": "আপডেট করা হচ্ছে...",
+      "yourPicture": "আপনার ছবি",
+      "makeItYours": "এটি আপনার মতো করে নিন",
+      "keepYourInitialsChooseAnIllustrationOrUse": "আপনার আদ্যক্ষর রাখুন, কোনো চিত্র বেছে নিন অথবা একটি ছবি ব্যবহার করুন।",
+      "useInitials": "আদ্যক্ষর ব্যবহার করুন",
+      "selected": "নির্বাচিত",
+      "artworkUnavailable": "আর্টওয়ার্ক উপলব্ধ নেই",
+      "usePhoto": "ছবি ব্যবহার করুন",
+      "useSavedPhoto": "সংরক্ষিত ছবি ব্যবহার করুন",
+      "uploadAPhoto": "একটি ছবি আপলোড করুন",
+      "youCanChangeYourPictureAtAnyTime": "আপনি যেকোনো সময় আপনার ছবি পরিবর্তন করতে পারেন। আদ্যক্ষর এবং চিত্রগুলি এই ডিভাইসে সংরক্ষিত থাকে।",
+      "savePicture": "ছবি সংরক্ষণ করুন",
+      "chooseYourUpdates": "আপনার আপডেটগুলি বেছে নিন",
+      "turnOnOnlyTheInformationYouWant": "শুধুমাত্র আপনার প্রয়োজনীয় তথ্যগুলি চালু করুন।",
+      "yourChoice": "আপনার পছন্দ",
+      "youCanChangeThesePreferencesAtAnyTime": "আপনি যেকোনো সময় এই পছন্দগুলি পরিবর্তন করতে পারেন। এগুলি এই ডিভাইসে সংরক্ষিত থাকে। ফসল এবং বাজার সংক্রান্ত ডেলিভারির জন্য পরিষেবা সহায়তার প্রয়োজন হবে।",
+      "savePreferences": "পছন্দগুলি সংরক্ষণ করুন",
+      "yourFarmUpdates": "আপনার খামারের আপডেট",
+      "noUpdatesYet": "এখনও কোনো আপডেট নেই",
+      "addYourFarmToReceiveRelevantWeatherAnd": "প্রাসঙ্গিক আবহাওয়া ও ফসলের তথ্য পেতে আপনার খামার যোগ করুন।",
+      "addYourFarm": "আপনার খামার যোগ করুন",
+      "unread": "অপঠিত",
+      "rainAndWindGuidance": "বৃষ্টি এবং বাতাসের নির্দেশিকা",
+      "cropMonitoring": "ফসল পর্যবেক্ষণ",
+      "updatesWhenAUsableObservationIsAvailable": "দরকারী পর্যবেক্ষণ উপলব্ধ হলে আপডেট পাওয়া যাবে",
+      "markets": "বাজার",
+      "updatesForTheMarketsYouFollow": "আপনার অনুসরণ করা বাজারগুলির আপডেট",
+      "youChooseWhichUpdatesToReceiveInPreferences": "আপনি পছন্দের সেটিংসে কোন আপডেটগুলি পাবেন তা চয়ন করতে পারেন।",
+      "preferTyping": "টাইপ করতে পছন্দ করেন?",
+      "switchToAWrittenQuestion": "লিখিত প্রশ্নে স্যুইচ করুন",
+      "liveDataIsUnavailable": "লাইভ ডেটা উপলব্ধ নেই",
+      "yourQuestionIsSafeHere": "আপনার প্রশ্ন এখানে নিরাপদ",
+      "yourQuestionIsSavedHereYouCanTry": "আপনার প্রশ্ন এখানে সংরক্ষিত আছে। আপনি পরে আবার চেষ্টা করতে পারেন বা এটি সম্পাদনা করতে পারেন।",
+      "weCouldNotGetAnAnswerYouCan": "আমরা কোনো উত্তর পেতে পারিনি। আপনি আবার চেষ্টা করতে পারেন বা আপনার প্রশ্ন সম্পাদনা করতে পারেন।",
+      "recordAgain": "আবার রেকর্ড করুন",
+      "replaceThisRecording": "এই রেকর্ডিংটি প্রতিস্থাপন করুন",
+      "youCanChangeTheCropOrMarketIn": "আপনি আপনার প্রশ্নে ফসল বা বাজার পরিবর্তন করতে পারেন।",
+      "askNilaNeedsYourAttention": "নিলার কাছে জিজ্ঞাসা করুন-এর আপনার মনোযোগ প্রয়োজন",
+      "telephoneCallbackPilot": "টেলিফোন কলব্যাক পাইলট",
+      "requestOneCallOnYourEnrolledNumber": "আপনার নথিভুক্ত নম্বরে একটি কলের অনুরোধ করুন",
+      "weCannotIdentifyThisReliably": "আমরা এটি নির্ভরযোগ্যভাবে শনাক্ত করতে পারছি না",
+      "thisPhotoDidNotGiveAClearEnough": "এই ছবিটি যথেষ্ট স্পষ্ট ফলাফল দেয়নি। কোনো রোগ নির্ণয় করা হয়নি।",
+      "tryAClearerPhoto": "একটি স্পষ্ট ছবি চেষ্টা করুন",
+      "photographTheAffectedLeafInDaylightKeepIt": "দিনের আলোতে আক্রান্ত পাতার ছবি তুলুন। ফোকাসে রাখুন এবং ফ্রেমটি পূরণ করুন।",
+      "couldNotOpenAPhoto": "একটি ছবি খোলা যায়নি",
+      "getLocalHelp": "স্থানীয় সাহায্য নিন",
+      "askYourLocalAgriculturalExtensionCentre": "আপনার স্থানীয় কৃষি সম্প্রসারণ কেন্দ্রে জিজ্ঞাসা করুন",
+      "keepTheOriginalPhotoToShowAnExpert": "কোনো বিশেষজ্ঞকে দেখানোর জন্য আসল ছবিটা রেখে দিন।",
+      "source": "উৎস:",
+      "beforeYouSend": "পাঠানোর আগে",
+      "chooseAClearPictureOfTheAffectedLeaf": "আক্রান্ত পাতার একটি পরিষ্কার ছবি চয়ন করুন। পরীক্ষা চালানোর জন্য প্রস্তুত হলেই কেবল এটি পাঠান।",
+      "whatHappensNext": "এর পরে কী হবে",
+      "reviewYourPhotoThenSeeWhatCanBe": "আপনার ছবি পর্যালোচনা করুন, তারপর দেখুন কী কী শনাক্ত করা যেতে পারে এবং পরবর্তী পদক্ষেপগুলি কী। অনিশ্চিত ফলাফলগুলিতে তা উল্লেখ করা হবে।",
+      "previousCropChecks": "আগের ফসলের পরীক্ষা",
+      "yourSavedChecksWillAppearHereWhenCrop": "ফসলের ইতিহাস উপলব্ধ হলে আপনার সংরক্ষিত পরীক্ষাগুলি এখানে প্রদর্শিত হবে।",
+      "editPlot": "প্লট সম্পাদনা করুন",
+      "addAPlot": "একটি প্লট যোগ করুন",
+      "areaInAcres": "একর প্রতি ক্ষেত্রফল",
+      "sowingDate": "বপনের তারিখ",
+      "yyyyMmDd": "YYYY-MM-DD",
+      "approximatePlotCenter": "আনুমানিক প্লট কেন্দ্র",
+      "theseCoordinatesAreSavedToYourAccountWith": "এই স্থানাঙ্কগুলি এই প্লটের সাথে আপনার অ্যাকাউন্টে সংরক্ষিত হয়।",
+      "latitude": "অক্ষাংশ",
+      "longitude": "দ্রাঘিমাংশ",
+      "useMyCurrentLocation": "আমার বর্তমান অবস্থান ব্যবহার করুন",
+      "connectToSavePlotChanges": "প্লটের পরিবর্তনগুলি সংরক্ষণ করতে সংযোগ করুন",
+      "savePlotToAccount": "অ্যাকাউন্টে প্লট সংরক্ষণ করুন",
+      "deleteThisPlotFromYourAccount": "আপনার অ্যাকাউন্ট থেকে এই প্লটটি মুছে ফেলবেন?",
+      "confirmDeletion": "মুছে ফেলা নিশ্চিত করুন",
+      "keepPlot": "প্লট রাখুন",
+      "deletePlot": "প্লট মুছুন",
+      "yourFarm": "আপনার খামার",
+      "farmerAccountRequired": "কৃষক অ্যাকাউন্ট প্রয়োজন",
+      "plotManagementIsAvailableForFarmerAccounts": "প্লট পরিচালনা কৃষক অ্যাকাউন্টগুলির জন্য উপলব্ধ।",
+      "plotUnavailable": "প্লট উপলব্ধ নেই",
+      "goBackAndRefreshYourPlots": "ফিরে যান এবং আপনার প্লটগুলি রিফ্রেশ করুন।",
+      "savedPlots": "সংরক্ষিত প্লট",
+      "youAreOffline": "আপনি অফলাইনে আছেন",
+      "connectToLoadAndEditYourAccountS": "আপনার অ্যাকাউন্টের প্লট লোড এবং সম্পাদনা করতে সংযোগ করুন।",
+      "acresSown": "একর · বপন করা হয়েছে",
+      "usedInFarmTools": "খামারের সরঞ্জামগুলিতে ব্যবহৃত",
+      "useInFarmTools": "খামারের সরঞ্জামগুলিতে ব্যবহার করুন",
+      "noPlotsSavedToYourAccountYet": "আপনার অ্যাকাউন্টে এখনও কোনো প্লট সংরক্ষিত নেই",
+      "refreshPlots": "প্লট রিফ্রেশ করুন",
+      "farmDetailsSavedOnThisDevice": "এই ডিভাইসে খামারের বিবরণ সংরক্ষিত হয়েছে",
+      "useTheseDetailsForANewPlot": "একটি নতুন প্লটের জন্য এই বিবরণগুলি ব্যবহার করুন",
+      "satelliteMonitoringIsUnavailable": "স্যাটেলাইট পর্যবেক্ষণ উপলব্ধ নেই",
+      "plotDetailsComeFromYouYouCanCheck": "প্লটের বিবরণ আপনার কাছ থেকে এসেছে। আপনি একটি পৃথক মূল্যায়নের জন্য ফসলের ছবি পরীক্ষা করতে পারেন।",
+      "checkACropPhoto": "ফসলের ছবি পরীক্ষা করুন",
+      "noSavedUpdatesYet": "এখনও কোনো সংরক্ষিত আপডেট নেই",
+      "yourLocalPicture": "আপনার স্থানীয় ছবি",
+      "saved": "সংরক্ষিত",
+      "extremeWeatherAlert": "চরম আবহাওয়ার সতর্কতা",
+      "tapToReviewWeatherAlertsAndPrecautions": "আবহাওয়ার সতর্কতা এবং সতর্কতাগুলি পর্যালোচনা করতে ট্যাপ করুন",
+      "weatherDataLicense": "আবহাওয়ার ডেটা লাইসেন্স",
+      "currentWeatherIsUnavailableRightNow": "বর্তমান আবহাওয়া এই মুহূর্তে উপলব্ধ নেই।",
+      "dailyWeatherOutlook": "দৈনিক আবহাওয়ার পূর্বাভাস",
+      "dailyWeatherOutlookIsUnavailableRightNow": "দৈনিক আবহাওয়ার পূর্বাভাস এই মুহূর্তে উপলব্ধ নেই।",
+      "officialWeatherWarningsAreUnavailable": "সরকারি আবহাওয়ার সতর্কতা উপলব্ধ নেই।",
+      "noMandiRecordsWereReturnedForThisSearch": "এই অনুসন্ধানের জন্য কোনো মণ্ডির রেকর্ড পাওয়া যায়নি।",
+      "mandiPriceDataIsUnavailableRightNow": "মণ্ডির দামের ডেটা এই মুহূর্তে উপলব্ধ নেই।",
+      "connectToLoadLocalWeatherAndMarketInformation": "স্থানীয় আবহাওয়া এবং বাজারের তথ্য লোড করতে সংযোগ করুন।",
+      "addALocationToSeeWeatherAndMandi": "আবহাওয়া এবং মণ্ডি দেখতে একটি অবস্থান যোগ করুন।",
+      "loadingLocalUpdates": "স্থানীয় আপডেট লোড হচ্ছে…",
+      "liveAdviceAndVoiceNeedAConnectionSaved": "লাইভ পরামর্শ এবং ভয়েসের জন্য একটি সংযোগ প্রয়োজন। সংরক্ষিত তথ্য ডাউনলোড করা হলে তা উপলব্ধ থাকে।",
+      "addACropAndVillageForLocalGuidance": "স্থানীয় নির্দেশনার জন্য একটি ফসল এবং গ্রাম যোগ করুন।",
+      "continueWithYourFarm": "আপনার খামার দিয়ে চালিয়ে যান",
+      "viewYourFarm": "আপনার খামার দেখুন",
+      "findAFarmTool": "একটি খামার সরঞ্জাম খুঁজুন",
+      "searchResults": "অনুসন্ধানের ফলাফল",
+      "onlineSearchIsUnavailableShowingMatchesFromThis": "অনলাইন অনুসন্ধান উপলব্ধ নেই। এই অ্যাপ থেকে মিলগুলি দেখানো হচ্ছে।",
+      "noToolsMatchThisSearch": "এই অনুসন্ধানের সাথে কোনো সরঞ্জামের মিল নেই।",
+      "searchingFarmTools": "খামারের সরঞ্জাম অনুসন্ধান করা হচ্ছে…",
+      "toolsForTheSeason": "এই মৌসুমের জন্য সরঞ্জাম",
+      "couldNotVerifyYourSignIn": "আপনার সাইন-ইন যাচাই করা যায়নি",
+      "clearSavedSignInOnThisDevice": "এই ডিভাইসে সংরক্ষিত সাইন-ইন সাফ করুন",
+      "gettingYourFarmReady": "আপনার খামার প্রস্তুত করা হচ্ছে…",
+      "analyzePricesOnThisPage": "এই পৃষ্ঠায় দাম বিশ্লেষণ করুন",
+      "useActivePlot": "সক্রিয় প্লট ব্যবহার করুন",
+      "useTheAccountUuidFromYourStaffReview": "আপনার স্টাফ পর্যালোচনা প্রক্রিয়া থেকে অ্যাকাউন্ট UUID ব্যবহার করুন। সার্ভার পর্যালোচকের অ্যাক্সেস পরীক্ষা করে এবং সিদ্ধান্ত রেকর্ড করে।",
+      "accountUuid": "অ্যাকাউন্ট UUID",
+      "reviewType": "পর্যালোচনার ধরণ",
+      "decision": "সিদ্ধান্ত",
+      "reason": "কারণ",
+      "confirmThisReview": "এই পর্যালোচনা নিশ্চিত করুন",
+      "approve": "অনুমোদন করুন",
+      "denyOrRevokeApprovalFor": "এর জন্য অনুমোদন অস্বীকার বা প্রত্যাহার করুন",
+      "recordDecision": "সিদ্ধান্ত রেকর্ড করুন",
+      "editDecision": "সিদ্ধান্ত সম্পাদনা করুন",
+      "reviewDecision": "সিদ্ধান্ত পর্যালোচনা করুন",
+      "decisionRecorded": "সিদ্ধান্ত রেকর্ড করা হয়েছে",
+      "oneAutomatedCall": "একটি স্বয়ংক্রিয় কল",
+      "pilotUnavailable": "পাইলট উপলব্ধ নেই",
+      "thisPilotUsesTheNumberEnrolledByYour": "এই পাইলটটি আপনার অপারেটর দ্বারা নথিভুক্ত নম্বর ব্যবহার করে। একটি নতুন অনুরোধ সেই নম্বরে একটি স্বয়ংক্রিয় কলের অনুমতি দেয়।",
+      "connectToCheckOrRequestACallback": "কলব্যাক চেক করতে বা অনুরোধ করতে সংযোগ করুন",
+      "checkWithYourPilotOperatorBeforeRequestingAnother": "অন্য কলের অনুরোধ করার আগে আপনার পাইলট অপারেটরের সাথে চেক করুন।",
+      "consentGiven": "সম্মতি দেওয়া হয়েছে",
+      "iAgreeToReceiveOneCall": "আমি একটি কল পেতে সম্মত আছি",
+      "retrySameCallbackRequest": "একই কলব্যাক অনুরোধ আবার চেষ্টা করুন",
+      "requestOneCall": "একটি কলের অনুরোধ করুন",
+      "startANewRequest": "একটি নতুন অনুরোধ শুরু করুন",
+      "reuseCropAndLocationInEveryTask": "প্রতিটি টাস্কে ফসল এবং অবস্থান পুনরায় ব্যবহার করুন",
+      "editProfileLocation": "প্রোফাইলের অবস্থান সম্পাদনা করুন",
+      "fieldSpecificApplicationRatesAreUnavailable": "ক্ষেত-ভিত্তিক প্রয়োগের হার উপলব্ধ নেই।",
+      "weatherOutlook": "আবহাওয়া পূর্বাভাস",
+      "sowing": "বপন ·",
+      "harvest": "ফসল কাটা ·",
+      "followYourCropSSeason": "আপনার ফসলের ঋতু অনুসরণ করুন",
+      "chooseACrop": "একটি ফসল বেছে নিন",
+      "yourSeasonalGuide": "আপনার মৌসুমী নির্দেশিকা",
+      "seeAvailableSowingAndHarvestPeriodsAlongsideWeather": "আপনার অবস্থানের আবহাওয়ার তথ্যসহ উপলব্ধ বপন ও ফসল কাটার সময়কাল দেখুন।",
+      "changeCrop": "ফসল পরিবর্তন করুন",
+      "returnToCropOptions": "ফসলের বিকল্পগুলিতে ফিরে যান",
+      "planForYourPlace": "আপনার জায়গার জন্য পরিকল্পনা করুন",
+      "yourCity": "আপনার শহর",
+      "yourState": "আপনার রাজ্য",
+      "noCropOptionsAvailable": "কোনো ফসলের বিকল্প উপলব্ধ নেই",
+      "fromChoiceToCalendar": "পছন্দ থেকে ক্যালেন্ডার পর্যন্ত",
+      "tryTheCalendarForACropYouAlready": "আপনি ইতিমধ্যে যে ফসল চাষ করেন তার জন্য ক্যালেন্ডারটি ব্যবহার করে দেখুন।",
+      "chooseACropFromYourResultsToSee": "এর বপন ও ফসল কাটার ক্যালেন্ডার দেখতে আপনার ফলাফল থেকে একটি ফসল বেছে নিন।",
+      "cropName": "ফসলের নাম",
+      "acres": "একর",
+      "weatherBasedGuidanceCheckSoilMoistureInThe": "আবহাওয়া ভিত্তিক নির্দেশিকা। মাঠে মাটির আর্দ্রতা পরীক্ষা করুন।",
+      "irrigationGuidance": "সেচ নির্দেশিকা",
+      "forExampleJowar": "উদাহরণস্বরূপ, জোয়ার",
+      "soilDetailsOptional": "মাটির বিবরণ · ঐচ্ছিক",
+      "copyTheseValuesFromYourSoilHealthCard": "আপনার সয়েল হেলথ কার্ড থেকে এই মানগুলি কপি করুন।",
+      "soilhealthDacGovIn": "soilhealth.dac.gov.in",
+      "planWhatHappensNext": "পরবর্তীতে কী হবে তার পরিকল্পনা করুন",
+      "forExampleWheat": "উদাহরণস্বরূপ, গম",
+      "chooseYourRegion": "আপনার অঞ্চল বেছে নিন",
+      "guidanceUsesYourCropDetailsAndAvailableWeather": "নির্দেশিকায় আপনার ফসলের বিবরণ এবং উপলব্ধ আবহাওয়ার তথ্য ব্যবহার করা হয়।",
+      "postATransportJob": "একটি পরিবহনের কাজ পোস্ট করুন",
+      "yourAccountNeedsStaffApprovalBeforeYouCan": "পিকআপ দেখতে বা গ্রহণ করার আগে আপনার অ্যাকাউন্টে কর্মীদের অনুমোদনের প্রয়োজন।",
+      "checkApproval": "অনুমোদন পরীক্ষা করুন",
+      "findYourNextPickup": "আপনার পরবর্তী পিকআপ খুঁজুন",
+      "acceptedPickups": "গৃহীত পিকআপগুলি",
+      "chooseArea": "এলাকা বেছে নিন",
+      "kilograms": "কিলোগ্রাম",
+      "cityOrVillage": "শহর বা গ্রাম",
+      "refreshJobs": "কাজগুলি রিফ্রেশ করুন",
+      "keepTrackOfTheJobsYouTake": "আপনার নেওয়া কাজগুলির ট্র্যাক রাখুন",
+      "yourFarmPaperworkTogether": "আপনার খামারের কাগজপত্র একসাথে রাখুন",
+      "keepADocumentHereThenOpenOrTranslate": "এখানে একটি নথি রাখুন, তারপর প্রয়োজন হলে এটি খুলুন বা অনুবাদ করুন।",
+      "addADocument": "একটি নথি যোগ করুন",
+      "refreshDocuments": "নথিগুলি রিফ্রেশ করুন",
+      "openOriginal": "মূল নথি খুলুন",
+      "noDocumentsYet": "এখনো কোনো নথি নেই",
+      "chooseAFileFromYourDevice": "আপনার ডিভাইস থেকে একটি ফাইল বেছে নিন।",
+      "translateFromADocument": "নথি থেকে অনুবাদ করুন",
+      "openASavedFileAndChooseTranslateYou": "সংরক্ষিত ফাইল খুলে অনুবাদ বেছে নিন। আপনাকে এটি আবার আপলোড করতে হবে না।",
+      "chooseAFileToUpload": "আপলোড করার জন্য একটি ফাইল বেছে নিন",
+      "documentSaved": "নথি সংরক্ষিত হয়েছে।",
+      "translateAPdfFromThisDevice": "এই ডিভাইস থেকে একটি PDF অনুবাদ করুন",
+      "oneDocumentAnotherLanguage": "একটি নথি, অন্য ভাষা",
+      "document": "নথি",
+      "chooseAPdfFromThisDevice": "এই ডিভাইস থেকে একটি PDF বেছে নিন",
+      "translateInto": "এতে অনুবাদ করুন",
+      "selectLanguage": "ভাষা নির্বাচন করুন",
+      "keepTheOriginal": "মূল নথিটি রাখুন",
+      "yourOriginalStaysAvailableBesideItsTranslation": "আপনার মূল নথিটি এর অনুবাদের পাশেই উপলব্ধ থাকে।",
+      "openOriginalPdf": "মূল PDF খুলুন",
+      "checkImportantNamesDatesAndFiguresAgainstThe": "মূল নথির সাথে গুরুত্বপূর্ণ নাম, তারিখ এবং সংখ্যাগুলি মিলিয়ে দেখে নিন।",
+      "noOptionsAvailable": "কোনো বিকল্প উপলব্ধ নেই।",
+      "couldNotLoadThisInformation": "এই তথ্য লোড করা যায়নি",
+      "guidance": "নির্দেশিকা",
+      "speakOrType": "কথা বলুন বা টাইপ করুন"
+    },
+    "homeTools": {
+      "CropPlanning": {
+        "title": "ফসল পরিকল্পনা",
+        "description": "ঋতু ও ক্যালেন্ডার"
+      },
+      "WaterSoil": {
+        "title": "জল ও মাটি",
+        "description": "সেচ ও পুষ্টি উপাদান"
+      },
+      "AfterHarvest": {
+        "title": "ফসল তোলার পর",
+        "description": "সংরক্ষণ ও পরিবহন"
+      },
+      "Documents": {
+        "title": "নথিপত্র",
+        "description": "সংরক্ষণ ও অনুবাদ করুন"
+      },
+      "CropCare": {
+        "title": "ফসল সুরক্ষা",
+        "description": "ফসলের ছবি পরীক্ষা করুন"
+      },
+      "Market": {
+        "title": "বাজার",
+        "description": "দাম, তুলনা এবং নিকটবর্তী দোকান"
+      },
+      "Schemes": {
+        "title": "সরকারি প্রকল্প",
+        "description": "সরকারি সহায়তা"
+      },
+      "FarmMonitoring": {
+        "title": "আপনার খামার",
+        "description": "প্লটের বিবরণ এবং পর্যবেক্ষণ"
+      },
+      "News": {
+        "title": "কৃষি সংবাদ",
+        "description": "খবর এবং সরকারি ঘোষণা"
+      },
+      "AskNila": {
+        "title": "নিলাকে জিজ্ঞেস করুন",
+        "description": "কথা বলুন বা টাইপ করুন"
+      },
+      "profile": "প্রোফাইল এবং সেটিংস",
+      "makeFarm": "আপনার খামার তৈরি করুন"
+    }
   }
 }

@@ -1,6 +1,7 @@
 from datetime import datetime
 from flask import Blueprint, jsonify, request
 
+from app.languages import language_name
 from app.llm import route_models
 from app.mandi import SOURCE, fetch_mandi_page, normalize_record
 
@@ -71,7 +72,7 @@ def get_market_analysis():
             "Explain this summary of user-submitted observations in under 100 words. "
             "No forecasts, sales recommendations, causes or claims of official provenance. "
             f"{analysis} Date range: {date_range}",
-            "English",
+            language_name(body.get("lang")),
         )
     except (RuntimeError, TimeoutError, ValueError, KeyError, IndexError, OSError):
         comment, model = None, None

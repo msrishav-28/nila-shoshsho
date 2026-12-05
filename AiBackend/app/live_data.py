@@ -9,15 +9,66 @@ from app.mandi import COMMODITY_ALIASES, MarketError, fetch_mandi_page
 from app.cache import cached_data
 from app.logging_config import log_failure
 from app.met_forecast import near_term_forecast
+from app.soil import parse_soil_payload
 
 TIMEOUT = 20
 FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
 CUSTOMER_FORECAST_URL = "https://customer-api.open-meteo.com/v1/forecast"
-_MARKET_QUESTION = re.compile(r"\b(?:prices?|mandi|market rates?)\b|मंडी|भाव")
-_WEATHER_QUESTION = re.compile(
-    r"\b(?:weather|forecast)\b|\b(?:will it rain|rain today|rain tomorrow|temperature now)\b|मौसम|बारिश होगी"
+_MARKET_QUESTION = re.compile(
+    r"\b(?:prices?|mandi|market\s*rates?|anaj ke bhav|bazaar ke daam)\b|"
+    r"मंडी|भाव|बाजार|बाज़ार|दाम|"
+    r"விலை|சந்தை|"
+    r"দাম|দর|বাজার|মান্ডি|"
+    r"ಬೆಲೆ|ಮಾರುಕಟ್ಟೆ|ಮಂಡಿ|"
+    r"ధర|మార్కెట్|మండి|"
+    r"വില|വിപണി|മണ്ടി"
 )
-_DAILY_QUESTION = re.compile(r"\b(?:tomorrow|next week|next \d+ days|this week)\b|कल")
+_WEATHER_QUESTION = re.compile(
+    r"\b(?:weather|forecast|rain|raining|rainfall|temperature|storm|humidity|wind)\b|"
+    r"\b(?:mausam|mosam|ba[ae]?rish|barasat|baaris|paus|paus padel)\b|"
+    r"मौसम|बारिश|वर्षा|बरसात|तापमान|हवामान|पाऊस|"
+    r"வானிலை|மழை|வெப்பநிலை|"
+    r"আবহাওয়া|বৃষ্টি|তাপমাত্রা|"
+    r"ಹವಾಮಾನ|ಮಳೆ|ತಾಪಮಾನ|"
+    r"వాతావరణం|వర్షం|ఉష్ణోగ్రత|"
+    r"കാലാവസ്ഥ|മഴ|താപനില"
+)
+_DAILY_QUESTION = re.compile(
+    r"\b(?:tomorrow|next week|next \d+ days|this week|will it rain|rain|rainfall|forecast)\b|"
+    r"\b(?:kal|parso[n]?|ba[ae]?rish|barasat|paus)\b|"
+    r"कल|बारिश|वर्षा|बरसात|पाऊस|மழை|বৃষ্টি|ಮಳೆ|వర్షం|മഴ"
+)
+_SOIL_QUESTION = re.compile(
+    r"\b(?:soil|fertilizer|fertiliser|manure|compost|npk|nitrogen|ph)\b|"
+    r"मिट्टी|खाद|उर्वरक|माती|மண்|உரம்|মাটি|সার|ಮಣ್ಣು|ಗೊಬ್ಬರ|నేల|ఎరువు|മണ്ണ്|വളം"
+)
+_SHORT_TIME_FOLLOW_UP = re.compile(
+    r"^(?:(?:and|what about)\s+)?(?:today|tomorrow|this week|next week|kal|parson?|"
+    r"आज|कल|परसों|उद्या|நாளை|আগামীকাল|ನಾಳೆ|రేపు|നാളെ)[?।.! ]*$"
+)
+
+
+def fetch_soil_summary(lat, lon):
+    try:
+        response = requests.get(
+            "https://api.openepi.io/soil/property",
+            params={
+                "lon": lon,
+                "lat": lat,
+                "depths": ["0-5cm", "0-30cm"],
+                "properties": ["phh2o", "nitrogen", "soc", "clay"],
+                "values": "mean",
+            },
+            timeout=provider_timeout(10),
+            allow_redirects=False,
+        )
+        if response.status_code != 200:
+            return None
+        if "json" not in (response.headers.get("Content-Type") or "").lower():
+            return None
+        return parse_soil_payload(response.json(), require_complete=False)
+    except (requests.RequestException, ValueError, TypeError):
+        return None
 
 
 def _weather_data(kind, params):
@@ -188,15 +239,41 @@ def reverse_state(lat, lon):
     return address.get("state") or ""
 
 
-def live_facts(question, profile):
+def live_facts(question, profile, plot=None, context=None, history=None):
     text = (question or "").lower()
     chunks = []
     sources = []
     unavailable = []
-    state = (profile or {}).get("state") or ""
+    context = context or {}
+    topic = context.get("topic")
+    wants_market = bool(_MARKET_QUESTION.search(text))
+    wants_weather = bool(_WEATHER_QUESTION.search(text))
+    wants_soil = bool(_SOIL_QUESTION.search(text))
+    if not history and not (wants_market or wants_weather or wants_soil):
+        wants_market, wants_weather, wants_soil = (
+            topic == "market", topic == "weather", topic == "soil"
+        )
+    elif history and _SHORT_TIME_FOLLOW_UP.fullmatch(text.strip()):
+        for previous_question, _ in reversed(history):
+            previous = previous_question.lower()
+            if not _SHORT_TIME_FOLLOW_UP.fullmatch(previous):
+                wants_market = bool(_MARKET_QUESTION.search(previous))
+                wants_weather = bool(_WEATHER_QUESTION.search(previous))
+                break
+        if not (wants_market or wants_weather):
+            wants_weather = topic == "weather"
+            wants_market = topic == "market"
+    state = context.get("state") if topic == "market" else None
+    state = state or (profile or {}).get("state") or ""
     lat = (profile or {}).get("lat") or 0
     lon = (profile or {}).get("lon") or 0
-    if _MARKET_QUESTION.search(text):
+    if isinstance(plot, dict):
+        plot_lat = plot.get("lat") or 0
+        plot_lon = plot.get("lon") or 0
+        if plot_lat or plot_lon:
+            lat, lon = plot_lat, plot_lon
+    has_location = bool(lat or lon)
+    if wants_market:
         records = []
         if state:
             commodity = next(
@@ -207,10 +284,18 @@ def live_facts(question, profile):
                 ),
                 None,
             )
+            if not commodity and topic == "market":
+                commodity = context.get("crop")
+            if not commodity and isinstance(plot, dict):
+                plot_crop = str(plot.get("crop") or "").lower().strip()
+                if plot_crop in COMMODITY_ALIASES:
+                    commodity = plot_crop
             try:
-                rows = fetch_mandi_page(commodity=commodity, state=state, limit=8)[
-                    "records"
-                ]
+                rows = fetch_mandi_page(
+                    commodity=commodity, state=state,
+                    district=context.get("district") if topic == "market" else None,
+                    limit=8,
+                )["records"]
                 records = [
                     row
                     for row in rows
@@ -220,7 +305,7 @@ def live_facts(question, profile):
                 log_failure("agmarknet", error)
         if records:
             chunks.append(
-                f"Dated mandi observations for saved state {state}: {records[:8]}"
+                f"Dated mandi observations for {state}: {records[:8]}"
             )
             sources.extend(
                 {"source": "AGMARKNET via data.gov.in", "asOf": day}
@@ -228,11 +313,15 @@ def live_facts(question, profile):
             )
         else:
             unavailable.append("market_prices")
-    if _WEATHER_QUESTION.search(text):
+    if wants_weather:
         weather = None
-        if lat and lon:
-            if _DAILY_QUESTION.search(text):
+        if has_location:
+            if _DAILY_QUESTION.search(text) or _SHORT_TIME_FOLLOW_UP.fullmatch(text):
                 weather = fetch_daily_weather(lat, lon)
+            elif topic == "weather":
+                weather = fetch_daily_weather(lat, lon) or fetch_current_weather(
+                    lat, lon
+                )
             else:
                 weather = fetch_current_weather(lat, lon) or near_term_forecast(
                     lat, lon
@@ -242,4 +331,17 @@ def live_facts(question, profile):
             sources.append({"source": weather["source"], "asOf": weather["asOf"]})
         else:
             unavailable.append("weather")
+    if wants_soil:
+        soil = fetch_soil_summary(lat, lon) if has_location else None
+        if soil and any(value is not None for value in soil.values()):
+            chunks.append(
+                f"SoilGrids topsoil estimate for the question location: {soil}. "
+                "This is a map estimate and cannot establish field fertilizer rates."
+            )
+            sources.append({"source": "OpenEPI SoilGrids"})
+        else:
+            chunks.append(
+                "No plot soil estimate is available. Clearly state this, never "
+                "infer soil values or fertilizer rates, and suggest a soil test."
+            )
     return "\n".join(chunks), sources, unavailable

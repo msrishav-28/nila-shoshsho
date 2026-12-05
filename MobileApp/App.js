@@ -82,7 +82,9 @@ function RoutedScreen() {
       if (target === screen && !values) {
         return;
       }
-      if (target === 'Home' && !values) {
+      if (target === 'AskNila' && values?.question) {
+        navigation.push(target, values);
+      } else if (target === 'Home' && !values) {
         navigation.popToTop();
       } else if (
         primaryRoutes.includes(target) &&

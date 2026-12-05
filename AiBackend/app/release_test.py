@@ -87,6 +87,41 @@ def test_speech_never_silently_truncates_an_answer(client):
     assert client.post("/voice/tts", json={"text": "x" * 2401}).status_code == 400
 
 
+def test_speech_strips_markdown_and_rejects_symbol_only_text(client, monkeypatch):
+    audio = base64.b64encode(wave_bytes()).decode()
+    sent = []
+
+    def provider(request):
+        sent.append(json.loads(request.content))
+        return httpx.Response(200, json={"request_id": "fixture", "audios": [audio]})
+
+    with httpx.Client(transport=httpx.MockTransport(provider)) as transport:
+        monkeypatch.setattr(
+            speech,
+            "SarvamAI",
+            lambda **kw: SarvamAI(
+                api_subscription_key=kw["api_subscription_key"],
+                httpx_client=transport,
+            ),
+        )
+        monkeypatch.setenv("SARVAM_API_KEY", "fixture")
+        reply = client.post(
+            "/voice/tts",
+            json={
+                "text": "## Rice\n* **Tip:** Keep dry -> store safely.",
+                "lang": "en",
+            },
+        )
+    assert reply.status_code == 200
+    assert sent[0]["text"] == "Rice. Tip: Keep dry, store safely."
+    assert (
+        client.post(
+            "/voice/tts", json={"text": "--- *** ###", "lang": "en"}
+        ).status_code
+        == 400
+    )
+
+
 @pytest.mark.parametrize(
     "path,field",
     [
@@ -362,6 +397,98 @@ def test_microphone_transport(client, monkeypatch, mime, filename):
         },
     )
     assert response.json == {"transcript": "fixture transcript"}
+
+
+@pytest.mark.parametrize(
+    "language,provider_language",
+    [
+        ("auto", "unknown"),
+        ("en", "en-IN"),
+        ("hi", "hi-IN"),
+        ("bn", "bn-IN"),
+        ("kn", "kn-IN"),
+        ("ml", "ml-IN"),
+        ("mr", "mr-IN"),
+        ("ta", "ta-IN"),
+        ("te", "te-IN"),
+    ],
+)
+def test_mixed_voice_preserves_the_provider_transcript(
+    client, monkeypatch, language, provider_language
+):
+    monkeypatch.setenv("SARVAM_API_KEY", "fixture")
+
+    def recognize(url, *, data, **kwargs):
+        assert data["language_code"] == provider_language
+        assert data["mode"] == "codemix"
+        assert data["model"] == "saaras:v4"
+        return ProviderReply({"transcript": "मिट्टी की moisture जाँचें"})
+
+    monkeypatch.setattr(requests, "post", recognize)
+    reply = client.post(
+        "/voice/stt",
+        data={
+            "audio": (io.BytesIO(b"audio"), "speech.wav"),
+            "lang": language,
+            "mode": "codemix",
+        },
+    )
+    assert reply.status_code == 200
+    assert reply.json["transcript"] == "मिट्टी की moisture जाँचें"
+
+
+def test_chat_preserves_mixed_input_and_passes_tool_context(client, monkeypatch):
+    calls = []
+
+    def respond(prompt, language, prefer_gemini, *, mirror_language=False):
+        calls.append((prompt, language, mirror_language))
+        return (
+            "Seeds-ஐ உலர்ந்த இடத்தில் வையுங்கள்."
+            if mirror_language else "உலர்ந்த இடத்தில் வையுங்கள்."
+        ), "fixture"
+
+    monkeypatch.setattr("app.routes.chatbot.route_models", respond)
+    reply = client.post(
+        "/chatbot/ask",
+        json={
+            "question": "seed storage எப்படி?",
+            "lang": "ta-IN",
+            "context": {
+                "topic": "storage",
+                "crop": "Rice",
+                "private_document": "should not be included",
+            },
+        },
+    )
+    assert reply.status_code == 200
+    prompt, language, mirror = calls[0]
+    assert language == "Tamil"
+    assert mirror is False
+    assert "seed storage எப்படி?" in prompt and "Rice" in prompt
+    assert "should not be included" not in prompt
+    reply = client.post(
+        "/chatbot/ask",
+        json={"question": "seed storage எப்படி?", "lang": "en", "answer_style": "mirror"},
+    )
+    assert calls[-1][1:] == ("English", True)
+    assert reply.json["answer"] == "Seeds-ஐ உலர்ந்த இடத்தில் வையுங்கள்."
+    assert reply.json["voice_lang"] == "ta"
+
+
+def test_explicit_answer_language_controls_narration(client, monkeypatch):
+    monkeypatch.setattr(
+        "app.routes.chatbot.route_models",
+        lambda *_: ("रखें।", "fixture"),
+    )
+    reply = client.post(
+        "/chatbot/ask",
+        json={"question": "Care tips?", "lang": "mr", "answer_style": "selected"},
+    )
+    assert reply.status_code == 200
+    assert reply.json["voice_lang"] == "mr"
+    assert client.post(
+        "/chatbot/ask", json={"question": "Care tips?", "answer_style": ["mirror"]}
+    ).status_code == 400
 
 
 def test_news_has_attribution_and_real_publication_date(client, monkeypatch):

@@ -1,5 +1,7 @@
+import {useTranslation} from 'react-i18next';
 import React, {useRef, useState} from 'react';
 import {getLocation} from './device';
+import {askAbout} from './adviceQuestion';
 import {useAction} from './data';
 import {submissionKey} from './plots';
 import {
@@ -70,6 +72,7 @@ function plotInput({crop, area, date, lat, lon}) {
 }
 
 function PlotEditor({back, plot, legacy, plotState, offline}) {
+  const {t: translateCopy} = useTranslation();
   const [form, setForm] = useState(() => initial(plot, legacy));
   const [confirm, setConfirm] = useState(false);
   const attempt = useRef(null);
@@ -137,47 +140,77 @@ function PlotEditor({back, plot, legacy, plotState, offline}) {
   };
 
   return (
-    <Screen title={plot ? 'Edit plot' : 'Add a plot'} back={back}>
+    <Screen
+      title={
+        plot
+          ? translateCopy('refined.copy.editPlot', {defaultValue: 'Edit plot'})
+          : translateCopy('refined.copy.addAPlot', {defaultValue: 'Add a plot'})
+      }
+      back={back}>
       <Stack>
         <Field
-          label="Crop"
+          label={translateCopy('cropSuggestion.results.table.crop', {
+            defaultValue: 'Crop',
+          })}
           value={form.crop}
           onChangeText={change('crop')}
           maxLength={120}
         />
         <Field
-          label="Area in acres"
+          label={translateCopy('refined.copy.areaInAcres', {
+            defaultValue: 'Area in acres',
+          })}
           value={form.area}
           onChangeText={change('area')}
           keyboardType="decimal-pad"
         />
         <Field
-          label="Sowing date"
-          placeholder="YYYY-MM-DD"
+          label={translateCopy('refined.copy.sowingDate', {
+            defaultValue: 'Sowing date',
+          })}
+          placeholder={translateCopy('refined.copy.yyyyMmDd', {
+            defaultValue: 'YYYY-MM-DD',
+          })}
           value={form.date}
           onChangeText={change('date')}
           maxLength={10}
         />
         <Card>
           <Stack>
-            <Text variant="heading">Approximate plot center</Text>
+            <Text variant="heading">
+              {translateCopy('refined.copy.approximatePlotCenter', {
+                defaultValue: 'Approximate plot center',
+              })}
+            </Text>
             <Text>
-              These coordinates are saved to your account with this plot.
+              {translateCopy(
+                'refined.copy.theseCoordinatesAreSavedToYourAccountWith',
+                {
+                  defaultValue:
+                    'These coordinates are saved to your account with this plot.',
+                },
+              )}
             </Text>
             <Field
-              label="Latitude"
+              label={translateCopy('refined.copy.latitude', {
+                defaultValue: 'Latitude',
+              })}
               value={form.lat}
               onChangeText={change('lat')}
               keyboardType="numbers-and-punctuation"
             />
             <Field
-              label="Longitude"
+              label={translateCopy('refined.copy.longitude', {
+                defaultValue: 'Longitude',
+              })}
               value={form.lon}
               onChangeText={change('lon')}
               keyboardType="numbers-and-punctuation"
             />
             <Button
-              label="Use my current location"
+              label={translateCopy('refined.copy.useMyCurrentLocation', {
+                defaultValue: 'Use my current location',
+              })}
               variant="secondary"
               onPress={locate}
               disabled={location.pending || action.pending}
@@ -185,9 +218,17 @@ function PlotEditor({back, plot, legacy, plotState, offline}) {
             <Result error={location.error} pending={location.pending} />
           </Stack>
         </Card>
-        {offline ? <Notice title="Connect to save plot changes" /> : null}
+        {offline ? (
+          <Notice
+            title={translateCopy('refined.copy.connectToSavePlotChanges', {
+              defaultValue: 'Connect to save plot changes',
+            })}
+          />
+        ) : null}
         <Button
-          label="Save plot to account"
+          label={translateCopy('refined.copy.savePlotToAccount', {
+            defaultValue: 'Save plot to account',
+          })}
           onPress={save}
           disabled={offline || action.pending || location.pending || confirm}
         />
@@ -195,14 +236,22 @@ function PlotEditor({back, plot, legacy, plotState, offline}) {
           (confirm ? (
             <Card>
               <Stack>
-                <Text>Delete this plot from your account?</Text>
+                <Text>
+                  {translateCopy('refined.copy.deleteThisPlotFromYourAccount', {
+                    defaultValue: 'Delete this plot from your account?',
+                  })}
+                </Text>
                 <Button
-                  label="Confirm deletion"
+                  label={translateCopy('refined.copy.confirmDeletion', {
+                    defaultValue: 'Confirm deletion',
+                  })}
                   onPress={remove}
                   disabled={offline || action.pending}
                 />
                 <Button
-                  label="Keep plot"
+                  label={translateCopy('refined.copy.keepPlot', {
+                    defaultValue: 'Keep plot',
+                  })}
                   variant="secondary"
                   onPress={() => setConfirm(false)}
                   disabled={action.pending}
@@ -211,7 +260,9 @@ function PlotEditor({back, plot, legacy, plotState, offline}) {
             </Card>
           ) : (
             <Button
-              label="Delete plot"
+              label={translateCopy('refined.copy.deletePlot', {
+                defaultValue: 'Delete plot',
+              })}
               variant="ghost"
               onPress={() => setConfirm(true)}
               disabled={offline || action.pending}
@@ -233,11 +284,22 @@ export function FarmScreen({
   back,
   go,
 }) {
+  const {t: translateCopy} = useTranslation();
   if (user?.role !== 'Farmer') {
     return (
-      <Screen title="Your farm" back={back}>
-        <Notice title="Farmer account required">
-          Plot management is available for farmer accounts.
+      <Screen
+        title={translateCopy('refined.copy.yourFarm', {
+          defaultValue: 'Your farm',
+        })}
+        back={back}>
+        <Notice
+          title={translateCopy('refined.copy.farmerAccountRequired', {
+            defaultValue: 'Farmer account required',
+          })}>
+          {translateCopy(
+            'refined.copy.plotManagementIsAvailableForFarmerAccounts',
+            {defaultValue: 'Plot management is available for farmer accounts.'},
+          )}
         </Notice>
       </Screen>
     );
@@ -249,9 +311,18 @@ export function FarmScreen({
     const plot = id ? plots.find(item => item.plotId === id) : null;
     if (id && !plot) {
       return (
-        <Screen title="Edit plot" back={back}>
-          <Notice title="Plot unavailable">
-            Go back and refresh your plots.
+        <Screen
+          title={translateCopy('refined.copy.editPlot', {
+            defaultValue: 'Edit plot',
+          })}
+          back={back}>
+          <Notice
+            title={translateCopy('refined.copy.plotUnavailable', {
+              defaultValue: 'Plot unavailable',
+            })}>
+            {translateCopy('refined.copy.goBackAndRefreshYourPlots', {
+              defaultValue: 'Go back and refresh your plots.',
+            })}
           </Notice>
         </Screen>
       );
@@ -266,13 +337,26 @@ export function FarmScreen({
   }
 
   return (
-    <Screen title="Your farm" back={back}>
+    <Screen
+      title={translateCopy('refined.copy.yourFarm', {
+        defaultValue: 'Your farm',
+      })}
+      back={back}>
       <Stack>
-        <Text variant="heading">Saved plots</Text>
+        <Text variant="heading">
+          {translateCopy('refined.copy.savedPlots', {
+            defaultValue: 'Saved plots',
+          })}
+        </Text>
         <Result error={error} pending={pending} />
         {offline ? (
-          <Notice title="You are offline">
-            Connect to load and edit your account's plots.
+          <Notice
+            title={translateCopy('refined.copy.youAreOffline', {
+              defaultValue: 'You are offline',
+            })}>
+            {translateCopy('refined.copy.connectToLoadAndEditYourAccountS', {
+              defaultValue: "Connect to load and edit your account's plots.",
+            })}
           </Notice>
         ) : null}
         {plots.map(plot => (
@@ -280,37 +364,69 @@ export function FarmScreen({
             <Stack gap={8}>
               <Text variant="label">{plot.crop}</Text>
               <Text variant="small">
-                {plot.areaAcres} acres · Sown {plot.sowingDate}
+                {plot.areaAcres}
+                {' ' +
+                  translateCopy('refined.copy.acresSown', {
+                    defaultValue: 'acres · Sown',
+                  }) +
+                  ' '}
+                {plot.sowingDate}
               </Text>
               <Text variant="caption">{showPoint(plot)}</Text>
               {active?.plotId === plot.plotId ? (
-                <Text variant="small">Used in farm tools</Text>
+                <Text variant="small">
+                  {translateCopy('refined.copy.usedInFarmTools', {
+                    defaultValue: 'Used in farm tools',
+                  })}
+                </Text>
               ) : (
                 <Button
-                  label="Use in farm tools"
+                  label={translateCopy('refined.copy.useInFarmTools', {
+                    defaultValue: 'Use in farm tools',
+                  })}
                   variant="secondary"
                   onPress={() => plotState.select(plot.plotId)}
                 />
               )}
               <Button
-                label="Edit plot"
+                label={translateCopy('refined.copy.editPlot', {
+                  defaultValue: 'Edit plot',
+                })}
                 variant="ghost"
                 onPress={() => go('FarmSetup', {plotId: plot.plotId})}
+              />
+              <Button
+                label={translateCopy('refined.market.askNila', {
+                  defaultValue: 'Ask Nila about this',
+                })}
+                icon="message-circle"
+                variant="ghost"
+                onPress={() =>
+                  askAbout(go, translateCopy, 'crop', {}, plot.plotId)
+                }
               />
             </Stack>
           </Card>
         ))}
         {!offline && !pending && !error && !plots.length ? (
-          <Notice title="No plots saved to your account yet" />
+          <Notice
+            title={translateCopy('refined.copy.noPlotsSavedToYourAccountYet', {
+              defaultValue: 'No plots saved to your account yet',
+            })}
+          />
         ) : null}
         <Button
-          label="Add a plot"
+          label={translateCopy('refined.copy.addAPlot', {
+            defaultValue: 'Add a plot',
+          })}
           icon="plus"
           onPress={() => go('FarmSetup')}
           disabled={offline || plots.length >= 100}
         />
         <Button
-          label="Refresh plots"
+          label={translateCopy('refined.copy.refreshPlots', {
+            defaultValue: 'Refresh plots',
+          })}
           variant="secondary"
           onPress={() => plotState.refresh()}
           disabled={offline || pending}
@@ -319,22 +435,35 @@ export function FarmScreen({
           <Card>
             <Row
               title={legacyFarm.name || legacyFarm.crop}
-              description="Farm details saved on this device"
+              description={translateCopy(
+                'refined.copy.farmDetailsSavedOnThisDevice',
+                {defaultValue: 'Farm details saved on this device'},
+              )}
             />
             <Button
-              label="Use these details for a new plot"
+              label={translateCopy('refined.copy.useTheseDetailsForANewPlot', {
+                defaultValue: 'Use these details for a new plot',
+              })}
               variant="secondary"
               onPress={() => go('FarmSetup', {useLegacy: true})}
               disabled={offline || plots.length >= 100}
             />
           </Card>
         ) : null}
-        <Notice title="Satellite monitoring is unavailable">
-          Plot details come from you. You can check a crop photo for a separate
-          assessment.
+        <Notice
+          title={translateCopy(
+            'refined.copy.satelliteMonitoringIsUnavailable',
+            {defaultValue: 'Satellite monitoring is unavailable'},
+          )}>
+          {translateCopy('refined.copy.plotDetailsComeFromYouYouCanCheck', {
+            defaultValue:
+              'Plot details come from you. You can check a crop photo for a separate assessment.',
+          })}
         </Notice>
         <Button
-          label="Check a crop photo"
+          label={translateCopy('refined.copy.checkACropPhoto', {
+            defaultValue: 'Check a crop photo',
+          })}
           variant="secondary"
           onPress={() => go('CropCare')}
         />

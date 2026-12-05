@@ -4,7 +4,7 @@ Nila Shoshsho helps farmers manage plots, check weather and market information, 
 
 ## Try the web beta
 
-Open the [Nila Shoshsho web beta](https://nila-shoshsho-pwa.vercel.app/) and select **Create account** or **Log in**. To try the voice flow after signing in, open **Ask Nila**, speak a crop question, review the transcript, and play the answer. The public account forms and signed-out protections have been checked. Account creation and saving a plot passed in isolated staging. A fresh Android release opened on the emulator. Full signed-in mobile checks and iPhone signing are pending.
+Open the [Nila Shoshsho web beta](https://nila-shoshsho-pwa.vercel.app/) and select **Create account** or **Log in**. To try the voice flow after signing in, open **Ask Nila**, speak a crop question, review the transcript, and play the answer. See the [release record](backend/RELEASE.md) for the checks performed on the hosted beta and on the multilingual feature branch.
 
 ## Round 2 submission
 

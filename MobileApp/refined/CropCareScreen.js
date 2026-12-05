@@ -2,6 +2,7 @@ import React, {useEffect, useRef, useState} from 'react';
 import {Image, Linking, StyleSheet} from 'react-native';
 import {useTranslation} from 'react-i18next';
 import {adviceLang, adviceLangName} from '../utils/lang';
+import {askAbout} from './adviceQuestion';
 import {theme} from '../theme.config';
 import {appendFile, choosePhoto} from './device';
 import {message, request, useAction} from './data';
@@ -10,6 +11,7 @@ import {
   Card,
   Columns,
   Illustration,
+  MarkdownText,
   Notice,
   Result,
   Row,
@@ -95,13 +97,27 @@ export function CropCareScreen({go, back}) {
   const photoActions = (retry = false) => (
     <Stack>
       <Button
-        label={retry ? 'Take another photo' : 'Take a photo'}
+        label={
+          retry
+            ? t('refined.cropCare.takeAnotherPhoto', {
+                defaultValue: 'Take another photo',
+              })
+            : t('refined.cropCare.takePhoto', {defaultValue: 'Take a photo'})
+        }
         icon="camera"
         disabled={picking}
         onPress={() => selectPhoto(true)}
       />
       <Button
-        label={retry ? 'Choose another photo' : 'Choose a photo'}
+        label={
+          retry
+            ? t('refined.cropCare.chooseAnotherPhoto', {
+                defaultValue: 'Choose another photo',
+              })
+            : t('refined.cropCare.choosePhoto', {
+                defaultValue: 'Choose a photo',
+              })
+        }
         icon="image"
         variant="secondary"
         disabled={picking}
@@ -115,28 +131,48 @@ export function CropCareScreen({go, back}) {
       <Screen
         title={t('navigation.cropCare', {defaultValue: 'Crop Care'})}
         back={clearPhoto}>
-        <Notice title="We cannot identify this reliably" tone="info">
-          This photo did not give a clear enough result. No diagnosis has been
-          made.
+        <Notice
+          title={t('refined.copy.weCannotIdentifyThisReliably', {
+            defaultValue: 'We cannot identify this reliably',
+          })}
+          tone="info">
+          {t('refined.copy.thisPhotoDidNotGiveAClearEnough', {
+            defaultValue:
+              'This photo did not give a clear enough result. No diagnosis has been made.',
+          })}
         </Notice>
         <Columns>
           <Stack>
-            <Text variant="heading">Try a clearer photo</Text>
+            <Text variant="heading">
+              {t('refined.copy.tryAClearerPhoto', {
+                defaultValue: 'Try a clearer photo',
+              })}
+            </Text>
             <Text tone="muted">
-              Photograph the affected leaf in daylight. Keep it in focus and
-              fill the frame.
+              {t('refined.copy.photographTheAffectedLeafInDaylightKeepIt', {
+                defaultValue:
+                  'Photograph the affected leaf in daylight. Keep it in focus and fill the frame.',
+              })}
             </Text>
             {photoActions(true)}
             {error ? (
-              <Notice title="Could not open a photo" tone="error">
+              <Notice
+                title={t('refined.copy.couldNotOpenAPhoto', {
+                  defaultValue: 'Could not open a photo',
+                })}
+                tone="error">
                 {error}
               </Notice>
             ) : null}
           </Stack>
           <Card>
-            <Text variant="section">Get local help</Text>
+            <Text variant="section">
+              {t('refined.copy.getLocalHelp', {defaultValue: 'Get local help'})}
+            </Text>
             <Row
-              title="Ask your local agricultural extension centre"
+              title={t('refined.copy.askYourLocalAgriculturalExtensionCentre', {
+                defaultValue: 'Ask your local agricultural extension centre',
+              })}
               icon="help-circle"
               onPress={() =>
                 Linking.openURL('https://kvk.icar.gov.in/').catch(() =>
@@ -144,7 +180,11 @@ export function CropCareScreen({go, back}) {
                 )
               }
             />
-            <Text tone="muted">Keep the original photo to show an expert.</Text>
+            <Text tone="muted">
+              {t('refined.copy.keepTheOriginalPhotoToShowAnExpert', {
+                defaultValue: 'Keep the original photo to show an expert.',
+              })}
+            </Text>
           </Card>
         </Columns>
       </Screen>
@@ -161,7 +201,11 @@ export function CropCareScreen({go, back}) {
       {photo ? (
         <Columns>
           <Stack>
-            <Text variant="title">Review your photo</Text>
+            <Text variant="title">
+              {t('refined.cropCare.reviewPhoto', {
+                defaultValue: 'Review your photo',
+              })}
+            </Text>
             <Image
               accessibilityLabel="Selected crop photo"
               source={{uri: photo.uri}}
@@ -169,20 +213,34 @@ export function CropCareScreen({go, back}) {
               style={styles.photo}
             />
             <Button
-              label={action.pending ? 'Checking photo…' : 'Check this photo'}
+              label={
+                action.pending
+                  ? t('refined.cropCare.checkingPhoto', {
+                      defaultValue: 'Checking photo…',
+                    })
+                  : t('refined.cropCare.checkPhoto', {
+                      defaultValue: 'Check this photo',
+                    })
+              }
               icon="search"
               disabled={action.pending || picking}
               onPress={checkPhoto}
             />
             <Button
-              label="Choose another photo"
+              label={t('refined.cropCare.chooseAnotherPhoto', {
+                defaultValue: 'Choose another photo',
+              })}
               icon="image"
               disabled={action.pending || picking}
               variant="secondary"
               onPress={() => selectPhoto(false)}
             />
             {error ? (
-              <Notice title="Could not open a photo" tone="error">
+              <Notice
+                title={t('refined.copy.couldNotOpenAPhoto', {
+                  defaultValue: 'Could not open a photo',
+                })}
+                tone="error">
                 {error}
               </Notice>
             ) : null}
@@ -191,32 +249,65 @@ export function CropCareScreen({go, back}) {
             <Result pending={action.pending} error={action.error} />
             {result ? (
               <Card>
-                <Text variant="heading">Crop photo check</Text>
+                <Text variant="heading">
+                  {t('refined.cropCare.resultTitle', {
+                    defaultValue: 'Crop photo check',
+                  })}
+                </Text>
                 {result.plant ? (
-                  <Row title="Plant" description={result.plant} />
+                  <Row
+                    title={t('refined.cropCare.plant', {defaultValue: 'Plant'})}
+                    description={result.plant}
+                  />
                 ) : null}
                 {result.disease ? (
-                  <Row title="Possible issue" description={result.disease} />
+                  <Row
+                    title={t('refined.cropCare.possibleIssue', {
+                      defaultValue: 'Possible issue',
+                    })}
+                    description={result.disease}
+                  />
                 ) : null}
                 {result.leaf_health ? (
                   <Row
-                    title="Leaf condition"
+                    title={t('refined.cropCare.leafCondition', {
+                      defaultValue: 'Leaf condition',
+                    })}
                     description={result.leaf_health}
                   />
                 ) : null}
                 {result.treatment_procedure ? (
-                  <Text>{result.treatment_procedure}</Text>
+                  <MarkdownText>{result.treatment_procedure}</MarkdownText>
                 ) : null}
                 {result.source ? (
                   <Text variant="caption" tone="muted">
-                    Source: {result.source}
+                    {t('refined.copy.source', {defaultValue: 'Source:'}) + ' '}
+                    {result.source}
                   </Text>
                 ) : null}
+                <Button
+                  label={t('refined.cropCare.askNila', {
+                    defaultValue: 'Ask Nila about this',
+                  })}
+                  icon="message-circle"
+                  variant="secondary"
+                  onPress={() =>
+                    askAbout(go, t, 'crop', {
+                      crop: result.plant,
+                      observation: result.disease,
+                    })
+                  }
+                />
               </Card>
             ) : (
-              <Notice title="Before you send">
-                Choose a clear picture of the affected leaf. Send it only when
-                you are ready to run the check.
+              <Notice
+                title={t('refined.copy.beforeYouSend', {
+                  defaultValue: 'Before you send',
+                })}>
+                {t('refined.copy.chooseAClearPictureOfTheAffectedLeaf', {
+                  defaultValue:
+                    'Choose a clear picture of the affected leaf. Send it only when you are ready to run the check.',
+                })}
               </Notice>
             )}
           </Stack>
@@ -224,26 +315,49 @@ export function CropCareScreen({go, back}) {
       ) : (
         <Columns>
           <Stack>
-            <Text variant="title">A closer look at your crop</Text>
+            <Text variant="title">
+              {t('refined.cropCare.closerLook', {
+                defaultValue: 'A closer look at your crop',
+              })}
+            </Text>
             <Illustration name="crop" style={styles.art} />
             <Text tone="muted">
-              Start with a clear photo of the affected leaf. Keep it in focus
-              and use daylight.
+              {t('refined.cropCare.closerLookHint', {
+                defaultValue:
+                  'Start with a clear photo of the affected leaf. Keep it in focus and use daylight.',
+              })}
             </Text>
             {photoActions()}
             {error ? (
-              <Notice title="Could not open a photo" tone="error">
+              <Notice
+                title={t('refined.copy.couldNotOpenAPhoto', {
+                  defaultValue: 'Could not open a photo',
+                })}
+                tone="error">
                 {error}
               </Notice>
             ) : null}
           </Stack>
           <Stack>
-            <Notice title="What happens next" tone="default">
-              Review your photo, then see what can be identified and the next
-              steps. Uncertain results will say so.
+            <Notice
+              title={t('refined.copy.whatHappensNext', {
+                defaultValue: 'What happens next',
+              })}
+              tone="default">
+              {t('refined.copy.reviewYourPhotoThenSeeWhatCanBe', {
+                defaultValue:
+                  'Review your photo, then see what can be identified and the next steps. Uncertain results will say so.',
+              })}
             </Notice>
-            <Notice title="Previous crop checks" tone="default">
-              Your saved checks will appear here when crop history is available.
+            <Notice
+              title={t('refined.copy.previousCropChecks', {
+                defaultValue: 'Previous crop checks',
+              })}
+              tone="default">
+              {t('refined.copy.yourSavedChecksWillAppearHereWhenCrop', {
+                defaultValue:
+                  'Your saved checks will appear here when crop history is available.',
+              })}
             </Notice>
           </Stack>
         </Columns>

@@ -71,3 +71,22 @@ def test_gemini_can_be_primary_without_removing_openai_credentials(monkeypatch):
     monkeypatch.setattr(llm, "ask_openai", unexpected_openai)
     monkeypatch.setattr(llm, "ask_gemini", lambda *args: ("Fixture advice", "gemini"))
     assert llm.route_models("Explain crop rotation", "English")[1] == "gemini"
+
+
+def test_mirror_uses_current_question_and_does_not_translate_shared_terms(monkeypatch):
+    monkeypatch.setenv("ADVICE_PRIMARY_PROVIDER", "gemini")
+    monkeypatch.setenv("GEMINI_API_KEY", "fixture")
+    monkeypatch.setenv("GEMINI_MODEL", "fixture-model")
+
+    def gemini(question, language_instruction):
+        assert question == "Seed storage कैसे करें?"
+        assert "natural mix of languages used in the current question" in language_instruction
+        assert "entirely in English, reply entirely in English" in language_instruction
+        assert "native script" in language_instruction
+        assert "unclear, use English" in language_instruction
+        return "Seeds सूखी जगह रखें।", "gemini"
+
+    monkeypatch.setattr(llm, "ask_gemini", gemini)
+    assert llm.route_models(
+        "Seed storage कैसे करें?", "English", mirror_language=True
+    )[1] == "gemini"

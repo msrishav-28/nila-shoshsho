@@ -49,20 +49,20 @@
     "pincode_placeholder": "ಪಿನ್‌ಕೋಡ್",
     "facebook_placeholder": "ಫೇಸ್‌ಬುಕ್ URL",
     "instagram_placeholder": "ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್ URL",
-    "gov_id_name_placeholder": "Government ID Name (e.g., Aadhaar)",
-    "gov_id_value_placeholder": "Government ID Value",
-    "change_picture_text": "Change Picture",
-    "edit_profile_pic_error": "Image Picker Error",
-    "image_picker_error_msg": "Something went wrong while selecting the image.",
+    "gov_id_name_placeholder": "सरकारी ಐಡಿ ಹೆಸರು (ಉದಾ., ಆಧಾರ್)",
+    "gov_id_value_placeholder": "सरकारी ಐಡಿ ಮೌಲ್ಯ",
+    "change_picture_text": "ಚಿತ್ರ ಬದಲಾಯಿಸಿ",
+    "edit_profile_pic_error": "ಚಿತ್ರ ಆಯ್ಕೆ ಮಾಡುವಲ್ಲಿ ದೋಷ",
+    "image_picker_error_msg": "ಚಿತ್ರವನ್ನು ಆಯ್ಕೆ ಮಾಡುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.",
     "profile_pic_updated": "ಪ್ರೊಫೈಲ್ ಚಿತ್ರ ಅಪ್‌ಡೇಟ್ ಆಗಿದೆ.",
-    "update_failed": "Update Failed",
-    "update_profile_button": "Update Profile",
-    "loading_text": "Updating...",
-    "profile_updated_success_msg": "Profile updated successfully",
-    "profile_updated_error_msg": "An error occurred during profile update",
+    "update_failed": "ಅಪ್‌ಡೇಟ್ ವಿಫಲವಾಗಿದೆ",
+    "update_profile_button": "ಪ್ರೊಫೈಲ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ",
+    "loading_text": "ಅಪ್‌ಡೇಟ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+    "profile_updated_success_msg": "ಪ್ರೊಫೈಲ್ ಯಶಸ್ವಿಯಾಗಿ ಅಪ್‌ಡೇಟ್ ಆಗಿದೆ",
+    "profile_updated_error_msg": "ಪ್ರೊಫೈಲ್ ಅಪ್‌ಡೇಟ್ ಮಾಡುವಾಗ ದೋಷ ಸಂಭವಿಸಿದೆ",
     "language_added_msg": "ಭಾಷೆಯನ್ನು ಪ್ರೊಫೈಲ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ.",
     "language_remove_msg": "ಭಾಷೆಯನ್ನು ತೆಗೆದುಹಾಕಿ",
-    "add": "Add",
+    "add": "ಸೇರಿಸಿ",
     "twitter_placeholder": "ಟ್ವಿಟ್ಟರ್ URL",
     "linkedIn_placeholder": "ಲಿಂಕ್ಡ್‌ಇನ್ URL",
     "save_btn": "ಉಳಿಸಿ",
@@ -84,93 +84,93 @@
   },
   "HomePage": {
     "greetings": {
-      "morning": "Good Morning",
-      "afternoon": "Good Afternoon",
-      "evening": "Good Evening",
-      "night": "Good Night"
+      "morning": "ಶುಭೋದಯ",
+      "afternoon": "ಶುಭ ಮಧ್ಯಾಹ್ನ",
+      "evening": "ಶುಭ ಸಂಜೆ",
+      "night": "ಶುಭ ರಾತ್ರಿ"
     },
     "searchBar": {
-      "placeholder": "Check out you Harvest Stock 🌾",
+      "placeholder": "ನಿಮ್ಮ ಬೆಳೆ ದಾಸ್ತಾನು ಪರಿಶೀಲಿಸಿ 🌾",
       "caption": "ಈ ಅಪ್‌ನ ಸಾಧನಕ್ಕೆ ಕರೆದೊಯ್ಯುತ್ತದೆ. ಇದು ವೆಬ್ ಹುಡುಕಾಟವಲ್ಲ."
     },
     "weather": {
-      "fetching": "Fetching weather...",
-      "location": "Location",
-      "windSpeed": "km/h",
+      "fetching": "ಹವಾಮಾನ ಪಡೆಯಲಾಗುತ್ತಿದೆ...",
+      "location": "ಸ್ಥಳ",
+      "windSpeed": "ಕಿ.ಮೀ/ಗಂ",
       "openMeteo": "Open-Meteo",
       "imdChip": "IMD",
       "forecast": {
-        "title": "Weather Forecast"
+        "title": "ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ"
       },
       "codes": {
-        "0": "Clear",
-        "1": "Mainly Clear",
-        "2": "Partly Cloudy",
-        "3": "Overcast",
-        "45": "Fog",
-        "48": "Depositing Rime Fog",
-        "51": "Drizzle: Light",
-        "53": "Drizzle: Moderate",
-        "55": "Drizzle: Dense",
-        "56": "Freezing Drizzle: Light",
-        "57": "Freezing Drizzle: Dense",
-        "61": "Rain: Slight",
-        "63": "Rain: Moderate",
-        "65": "Rain: Heavy",
-        "66": "Freezing Rain: Light",
-        "67": "Freezing Rain: Heavy",
-        "71": "Snow fall: Slight",
-        "73": "Snow fall: Moderate",
-        "75": "Snow fall: Heavy",
-        "77": "Snow grains",
-        "80": "Rain showers: Slight",
-        "81": "Rain showers: Moderate",
-        "82": "Rain showers: Violent",
-        "85": "Snow showers: Slight",
-        "86": "Snow showers: Heavy",
-        "95": "Thunderstorm: Slight/Moderate",
-        "96": "Thunderstorm: Hail",
-        "99": "Thunderstorm: Heavy Hail"
+        "0": "ನಿರ್ಮಲ",
+        "1": "ಹೆಚ್ಚಾಗಿ ನಿರ್ಮಲ",
+        "2": "ಭಾಗಶಃ ಮೋಡ ಕವಿದಿದೆ",
+        "3": "ಮೋಡ ಕವಿದ ವಾತಾವರಣ",
+        "45": "ಮೊಂಜು",
+        "48": "ಹಿಮ ಮಂಜು",
+        "51": "ಗುรುಳು ಮಳೆ: ಲಘು",
+        "53": "ಗುรುಳು ಮಳೆ: ಮಧ್ಯಮ",
+        "55": "ಗುรುಳು ಮಳೆ: ದಟ್ಟ",
+        "56": "ಹಿಮಯುಕ್ತ ಗುรುಳು ಮಳೆ: ಲಘು",
+        "57": "ಹಿಮಯುಕ್ತ ಗುรುಳು ಮಳೆ: ದಟ್ಟ",
+        "61": "ಮಳೆ: ಸಾಧಾರಣ",
+        "63": "ಮಳೆ: ಮಧ್ಯಮ",
+        "65": "ಮಳೆ: ಭಾರೀ",
+        "66": "ಹಿಮ ಮಳೆ: ಲಘು",
+        "67": "ಹಿಮ ಮಳೆ: ಭಾರೀ",
+        "71": "ಹಿಮಪಾತ: ಸಾಧಾರಣ",
+        "73": "ಹಿಮಪಾತ: ಮಧ್ಯಮ",
+        "75": "ಹಿಮಪಾತ: ಭಾರೀ",
+        "77": "ಹಿಮದ ಹದರುಗಳು",
+        "80": "ಮಳೆ ಹನಿಗಳು: ಸಾಧಾರಣ",
+        "81": "ಮಳೆ ಹನಿಗಳು: ಮಧ್ಯಮ",
+        "82": "ಮಳೆ ಹನಿಗಳು: ತೀವ್ರ",
+        "85": "ಹಿಮದ ಹದರುಗಳು: ಸಾಧಾರಣ",
+        "86": "ಹಿಮದ ಹದರುಗಳು: ಭಾರೀ",
+        "95": "ಗುಡುಗು ಸಹಿತ ಮಳೆ: ಸಾಧಾರಣ/ಮಧ್ಯಮ",
+        "96": "ಗುಡುಗು ಸಹಿತ ಮಳೆ: ಹೆಂಗಸಿನ ಕಲ್ಲು",
+        "99": "ಗುಡುಗು ಸಹಿತ ಮಳೆ: ಭಾರೀ ಹೆಂಗಸಿನ ಕಲ್ಲು"
       }
     },
     "sections": {
-      "farmServices": "Farm Services",
-      "govSchemes": "Government Schemes",
-      "learnMore": "Learn More"
+      "farmServices": "ಕೃಷಿ ಸೇವೆಗಳು",
+      "govSchemes": "सरकारी ಯೋಜನೆಗಳು",
+      "learnMore": "더 ಹೆಚ್ಚು ತಿಳಿಯಿರಿ"
     },
     "features": {
-      "cropCare": "Crop Care",
-      "postHarvest": "Post Harvest",
-      "market": "Market",
-      "schemes": "Schemes",
-      "fertilize": "Fertilize",
-      "news": "News",
-      "sprinkler": "Manage Water",
-      "cropSuggestion": "Crop calendar"
+      "cropCare": "ಬೆಳೆ ರಕ್ಷಣೆ",
+      "postHarvest": "ಕೊಯ್ಲು ನಂತರದ",
+      "market": "ಮಾರುಕಟ್ಟೆ",
+      "schemes": "ಯೋಜನೆಗಳು",
+      "fertilize": "ಗೊಬ್ಬರ",
+      "news": "ಸುದ್ದಿ",
+      "sprinkler": "ನೀರು ನಿರ್ವಹಣೆ",
+      "cropSuggestion": "ಬೆಳೆ ಕ್ಯಾಲೆಂಡರ್"
     },
     "suggestion": {
-      "title": "Want suggestions on which crops to grow?",
-      "btn": "Suggest"
+      "title": "ಯಾವ ಬೆಳೆಗಳನ್ನು ಬೆಳೆಯಬೇಕೆಂದು ಸಲಹೆ ಬೇಕೇ?",
+      "btn": "ಸಲಹೆ ನೀಡಿ"
     },
     "chatbot": {
-      "needHelp": "Ask Nila about weather, schemes, crops, or prices.",
-      "chatButton": "Ask Nila"
+      "needHelp": "ಹವಾಮಾನ, ಯೋಜನೆಗಳು, ಬೆಳೆಗಳು ಅಥವಾ ಬೆಲೆಗಳ ಬಗ್ಗೆ ನೀಲಾವನ್ನು ಕೇಳಿ.",
+      "chatButton": "ನೀಲಾವನ್ನು ಕೇಳಿ"
     },
     "branding": {
-      "nilaName": "Nila",
-      "shoshshoName": "Shoshsho",
-      "tagline": "Crafted with ❤️ in Bengaluru, India"
+      "nilaName": "ನೀಲಾ",
+      "shoshshoName": "ಶೋಷೋ",
+      "tagline": "ಭಾರತದ ಬೆಂಗಳೂರಿನಲ್ಲಿ ❤️ ನೊಂದಿಗೆ ನಿರ್ಮಿಸಲಾಗಿದೆ"
     },
     "loading": {
-      "userInfo": "Loading user information..."
+      "userInfo": "ಬಳಕೆದಾರರ ಮಾಹಿತಿಯನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ..."
     },
     "errors": {
-      "weatherPermission": "Permission to access location was denied",
-      "weatherFetch": "Could not fetch weather data.",
-      "locationError": "Location error: ",
-      "weatherLocationFetch": "Could not fetch weather/location.",
-      "addVillage": "Add your village in Update Profile.",
-      "openProfile": "Open Update Profile"
+      "weatherPermission": "ಸ್ಥಳವನ್ನು ಪ್ರವೇಶಿಸಲು ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ",
+      "weatherFetch": "ಹವಾಮಾನ ಡೇಟಾವನ್ನು ಪಡೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+      "locationError": "ಸ್ಥಳ ದೋಷ: ",
+      "weatherLocationFetch": "ಹವಾಮಾನ/ಸ್ಥಳವನ್ನು ಪಡೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+      "addVillage": "ಪ್ರೊಫೈಲ್ ಅಪ್‌ಡೇಟ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಗ್ರಾಮವನ್ನು ಸೇರಿಸಿ.",
+      "openProfile": "ಪ್ರೊಫೈಲ್ ಅಪ್‌ಡೇಟ್ ತೆರೆಯಿರಿ"
     },
     "forecast": {
       "rain": "ಮಳೆ",
@@ -178,181 +178,181 @@
     }
   },
   "chatbot": {
-    "headerTitle": "Ask Nila",
-    "initialMessage": "Ask about weather, schemes, crops, or mandi prices.",
-    "loadingMessage": "Hold on, we're taking you there...",
+    "headerTitle": "ನೀಲಾವನ್ನು ಕೇಳಿ",
+    "initialMessage": "ಹವಾಮಾನ, ಯೋಜನೆಗಳು, ಬೆಳೆಗಳು ಅಥವಾ ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳ ಬಗ್ಗೆ ಕೇಳಿ.",
+    "loadingMessage": "ಕಾಮಿರండి, ನಾವು ನಿಮ್ಮನ್ನು ಅಲ್ಲಿಗೆ ಕರೆದೊಯ್ಯುತ್ತಿದ್ದೇವೆ...",
     "prompts": {
       "schemes": "ಯಾವ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು ಸಣ್ಣ ರೈತರಿಗೆ ಸಹಾಯ?",
       "cropCare": "ರೋಗಗ್ರಸ್ತ ಎಲೆಯನ್ನು ಹೇಗೆ ನೋಡುವುದು?",
       "market": "ಮಂಡಿ ಬೆಲೆ ಹೇಗೆ ಓದುವುದು?"
     },
     "options": {
-      "governmentSchemes": "Check Government Schemes",
-      "cropCare": "Crop Care & Disease Detection",
-      "accessMarket": "Access Market",
-      "settings": "Go to Settings",
-      "viewProfile": "View My Profile",
-      "updateProfile": "Update My Profile"
+      "governmentSchemes": "सरकारी ಯೋಜನೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+      "cropCare": "ಬೆಳೆ ರಕ್ಷಣೆ ಮತ್ತು ರೋಗ ಪತ್ತೆ",
+      "accessMarket": "ಮಾರುಕಟ್ಟೆಯನ್ನು ಪ್ರವೇಶಿಸಿ",
+      "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಹೋಗಿ",
+      "viewProfile": "ನನ್ನ ಪ್ರೊಫೈಲ್ ವೀಕ್ಷಿಸಿ",
+      "updateProfile": "ನನ್ನ ಪ್ರೊಫೈಲ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ"
     }
   },
   "profile": {
-    "title": "Profile",
-    "description": "Your profile details are displayed below.",
+    "title": "ಪ್ರೊಫೈಲ್",
+    "description": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ವಿವರಗಳು ಕೆಳಗೆ ತೋರಿಸಲಾಗಿದೆ.",
     "fields": {
-      "username": "Username",
-      "role": "Role",
-      "gender": "Gender",
-      "bio": "Bio",
-      "address": "Address",
-      "city": "City",
-      "state": "State",
-      "country": "Country",
-      "pincode": "Pincode",
-      "facebookUrl": "Facebook URL",
-      "instagramUrl": "Instagram URL",
-      "governmentIdName": "Government ID Name",
-      "governmentIdValue": "Government ID Value",
-      "email": "Email",
-      "phoneNumber": "Phone Number",
-      "verificationStatus": "Verification Status",
-      "languagesSpoken": "Languages Spoken",
-      "createdAt": "Created At",
-      "updatedAt": "Updated At"
+      "username": "ಬಳಕೆದಾರ ಹೆಸರು",
+      "role": "ಪಾತ್ರ",
+      "gender": "ಲಿಂಗ",
+      "bio": "ಜೀವನ ಪರಿಚಯ",
+      "address": "ವಿಳಾಸ",
+      "city": "ನಗರ",
+      "state": "ರಾಜ್ಯ",
+      "country": "ದೇಶ",
+      "pincode": "ಪಿನ್‌ಕೋಡ್",
+      "facebookUrl": "ಫೇಸ್‌ಬುಕ್ URL",
+      "instagramUrl": "ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್ URL",
+      "governmentIdName": "सरकारी ಐಡಿ ಹೆಸರು",
+      "governmentIdValue": "सरकारी ಐಡಿ ಮೌಲ್ಯ",
+      "email": "ಇಮೇಲ್",
+      "phoneNumber": "ಫೋನ್ ಸಂಖ್ಯೆ",
+      "verificationStatus": "ಪರಿಶೀಲನೆ ಸ್ಥಿತಿ",
+      "languagesSpoken": "ಮಾತನಾಡುವ ಭಾಷೆಗಳು",
+      "createdAt": "ರಚಿಸಲಾಗಿದೆ",
+      "updatedAt": "ಅಪ್‌ಡೇಟ್ ಮಾಡಲಾಗಿದೆ"
     },
     "status": {
-      "verified": "Verified",
-      "notVerified": "Not Verified",
+      "verified": "ಪರಿಶೀಲಿಸಲಾಗಿದೆ",
+      "notVerified": "ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ",
       "notAvailable": "N/A"
     }
   },
   "postHarvest": {
-    "title": "Post Harvest",
-    "description": "Enter crop details to get post-harvest instructions for your region.",
+    "title": "ಕೊಯ್ಲು ನಂತರದ",
+    "description": "ನಿಮ್ಮ ಪ್ರದೇಶಕ್ಕೆ ಕೊಯ್ಲು ನಂತರದ ಸೂಚನೆಗಳನ್ನು ಪಡೆಯಲು ಬೆಳೆ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ.",
     "fields": {
-      "crop": "Crop (e.g., Wheat)",
-      "harvestDate": "Harvest Date (YYYY-MM-DD)",
-      "region": "Region (e.g., Maharashtra)",
-      "dob": "Date of Birth (YYYY-MM-DD)"
+      "crop": "ಬೆಳೆ (ಉದಾ., ಗೋಧಿ)",
+      "harvestDate": "ಕೊಯ್ಲು ದಿನಾಂಕ (YYYY-MM-DD)",
+      "region": "ಪ್ರದೇಶ (ಉದಾ., ಮಹಾರಾಷ್ಟ್ರ)",
+      "dob": "ಹುಟ್ಟಿದ ದಿನಾಂಕ (YYYY-MM-DD)"
     },
     "buttons": {
-      "getInstructions": "Get Instructions",
-      "loading": "Loading..."
+      "getInstructions": "ಸೂಚನೆಗಳನ್ನು ಪಡೆಯಿರಿ",
+      "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ..."
     },
     "results": {
-      "success": "Success",
-      "successMessage": "Instructions retrieved successfully",
-      "error": "Error",
-      "noInstructions": "No instructions received",
-      "errorOccurred": "An error occurred"
+      "success": "ಶಸ್ವಿಯಾಗಿದೆ",
+      "successMessage": "ಸೂಚನೆಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಪಡೆಯಲಾಗಿದೆ",
+      "error": "ದೋಷ",
+      "noInstructions": "ಯಾವುದೇ ಸೂಚನೆಗಳು ಬಂದಿಲ್ಲ",
+      "errorOccurred": "ದೋಷ ಸಂಭವಿಸಿದೆ"
     },
     "sections": {
-      "postHarvestPlan": "Post-Harvest Plan",
-      "weatherForecast": "Weather Forecast"
+      "postHarvestPlan": "ಕೊಯ್ಲು ನಂತರದ ಯೋಜನೆ",
+      "weatherForecast": "ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ"
     },
     "weather": {
       "temperature": "°C",
       "humidity": "%",
-      "precipitation": "mm",
-      "windSpeed": "km/h"
+      "precipitation": "ಮಿಮೀ",
+      "windSpeed": "ಕಿ.ಮೀ/ಗಂ"
     },
-    "disclaimer": "Weather plus advice, not a sensor."
+    "disclaimer": "ಹವಾಮಾನ ಮತ್ತು ಸಲಹೆ, ಸಂವೇದಕವಲ್ಲ."
   },
   "schemes": {
-    "header": "Schemes",
-    "botGreeting": "Hello! Ask me about government schemes for farmers.",
-    "inputPlaceholder": "Ask about a scheme...",
-    "send": "Send",
+    "header": "ಯೋಜನೆಗಳು",
+    "botGreeting": "ನಮಸ್ಕಾರ! ರೈತರಿಗಾಗಿ ಸರ್ಕಾರದ ಯೋಜನೆಗಳ ಬಗ್ಗೆ ನನ್ನನ್ನು ಕೇಳಿ.",
+    "inputPlaceholder": "ಯೋಜನೆಯ ಬಗ್ಗೆ ಕೇಳಿ...",
+    "send": "ಕಳುಹಿಸಿ",
     "error": {
-      "network": "Network error. Please try again.",
-      "noData": "Sorry, I could not find any information."
+      "network": "ನೆಟ್‌ವರ್ಕ್ ದೋಷ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+      "noData": "ಕ್ಷಮಿಸಿ, ಯಾವುದೇ ಮಾಹಿತಿ ಸಿಗಲಿಲ್ಲ."
     },
-    "openMyscheme": "Open myScheme.gov.in",
-    "sourceLabel": "Source",
-    "noSchemes": "No matching schemes. You can search on myScheme."
+    "openMyscheme": "myScheme.gov.in ತೆರೆಯಿರಿ",
+    "sourceLabel": "ಮೂಲ",
+    "noSchemes": "ಯಾವುದೇ ಹೊಂದಾಣಿಕೆಯ ಯೋಜನೆಗಳಿಲ್ಲ. ನೀವು myScheme ನಲ್ಲಿ ಹುಡುಕಬಹುದು."
   },
   "cropCare": {
-    "header": "Crop Care",
-    "uploadImage": "Upload Image",
-    "changeImage": "Change Image",
-    "takePhoto": "Take Photo",
-    "analyzing": "Analyzing plant image...",
-    "unknownPlant": "Unknown Plant",
-    "noDisease": "No Disease Detected",
+    "header": "ಬೆಳೆ ರಕ್ಷಣೆ",
+    "uploadImage": "ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+    "changeImage": "ಚಿತ್ರವನ್ನು ಬದಲಾಯಿಸಿ",
+    "takePhoto": "ಫೋಟೋ ತೆಗೆیಿರಿ",
+    "analyzing": "ಸಸ್ಯದ ಚಿತ್ರವನ್ನು ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ...",
+    "unknownPlant": "ಗೊತ್ತಿಲ್ಲದ ಸಸ್ಯ",
+    "noDisease": "ಯಾವುದೇ ರೋಗ ಪತ್ತೆಯಾಗಿಲ್ಲ",
     "treatment": {
-      "required": "Treatment Required",
-      "type": "Disease Type: {{type}}",
-      "procedure": "Treatment Procedure"
+      "required": "ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿದೆ",
+      "type": "ರೋಗದ ವಿಧ: {{type}}",
+      "procedure": "ಚಿಕಿತ್ಸಾ ವಿಧಾನ"
     },
     "health": {
-      "plantHealth": "Plant Health:",
-      "leafHealth": "Leaf Health:",
+      "plantHealth": "ಸಸ್ಯದ ಆರೋಗ್ಯ:",
+      "leafHealth": "ಎಲೆಯ ಆರೋಗ್ಯ:",
       "statuses": {
-        "healthy": "Healthy",
-        "mildlyAffected": "Mildly Affected",
-        "severelyAffected": "Severely Affected",
-        "dead": "Dead"
+        "healthy": "ಆರೋಗ್ಯಕರ",
+        "mildlyAffected": "ಸ್ವಲ್ಪ ಬಾಧಿತವಾಗಿದೆ",
+        "severelyAffected": "ತೀವ್ರವಾಗಿ ಬಾಧಿತವಾಗಿದೆ",
+        "dead": "ಒಣಗಿಹೋಗಿದೆ"
       }
     },
-    "symptoms": "Symptoms",
+    "symptoms": "ಲಕ್ಷಣಗಳು",
     "errors": {
-      "imagePicker": "Image picker error: {{message}}",
-      "failedImagePicker": "Failed to open image picker",
-      "camera": "Camera error: {{message}}",
-      "failedCamera": "Failed to open camera",
-      "invalidResponse": "Invalid response from server",
-      "serverError": "Server error: {{status}}. {{message}}",
-      "noResponse": "No response from server. Please check your connection.",
-      "requestError": "Request error: {{message}}"
+      "imagePicker": "ಚಿತ್ರ ಆಯ್ಕೆಮಾಡುವಲ್ಲಿ ದೋಷ: {{message}}",
+      "failedImagePicker": "ಚಿತ್ರ ಆಯ್ಕೆ ಮಾಡುವ ಸಾಧನವನ್ನು ತೆರೆಯಲು ವಿಫಲವಾಗಿದೆ",
+      "camera": "ಕ್ಯಾಮೆರಾ ದೋಷ: {{message}}",
+      "failedCamera": "ಕ್ಯಾಮೆರಾ ತೆರೆಯಲು ವಿಫಲವಾಗಿದೆ",
+      "invalidResponse": "ಸರ್ವರ್‌ನಿಂದ ಅಮಾನ್ಯ ಪ್ರತಿಕ್ರಿಯೆ",
+      "serverError": "ಸರ್ವರ್ ದೋಷ: {{status}}. {{message}}",
+      "noResponse": "ಸರ್ವರ್‌ನಿಂದ ಯಾವುದೇ ಪ್ರತಿಕ್ರಿಯೆ ಇಲ್ಲ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "requestError": "ವಿನಂತಿ ದೋಷ: {{message}}"
     }
   },
   "news": {
-    "header": "Agriculture News",
-    "search": "Search news...",
-    "category": "Category",
-    "selectCategory": "Select category",
-    "state": "State",
-    "selectState": "Select state",
-    "searchState": "Search state",
-    "retry": "Try Again",
-    "noResults": "No news found",
+    "header": "ಕೃಷಿ ಸುದ್ದಿ",
+    "search": "ಸುದ್ದಿ ಹುಡುಕಿ...",
+    "category": "ವರ್ಗ",
+    "selectCategory": "ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "state": "ರಾಜ್ಯ",
+    "selectState": "ರಾಜ್ಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "searchState": "ರಾಜ್ಯವನ್ನು ಹುಡುಕಿ",
+    "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+    "noResults": "ಯಾವುದೇ ಸುದ್ದಿ ಸಿಗಲಿಲ್ಲ",
     "errors": {
-      "fetchError": "Failed to load news",
-      "noResults": "No news matching your criteria"
+      "fetchError": "ಸುದ್ದಿಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ವಿಫಲವಾಗಿದೆ",
+      "noResults": "ನಿಮ್ಮ ಮಾನದಂಡಕ್ಕೆ ಹೊಂದಿಕೆಯಾಗುವ ಯಾವುದೇ ಸುದ್ದಿ ಇಲ್ಲ"
     },
     "categories": {
-      "all": "All Categories",
-      "crops": "Crops",
-      "weather": "Weather",
-      "market": "Market",
-      "technology": "Technology",
-      "government": "Government"
+      "all": "ಎಲ್ಲಾ ವರ್ಗಗಳು",
+      "crops": "ಬೆಳೆಗಳು",
+      "weather": "ಹವಾಮಾನ",
+      "market": "ಮಾರುಕಟ್ಟೆ",
+      "technology": "ತಂತ್ರಜ್ಞಾನ",
+      "government": "ಸರ್ಕಾರ"
     },
     "states": {
-      "all": "All States",
-      "andhraPradesh": "Andhra Pradesh",
-      "punjab": "Punjab",
-      "haryana": "Haryana",
-      "maharashtra": "Maharashtra",
-      "karnataka": "Karnataka",
-      "madhyaPradesh": "Madhya Pradesh",
-      "gujarat": "Gujarat",
-      "rajasthan": "Rajasthan",
-      "uttarPradesh": "Uttar Pradesh",
-      "tamilNadu": "Tamil Nadu",
-      "westBengal": "West Bengal",
-      "bihar": "Bihar",
-      "telangana": "Telangana"
+      "all": "ಎಲ್ಲಾ ರಾಜ್ಯಗಳು",
+      "andhraPradesh": "ಆಂಧ್ರ ಪ್ರದೇಶ",
+      "punjab": "ಪಂಜಾಬ್",
+      "haryana": "ಹರಿಯಾಣ",
+      "maharashtra": "ಮಹಾರಾಷ್ಟ್ರ",
+      "karnataka": "ಕರ್ನಾಟಕ",
+      "madhyaPradesh": "ಮಧ್ಯಪ್ರದೇಶ",
+      "gujarat": "ಗುಜರಾತ್",
+      "rajasthan": "ರಾಜಸ್ಥಾನ",
+      "uttarPradesh": "ಉತ್ತರ ಪ್ರದೇಶ",
+      "tamilNadu": "ತಮಿಳುನಾಡು",
+      "westBengal": "ಪಶ್ಚಿಮ ಬಂಗಾಳ",
+      "bihar": "ಬಿಹಾರ",
+      "telangana": "ತೆಲಂಗಾಣ"
     }
   },
   "navigation": {
-    "home": "Home",
+    "home": "ಮುಖಪುಟ",
     "scheme": "Scheme",
-    "cropCare": "Crop Care",
-    "market": "Market",
-    "news": "News"
+    "cropCare": "ಬೆಳೆ ರಕ್ಷಣೆ",
+    "market": "ಮಾರುಕಟ್ಟೆ",
+    "news": "ಸುದ್ದಿ"
   },
   "offlineBanner": {
-    "text": "You're offline"
+    "text": "ನೀವು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ"
   },
   "notifications": {
     "header": "सूचनाएँ",
@@ -362,260 +362,260 @@
     "emptyBody": "गाँव प्रोफ़ाइल पर होने के बाद मौसम चेतावनियाँ यहाँ आएंगी।"
   },
   "fertilizer": {
-    "header": "Fertilizer Recommendation",
-    "description": "Enter crop and soil details to get tailored fertilizer recommendations.",
+    "header": "ರೊಬ್ಬರ ಶಿಫಾರಸು",
+    "description": "ಸೂಕ್ತ ರೊಬ್ಬರ ಶಿಫಾರಸುಗಳನ್ನು ಪಡೆಯಲು ಬೆಳೆ ಮತ್ತು ಮಣ್ಣಿನ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ.",
     "inputs": {
-      "cropName": "Crop Name (e.g., Jwari)",
-      "soilPh": "Soil pH (e.g., 6.5)",
-      "soilNitrogen": "Soil Nitrogen (%)",
-      "carbon": "Carbon (%)",
-      "carbonStock": "Carbon Stock (Mg/ha)",
-      "soilClay": "Soil Clay (%)"
+      "cropName": "ಬೆಳೆಯ ಹೆಸರು (ಉದಾ., ಜೋಳ)",
+      "soilPh": "ಮಣ್ಣಿನ pH (ಉದಾ., 6.5)",
+      "soilNitrogen": "ಮಣ್ಣಿನ ಸಾರಜನಕ (%)",
+      "carbon": "ಇಂಗಾಲ (%)",
+      "carbonStock": "ಇಂಗಾಲದ ದಾಸ್ತಾನು (Mg/ha)",
+      "soilClay": "ಮಣ್ಣಿನ ಜೇಡಿಮಣ್ಣು (%)"
     },
     "button": {
-      "getRecommendations": "Get Recommendations",
-      "loading": "Loading..."
+      "getRecommendations": "ಶಿಫಾರಸುಗಳನ್ನು ಪಡೆಯಿರಿ",
+      "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ..."
     },
     "results": {
-      "fertilizerRecommendations": "Fertilizer Recommendations",
-      "weatherConditions": "Weather Conditions",
-      "currentWeather": "Current Weather",
-      "summaryTable": "Summary Table"
+      "fertilizerRecommendations": "ರೊಬ್ಬರ ಶಿಫಾರಸುಗಳು",
+      "weatherConditions": "ಹವಾಮಾನ ಪರಿಸ್ಥಿತಿಗಳು",
+      "currentWeather": "ಪ್ರಸ್ತುತ ಹವಾಮಾನ",
+      "summaryTable": "ಸಾರಾಂಶ ಕೋಷ್ಟಕ"
     },
     "errors": {
-      "fillAllFields": "Please fill all fields",
-      "invalidInput": "Invalid Input",
-      "mustBeValidNumber": "must be a valid positive number",
-      "noRecommendations": "No fertilizer recommendations available",
-      "anErrorOccurred": "An error occurred"
+      "fillAllFields": "ದಯವಿಟ್ಟು ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ",
+      "invalidInput": "ಅಮಾನ್ಯ ಇನ್‌ಪುಟ್",
+      "mustBeValidNumber": "ಮಾನ್ಯವಾದ ಧನಾತ್ಮಕ ಸಂಖ್ಯೆಯಾಗಿರಬೇಕು",
+      "noRecommendations": "ಯಾವುದೇ ರೊಬ್ಬರ ಶಿಫಾರಸುಗಳು ಲಭ್ಯವಿಲ್ಲ",
+      "anErrorOccurred": "ದೋಷ ಸಂಭವಿಸಿದೆ"
     },
     "success": {
-      "recommendationsGenerated": "Fertilizer recommendations generated successfully"
+      "recommendationsGenerated": "ರೊಬ್ಬರ ಶಿಫಾರಸುಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ರಚಿಸಲಾಗಿದೆ"
     },
     "sections": {
-      "soilAnalysis": "Soil Analysis Interpretation",
-      "recommendedFertilizer": "Recommended Fertilizer Types & Ratios",
-      "applicationRates": "Application Rates & Units",
-      "timingMethod": "Timing & Method",
+      "soilAnalysis": "ಮಣ್ಣಿನ ವಿಶ್ಲೇಷಣೆಯ ವಿವರಣೆ",
+      "recommendedFertilizer": "ಶಿಫಾರಸು ಮಾಡಲಾದ ರೊಬ್ಬರ ವಿಧಗಳು ಮತ್ತು ಅನುಪಾತಗಳು",
+      "applicationRates": "ಬಳಕೆಯ ಪ್ರಮಾಣಗಳು ಮತ್ತು ಘಟಕಗಳು",
+      "timingMethod": "ಸಮಯ ಮತ್ತು ವಿಧಾನ",
       "localContext": "Local Context & Cost Considerations",
-      "environmentalSafety": "Environmental & Safety Precautions",
-      "additionalAmendments": "Additional Soil Amendments",
-      "expectedOutcomes": "Expected Outcomes"
+      "environmentalSafety": "ಪರಿಸರ ಮತ್ತು ಸುರಕ್ಷತಾ ಮುನ್ನೆಚ್ಚರಿಕೆಗಳು",
+      "additionalAmendments": "ಹೆಚ್ಚುವರಿ ಮಣ್ಣಿನ ತಿದ್ದುಪಡಿಗಳು",
+      "expectedOutcomes": "ನಿರೀಕ್ಷಿತ ಫಲಿತಾಂಶಗಳು"
     },
-    "soilSource": "Soil source",
-    "soilCardHelp": "Optional. Copy numbers from your Soil Health Card.",
-    "soilCardLink": "Open soilhealth.dac.gov.in"
+    "soilSource": "ಮಣ್ಣಿನ ಮೂಲ",
+    "soilCardHelp": "ಐಚ್ಛಿಕ. ನಿಮ್ಮ ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್‌ನಿಂದ ಸಂಖ್ಯೆಗಳನ್ನು ನಕಲಿಸಿ.",
+    "soilCardLink": "soilhealth.dac.gov.in ತೆರೆಯಿರಿ"
   },
   "cropSuggestion": {
-    "header": "Crop Suggestion",
+    "header": "ಬೆಳೆ ಸಲಹೆ",
     "description": "Enter your location and land size to get personalized crop recommendations for the current season.",
     "calendarDescription": "Enter a crop name to generate a detailed crop calendar plan.",
     "inputs": {
-      "city": "City",
-      "state": "State",
-      "landAcres": "Land Size (Acres)",
-      "cropName": "Crop Name"
+      "city": "ನಗರ",
+      "state": "ರಾಜ್ಯ",
+      "landAcres": "ಜಮೀನಿನ ಗಾತ್ರ (ಎಕರೆ)",
+      "cropName": "ಬೆಳೆಯ ಹೆಸರು"
     },
     "button": {
-      "getRecommendations": "Get Crop Recommendations",
-      "generateCalendar": "Generate Crop Calendar",
-      "loading": "Loading..."
+      "getRecommendations": "ಬೆಳೆ ಶಿಫಾರಸುಗಳನ್ನು ಪಡೆಯಿರಿ",
+      "generateCalendar": "ಬೆಳೆ ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು ರಚಿಸಿ",
+      "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ..."
     },
     "errors": {
-      "invalidInput": "Invalid Input",
-      "fillAllFields": "Please fill all fields.",
-      "landAcresInvalid": "Land acres must be a valid positive number.",
-      "noRecommendations": "No crop recommendations available.",
-      "noCalendarData": "No calendar data available for the selected crop.",
-      "enterCropName": "Please enter a crop name.",
-      "anErrorOccurred": "An error occurred. Please try again."
+      "invalidInput": "ಅಮಾನ್ಯ ಇನ್‌ಪುಟ್",
+      "fillAllFields": "ದಯವಿಟ್ಟು ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ.",
+      "landAcresInvalid": "ಜಮೀನಿನ ಎಕರೆಗಳು ಮಾನ್ಯವಾದ ಧನಾತ್ಮಕ ಸಂಖ್ಯೆಯಾಗಿರಬೇಕು.",
+      "noRecommendations": "ಯಾವುದೇ ಬೆಳೆ ಶಿಫಾರಸುಗಳು ಲಭ್ಯವಿಲ್ಲ.",
+      "noCalendarData": "ಆರಿಸಿದ ಬೆಳೆಗೆ ಯಾವುದೇ ಕ್ಯಾಲೆಂಡರ್ ಡೇಟಾ ಲಭ್ಯವಿಲ್ಲ.",
+      "enterCropName": "ದಯವಿಟ್ಟು ಬೆಳೆಯ ಹೆಸರನ್ನು ನಮೂದಿಸಿ.",
+      "anErrorOccurred": "ದೋಷ ಸಂಭವಿಸಿದೆ. ದಯವಿಟ್ಟು ಪುನಃ ಪ್ರಯತ್ನಿಸಿ."
     },
     "success": {
-      "recommendationsGenerated": "Fertilizer recommendations generated successfully",
-      "calendarGenerated": "Crop calendar generated successfully"
+      "recommendationsGenerated": "ರೊಬ್ಬರ ಶಿಫಾರಸುಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ರಚಿಸಲಾಗಿದೆ",
+      "calendarGenerated": "ಬೆಳೆ ಕ್ಯಾಲೆಂಡರ್ ಯಶಸ್ವಿಯಾಗಿ ಸಿದ್ಧಪಡಿಸಲಾಗಿದೆ"
     },
     "results": {
-      "cropRecommendations": "Crop Recommendations",
-      "reason": "Reason for Recommendations",
-      "recommendations": "Recommended Crops",
-      "regionSeason": "Region and Season",
-      "region": "Region",
-      "season": "Season",
-      "weatherConditions": "Weather Conditions",
-      "weatherPlaceholder": "Weather Information",
-      "noWeatherData": "Weather data not available.",
-      "calendarFor": "Crop Calendar for {{crop}}",
-      "duration": "Duration",
-      "weeks": "Weeks",
-      "weatherSummary": "Weather Summary",
-      "week": "Week",
+      "cropRecommendations": "ಬೆಳೆ ಶಿಫಾರಸುಗಳು",
+      "reason": "ಶಿಫಾರಸುಗಳಿಗೆ ಕಾರಣ",
+      "recommendations": "ಶಿಫಾರಸು ಮಾಡಿದ ಬೆಳೆಗಳು",
+      "regionSeason": "ಪ್ರದೇಶ ಮತ್ತು ಋತು",
+      "region": "ಪ್ರದೇಶ",
+      "season": "ಋತು",
+      "weatherConditions": "ಹವಾಮಾನ ಪರಿಸ್ಥಿತಿಗಳು",
+      "weatherPlaceholder": "ಹವಾಮಾನ ಮಾಹಿತಿ",
+      "noWeatherData": "ಹವಾಮಾನ ಮಾಹಿತಿ ಲಭ್ಯವಿಲ್ಲ.",
+      "calendarFor": "{{crop}} ಗಾಗಿ ಬೆಳೆ ಕ್ಯಾಲೆಂಡರ್",
+      "duration": "ಅವಧಿ",
+      "weeks": "ವಾರಗಳು",
+      "weatherSummary": "ಹವಾಮಾನ ಸಾರಾಂಶ",
+      "week": "ವಾರ",
       "table": {
-        "crop": "Crop",
-        "totalYield": "Total Yield",
-        "yieldPerAcre": "Yield per Acre",
-        "risk": "Risk",
-        "action": "Action"
+        "crop": "ಬೆಳೆ",
+        "totalYield": "ಒಟ್ಟು ಇಳುವರಿ",
+        "yieldPerAcre": "ಎಕರೆಗೆ ಇಳುವರಿ",
+        "risk": "ಅಪಾಯ",
+        "action": "ಕ್ರಮ"
       },
-      "seasonWindows": "Season windows",
-      "nationalTypical": "National typical, local KVK may differ",
-      "landSize": "Land size",
-      "acres": "acres",
-      "sowMonths": "Sow",
-      "harvestMonths": "Harvest"
+      "seasonWindows": "ಋತುವಿನ ಅವಧಿ",
+      "nationalTypical": "ರಾಷ್ಟ್ರೀಯ ಸಾಮಾನ್ಯ, ಸ್ಥಳೀಯ ಕೆವಿಕೆ (KVK) ಭಿನ್ನವಾಗಿರಬಹುದು",
+      "landSize": "ಜಮೀನಿನ ಗಾತ್ರ",
+      "acres": "ಎಕರೆ",
+      "sowMonths": "ಬಿತ್ತನೆ",
+      "harvestMonths": "ಕೊಯ್ಲು"
     },
     "tabs": {
-      "suggest": "Suggest Crops",
-      "calendar": "Crop Calendar"
+      "suggest": "ಬೆಳೆಗಳನ್ನು ಸೂಚಿಸಿ",
+      "calendar": "ಬೆಳೆ ಕ್ಯಾಲೆಂಡರ್"
     }
   },
   "documents": {
-    "header": "Documents",
+    "header": "ದಾಖಲೆಗಳು",
     "tabs": {
-      "myDocs": "MyDocs",
-      "translate": "Translate"
+      "myDocs": "ನನ್ನ ದಾಖಲೆಗಳು",
+      "translate": "ಅನುವಾದಿಸು"
     },
     "upload": {
-      "description": "Upload your documents here.",
-      "noFileSelected": "No file selected",
-      "uploadButton": "Upload",
-      "loading": "Loading.."
+      "description": "ನಿಮ್ಮ ದಾಖಲೆಗಳನ್ನು ಇಲ್ಲಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.",
+      "noFileSelected": "ಯಾವುದೇ ಫೈಲ್ ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ",
+      "uploadButton": "ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+      "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ.."
     },
     "previousDocs": {
-      "title": "'s Previous Documents"
+      "title": "ರ ಹಿಂದಿನ ದಾಖಲೆಗಳು"
     },
     "translate": {
-      "title": "Translate Document",
-      "description": "Choose a document to translate.",
-      "button": "Translate",
-      "translating": "Translating..",
-      "noFileSelected": "No file selected",
-      "translatedDocument": "Translated Document"
+      "title": "ದಾಖಲೆಯನ್ನು ಅನುವಾದಿಸಿ",
+      "description": "ಅನುವಾದಿಸಲು ದಾಖಲೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+      "button": "ಅನುವಾದಿಸು",
+      "translating": "ಅನುವಾದಿಸಲಾಗುತ್ತಿದೆ..",
+      "noFileSelected": "ಯಾವುದೇ ಫೈಲ್ ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ",
+      "translatedDocument": "ಅನುವಾದಿಸಿದ ದಾಖಲೆ"
     },
     "alerts": {
       "invalidFile": {
-        "title": "Invalid File",
-        "message": "Only PDF files are allowed."
+        "title": "ಅಮಾನ್ಯ ಫೈಲ್",
+        "message": "ಪಿಡಿಎಫ್ (PDF) ಫೈಲ್‌ಗಳನ್ನು ಮಾತ್ರ ಅನುಮತಿಸಲಾಗಿದೆ."
       },
       "docNotSelected": {
-        "title": "Document not selected",
-        "message": "Please select a document first"
+        "title": "ದಾಖಲೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ",
+        "message": "ದಯವಿಟ್ಟು ಮೊದಲು ದಾಖಲೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ"
       },
       "uploadSuccess": {
-        "title": "Document uploaded",
-        "message": "Document has been uploaded successfully"
+        "title": "ದಾಖಲೆ ಅಪ್‌ಲೋಡ್ ಆಗಿದೆ",
+        "message": "ದಾಖಲೆಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗಿದೆ"
       },
       "uploadFailed": {
-        "title": "Document uploading failed",
-        "message": "Failed to upload document"
+        "title": "ದಾಖಲೆ ಅಪ್‌ಲೋಡ್ ವಿಫಲವಾಗಿದೆ",
+        "message": "ದಾಖಲೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ವಿಫಲವಾಗಿದೆ"
       },
       "viewFailed": {
-        "title": "View Failed",
-        "message": "Unable to open document"
+        "title": "ನೋಡುವುದು ವಿಫಲವಾಗಿದೆ",
+        "message": "ದಾಖಲೆಯನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ"
       },
       "fileFormatFailed": {
-        "title": "File format failed",
-        "message": "Only PDF document is allowed"
+        "title": "ಫೈಲ್ ಸ್ವರೂಪ ವಿಫಲವಾಗಿದೆ",
+        "message": "ಪಿಡಿಎಫ್ (PDF) ದಾಖಲೆಯನ್ನು ಮಾತ್ರ ಅನುಮತಿಸಲಾಗಿದೆ"
       },
       "translateNotSelected": {
-        "title": "Document not selected",
-        "message": "Please select a document to translate"
+        "title": "ದಾಖಲೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ",
+        "message": "ಅನುವಾದಿಸಲು ದಯವಿಟ್ಟು ದಾಖಲೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ"
       },
       "translateSuccess": {
-        "title": "Translation Successful",
-        "message": "Document has been translated"
+        "title": "ಅನುವಾದ ಯಶಸ್ವಿಯಾಗಿದೆ",
+        "message": "ದಾಖಲೆಯನ್ನು ಅನುವಾದಿಸಲಾಗಿದೆ"
       },
       "translateFailed": {
-        "title": "Translation Failed",
-        "message": "Unable to translate document"
+        "title": "ಅನುವಾದ ವಿಫಲವಾಗಿದೆ",
+        "message": "ದಾಖಲೆಯನ್ನು ಅನುವಾದಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ"
       }
     }
   },
-  "voice": "Tap here to listen to the information.",
+  "voice": "ಮಾಹಿತಿಯನ್ನು ಆಲಿಸಲು ಇಲ್ಲಿ ಟ್ಯಾಪ್ ಮಾಡಿ.",
   "waterManagement": {
-    "title": "Water Management",
-    "description": "Plan your irrigation schedule based on crop type, field size, and irrigation method for efficient water use.",
+    "title": "ನೀರಿನ ನಿರ್ವಹಣೆ",
+    "description": "ನೀರಿನ ಸಮರ್ಥ ಬಳಕೆಗಾಗಿ ಬೆಳೆಯ ಪ್ರಕಾರ, ಜಮೀನಿನ ಗಾತ್ರ ಮತ್ತು ನೀರಾವರಿ ವಿಧಾನದ ಆಧಾರದ ಮೇಲೆ ನಿಮ್ಮ ನೀರಾವರಿ ವೇಳಾಪಟ್ಟಿಯನ್ನು ಯೋಜಿಸಿ.",
     "fields": {
-      "crop": "Crop Name",
-      "fieldSize": "Field Size (Acres)",
-      "irrigationMethod": "Select Irrigation Method"
+      "crop": "ಬೆಳೆಯ ಹೆಸರು",
+      "fieldSize": "ಜಮೀನಿನ ಗಾತ್ರ (ಎಕರೆ)",
+      "irrigationMethod": "ನೀರಾವರಿ ವಿಧಾನವನ್ನು ಆಯ್ಕೆಮಾಡಿ"
     },
     "buttons": {
-      "loading": "Loading...",
-      "getPlan": "Get Irrigation Plan"
+      "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+      "getPlan": "ನೀರಾವರಿ ಯೋಜನೆಯನ್ನು ಪಡೆಯಿರಿ"
     },
     "results": {
-      "error": "Error",
-      "noInstructions": "Please fill all fields to get the irrigation plan.",
-      "success": "Success",
-      "successMessage": "Irrigation plan generated successfully.",
-      "errorOccurred": "An error occurred while fetching the plan.",
-      "totalWater": "Total Water"
+      "error": "ದೋಷ",
+      "noInstructions": "ನೀರಾವರಿ ಯೋಜನೆಯನ್ನು ಪಡೆಯಲು ದಯವಿಟ್ಟು ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ.",
+      "success": "ಶಸ್ವಿಯಾಗಿದೆ",
+      "successMessage": "ನೀರಾವರಿ ಯೋಜನೆಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಸಿದ್ಧಪಡಿಸಲಾಗಿದೆ.",
+      "errorOccurred": "ಯೋಜನೆಯನ್ನು ಪಡೆಯುವಾಗ ದೋಷ ಸಂಭವಿಸಿದೆ.",
+      "totalWater": "ಒಟ್ಟು ನೀರು"
     },
     "sections": {
-      "irrigationSchedule": "Irrigation Schedule",
-      "waterSavingTips": "Water-Saving Tips"
+      "irrigationSchedule": "ನೀರಾವರಿ ವೇಳಾಪಟ್ಟಿ",
+      "waterSavingTips": "ನೀರು ಉಳಿತಾಯದ ಸಲಹೆಗಳು"
     },
-    "disclaimer": "Weather plus advice, not a sensor."
+    "disclaimer": "ಹವಾಮಾನ ಮತ್ತು ಸಲಹೆ, ಸಂವೇದಕವಲ್ಲ."
   },
   "marketPrices": {
-    "title": "Market Prices",
-    "description": "View the latest market prices for agricultural commodities across India.",
+    "title": "ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳು",
+    "description": "ಭಾರತದಾದ್ಯಂತ ಕೃಷಿ ಸರಕುಗಳ ಇತ್ತೀಚಿನ ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳನ್ನು ವೀಕ್ಷಿಸಿ.",
     "filters": {
-      "allStates": "All States",
-      "allDistricts": "All Districts",
-      "allCommodities": "All Commodities",
-      "state": "State",
-      "district": "District",
-      "commodity": "Commodity",
-      "selectState": "Select state",
-      "selectDistrict": "Select district",
-      "selectCommodity": "Select commodity",
-      "search": "Search..."
+      "allStates": "ಎಲ್ಲಾ ರಾಜ್ಯಗಳು",
+      "allDistricts": "ಎಲ್ಲಾ ಜಿಲ್ಲೆಗಳು",
+      "allCommodities": "ಎಲ್ಲಾ ಸರಕುಗಳು",
+      "state": "ರಾಜ್ಯ",
+      "district": "ಜಿಲ್ಲೆ",
+      "commodity": "ಸರಕು",
+      "selectState": "ರಾಜ್ಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      "selectDistrict": "ಜಿಲ್ಲೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      "selectCommodity": "ಸರಕನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      "search": "ಹುಡುಕಿ..."
     },
     "fields": {
-      "commodity": "Commodity",
-      "lastUpdated": "Last Updated",
-      "currentPrice": "Current Price",
-      "minPrice": "Min Price",
-      "modalPrice": "Modal Price",
-      "maxPrice": "Max Price",
-      "priceTrend": "Price Trend",
-      "aiAnalysis": "AI Market Analysis",
-      "tips": "Tips",
-      "liveComment": "Comment on these live rows only"
+      "commodity": "ಸರಕು",
+      "lastUpdated": "ಕೊನೆಯದಾಗಿ ನವೀಕರಿಸಲಾಗಿದೆ",
+      "currentPrice": "ಪ್ರಸ್ತುತ ಬೆಲೆ",
+      "minPrice": "ಕನಿಷ್ಠ ಬೆಲೆ",
+      "modalPrice": "ಮಾದರಿ ಬೆಲೆ",
+      "maxPrice": "ಗರಿಷ್ಠ ಬೆಲೆ",
+      "priceTrend": "ಬೆಲೆ ಪ್ರವೃತ್ತಿ",
+      "aiAnalysis": "ಎಐ (AI) ಮಾರುಕಟ್ಟೆ ವಿಶ್ಲೇಷಣೆ",
+      "tips": "ಸಲಹೆಗಳು",
+      "liveComment": "ಈ ಲೈವ್ ಸಾಲುಗಳ ಬಗ್ಗೆ ಮಾತ್ರ ಕಾಮೆಂಟ್ ಮಾಡಿ"
     },
     "status": {
       "notAvailable": "N/A",
-      "noData": "No data available",
-      "updatedOn": "Updated on",
-      "commodity": "Commodity",
-      "loading": "Loading market data...",
-      "aiLoading": "Generating AI analysis...",
-      "noChartData": "No price trend data available"
+      "noData": "ಯಾವುದೇ ಮಾಹಿತಿ ಲಭ್ಯವಿಲ್ಲ",
+      "updatedOn": "ನವೀಕರಿಸಿದ ದಿನಾಂಕ",
+      "commodity": "ಸರಕು",
+      "loading": "ಮಾರುಕಟ್ಟೆ ಮಾಹಿತಿಯನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+      "aiLoading": "ಎಐ (AI) ವಿಶ್ಲೇಷಣೆಯನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ...",
+      "noChartData": "ಬೆಲೆ ಪ್ರವೃತ್ತಿಯ ಮಾಹಿತಿ ಲಭ್ಯವಿಲ್ಲ"
     },
     "errors": {
-      "title": "Error",
-      "message": "Failed to fetch market data. Please try again later.",
-      "fetchFailed": "Failed to fetch data",
-      "noData": "No data available for the selected filters.",
-      "tryChangingFilters": "Try changing your filter options.",
-      "aiNotAvailable": "AI analysis not available at this moment.",
-      "aiFailed": "Unable to generate AI analysis"
+      "title": "ದೋಷ",
+      "message": "ಮಾರುಕಟ್ಟೆ ಮಾಹಿತಿಯನ್ನು ಪಡೆಯಲು ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.",
+      "fetchFailed": "ಮಾಹಿತಿಯನ್ನು ಪಡೆಯಲು ವಿಫಲವಾಗಿದೆ",
+      "noData": "ಆಯ್ಕೆಮಾಡಿದ ಫಿಲ್ಟರ್‌ಗಳಿಗೆ ಯಾವುದೇ ಮಾಹಿತಿ ಲಭ್ಯವಿಲ್ಲ.",
+      "tryChangingFilters": "ನಿಮ್ಮ ಫಿಲ್ಟರ್ ಆಯ್ಕೆಗಳನ್ನು ಬದಲಾಯಿಸಲು ಪ್ರಯತ್ನಿಸಿ.",
+      "aiNotAvailable": "ಈ ಸಮಯದಲ್ಲಿ ಎಐ (AI) ವಿಶ್ಲೇಷಣೆ ಲಭ್ಯವಿಲ್ಲ.",
+      "aiFailed": "ಎಐ (AI) ವಿಶ್ಲೇಷಣೆಯನ್ನು ಸಿದ್ಧಪಡಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ"
     },
     "actions": {
-      "retry": "Retry",
-      "previous": "Prev",
-      "next": "Next"
+      "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+      "previous": "ಹಿಂದಿನ",
+      "next": "ಮುಂದಿನ"
     },
     "pagination": {
-      "page": "Page",
-      "of": "of"
+      "page": "ಪುಟ",
+      "of": "ರಲ್ಲಿ"
     },
     "tips": {
-      "comparePrices": "Compare prices across different markets for better deals",
-      "transportCosts": "Check transportation costs before deciding where to sell",
-      "storageOptions": "Consider storage options if current prices are unfavorable",
-      "weatherForecasts": "Stay updated with weather forecasts as they affect prices"
+      "comparePrices": "ಉತ್ತಮ ವ್ಯವಹಾರಗಳಿಗಾಗಿ ವಿವಿಧ ಮಾರುಕಟ್ಟೆಗಳಲ್ಲಿ ಬೆಲೆಗಳನ್ನು ಹೋಲಿಸಿ",
+      "transportCosts": "ಎಲ್ಲಿ ಮಾರಾಟ ಮಾಡಬೇಕು ಎಂದು ನಿರ್ಧರಿಸುವ ಮೊದಲು ಸಾರಿಗೆ ವೆಚ್ಚಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+      "storageOptions": "ಪ್ರಸ್ತುತ ಬೆಲೆಗಳು ಅನುಕೂಲಕರವಾಗಿಲ್ಲದಿದ್ದರೆ ಶೇಖರಣಾ ಆಯ್ಕೆಗಳನ್ನು ಪರಿಗಣಿಸಿ",
+      "weatherForecasts": "ಹವಾಮಾನ ಮುನ್ಸೂಚನೆಗಳು ಬೆಲೆಗಳ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುವುದರಿಂದ ಅವುಗಳ ಬಗ್ಗೆ ನವೀಕೃತವಾಗಿರಿ"
     }
   },
   "logistics": {
@@ -733,7 +733,7 @@
     "unavailable": "जानकारी उपलब्ध नहीं है",
     "emptyTitle": "केवल जीवित पंक्तियाँ",
     "emptyBody": "जानकारी उसी फसल और राज्य की मंडी पंक्तियों से बनती है।",
-    "liveComment": "Comment on these live rows only"
+    "liveComment": "ಈ ಲೈವ್ ಸಾಲುಗಳ ಬಗ್ಗೆ ಮಾತ್ರ ಕಾಮೆಂಟ್ ಮಾಡಿ"
   },
   "header": {
     "back": "ಹಿಂದೆ ಹೋಗಿ"
@@ -836,5 +836,419 @@
     "confirm": "ದೃಢೀಕರಿಸಿ",
     "yes": "ಹೌದು",
     "no": "ಇಲ್ಲ"
+  },
+  "refined": {
+    "askNila": {
+      "title": "ನೀಲಾಗೆ ಕೇಳಿ",
+      "whatHelps": "ಇಂದು ಯಾವ ಸಹಾಯ ಬೇಕು?",
+      "subtitle": "ನಿಮ್ಮ ಬೆಳೆ, ಹವಾಮಾನ, ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಅಥವಾ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ಬಗ್ಗೆ ಕೇಳಿ.",
+      "speak": "ಮಾತನಾಡಿ",
+      "type": "ಟೈಪ್ ಮಾಡಿ",
+      "speakingLanguage": "ಮಾತನಾಡುವ ಭಾಷೆ",
+      "yourQuestion": "ನಿಮ್ಮ ಪ್ರಶ್ನೆ",
+      "typePlaceholder": "ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಟೈಪ್ ಮಾಡಿ",
+      "sendQuestion": "ಪ್ರಶ್ನೆ ಕಳುಹಿಸಿ",
+      "editQuestion": "ಪ್ರಶ್ನೆ ತಿದ್ದುಪಡಿ ಮಾಡಿ",
+      "editWords": "ಪದಗಳನ್ನು ತಿದ್ದುಪಡಿ ಮಾಡಿ",
+      "tryAgain": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+      "nilaAnswer": "ನೀಲಾ ಉತ್ತರ",
+      "readAloud": "ಕೇಳಿ",
+      "stopReading": "ಓದುವುದನ್ನು ನಿಲ್ಲಿಸಿ",
+      "preparingAudio": "ಆಡಿಯೋ ಸಿದ್ಧವಾಗುತ್ತಿದೆ…",
+      "listening": "ಕೇಳಿಸಿಕೊಳ್ಳುತ್ತಿದೆ",
+      "listeningHint": "ಸಹಜವಾಗಿ ಮಾತನಾಡಿ. ಪರಿಶೀಲಿಸಲು ಸಿದ್ಧವಾದಾಗ ನಿಲ್ಲಿಸಿ.",
+      "micOn": "ಮೈಕ್ ಆನ್ ಆಗಿದೆ",
+      "notSentYet": "ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಇನ್ನೂ ಕಳುಹಿಸಿಲ್ಲ",
+      "stopRecording": "ರೆಕಾರ್ಡಿಂಗ್ ನಿಲ್ಲಿಸಿ",
+      "cancelRecording": "ರೆಕಾರ್ಡಿಂಗ್ ರದ್ದುಮಾಡಿ",
+      "tryAQuestion": "ಒಂದು ಪ್ರಶ್ನೆಯನ್ನು ಪ್ರಯತ್ನಿಸಿ",
+      "stayInControl": "ನಿಯಂತ್ರಣ ನಿಮ್ಮ ಕೈಯಲ್ಲಿದೆ",
+      "controlHint": "ಕಳುಹಿಸುವ ಮೊದಲು ಮಾತನಾಡಿದ ಪದಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "reviewTitle": "ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ",
+      "meantThis": "ನೀವು ಹೇಳಿದ್ದು ಇದೇನಾ?",
+      "correctWords": "ಕಳುಹಿಸುವ ಮೊದಲು ಪದಗಳನ್ನು ಸರಿಪಡಿಸಿ.",
+      "yourWords": "ನಿಮ್ಮ ಪದಗಳು",
+      "promptCropTitle": "ಈ ಬೆಳೆಯನ್ನು ಹೇಗೆ ಆರೈಕೆ ಮಾಡುವುದು?",
+      "promptCropDesc": "ನಿಮ್ಮ ಬೆಳೆ ಮತ್ತು ಕಾಣುವ ಲಕ್ಷಣಗಳಿಂದ ಪ್ರಾರಂಭಿಸಿ",
+      "promptPriceTitle": "ಮಂಡಿ ಬೆಲೆ ಎಷ್ಟು?",
+      "promptPriceDesc": "ಬೆಳೆ ಮತ್ತು ಮಾರುಕಟ್ಟೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      "promptSchemeTitle": "ಯಾವ ಯೋಜನೆಗಳಿಗೆ ನಾನು ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು?",
+      "promptSchemeDesc": "ನಿಮ್ಮ ರಾಜ್ಯ ಮತ್ತು ಜಮೀನಿನ ವಿವರಗಳನ್ನು ಬಳಸಿ",
+      "matchQuestion": "ನನ್ನ ಪ್ರಶ್ನೆಯ ಭಾಷೆಯಲ್ಲಿ",
+      "answerLanguage": "ಉತ್ತರದ ಭಾಷೆ",
+      "mixedHint": "ನೀವು ಭಾಷೆಗಳನ್ನು ಬೆರೆಸಿ ಮಾತನಾಡಬಹುದು. ಕಳುಹಿಸುವ ಮೊದಲು ಪದಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "backgroundStopped": "ಅಪ್ಲಿಕೇಶನ್ ಹಿನ್ನೆಲೆಯಲ್ಲಿದ್ದಾಗ ಧ್ವನಿಮುದ್ರಣ ನಿಂತುಹೋಯಿತು. ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಟೈಪ್ ಮಾಡಿ.",
+      "connectionNeeded": "ಧ್ವನಿಗಾಗಿ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಬೇಕು. ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಈಗ ಟೈಪ್ ಮಾಡಿ ಮತ್ತು ನಂತರ ಕಳುಹಿಸಿ.",
+      "startingMic": "ಮೈಕ್ರೋಫೋನ್ ಪ್ರಾರಂಭಿಸಲಾಗುತ್ತಿದೆ...",
+      "transcribing": "ಪಠ್ಯಕ್ಕೆ ಪರಿವರ್ತಿಸಲಾಗುತ್ತಿದೆ...",
+      "noSpeech": "ಮಾತು ಕೇಳಿಸಲಿಲ್ಲ. ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಟೈಪ್ ಮಾಡಿ.",
+      "retrySeconds": "{{seconds}} ಸೆಕೆಂಡುಗಳ ನಂತರ ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಿ.",
+      "sending": "ಪ್ರಶ್ನೆ ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ...",
+      "emptyAnswer": "ನೀಲಾ ಅವರಿಗೆ ಯಾವುದೇ ಉತ್ತರ ಸಿಕ್ಕಿಲ್ಲ. ನೀವು ಮತ್ತೊಮ್ಮೆ ಪ್ರಯತ್ನಿಸಬಹುದು.",
+      "feedMarket": "ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳು",
+      "feedWeather": "ಹವಾಮಾನ",
+      "unavailableFeeds": "ಲಭ್ಯವಿಲ್ಲದ ಫೀಡ್‌ಗಳು: {{feeds}}.",
+      "followUp": {
+        "crop": "ಈ ಬೆಳೆಗೆ ಮುಂದೆ ನಾನು ಏನು ಪರಿಶೀಲಿಸಬೇಕು?",
+        "document": "ನಾನು ದಾಖಲೆಯನ್ನು ಸರಿಯಾಗಿ ಅರ್ಥಮಾಡಿಕೊಂಡಿದ್ದೇನೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸುವುದು ಹೇಗೆ?",
+        "market": "ವರದಿಯಾಗಿರುವ ಈ ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳು ನಮಗೆ ಏನು ತಿಳಿಸುತ್ತವೆ?",
+        "scheme": "ಅರ್ಹತೆಯನ್ನು ಹೇಗೆ ಪರಿಶೀಲಿಸುವುದು ಮತ್ತು ಎಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು?",
+        "soil": "ಈ ಪೋಷಕಾಂಶ ಮಾರ್ಗದರ್ಶನದ ಮೇರೆಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಮೊದಲು ನಾನು ಏನು ಪರಿಶೀಲಿಸಬೇಕು?",
+        "storage": "ಈ ಬೆಳೆಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಸಂಗ್ರಹಿಸಲು ಮುಂದೆ ನಾನು ಏನು ಮಾಡಬೇಕು?",
+        "weather": "ಸ್ಥಳೀಯ ಹವಾಮಾನವು ನನ್ನ ಜಮೀನಿಗೆ ಏನು ಸೂಚಿಸುತ್ತದೆ?",
+        "water": "ನಾನು ನೀರು ಹಾಯಿಸುವ ಮೊದಲು ಏನು ಪರಿಶೀಲಿಸಬೇಕು?"
+      }
+    },
+    "cropCare": {
+      "takePhoto": "ಫೋಟೋ ತೆಗೆಯಿರಿ",
+      "takeAnotherPhoto": "ಇನ್ನೊಂದು ಫೋಟೋ ತೆಗೆಯಿರಿ",
+      "choosePhoto": "ಫೋಟೋ ಆಯ್ಕೆಮಾಡಿ",
+      "chooseAnotherPhoto": "ಬೇರೆ ಫೋಟೋ ಆಯ್ಕೆಮಾಡಿ",
+      "reviewPhoto": "ನಿಮ್ಮ ಫೋಟೋ ಪರಿಶೀಲಿಸಿ",
+      "checkPhoto": "ಈ ಫೋಟೋ ಪರಿಶೀಲಿಸಿ",
+      "checkingPhoto": "ಫೋಟೋ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…",
+      "closerLook": "ಬೆಳೆಯ ಹತ್ತಿರದ ನೋಟ",
+      "closerLookHint": "ಹಗಲು ಬೆಳಕಿನಲ್ಲಿ ಬಾಧಿತ ಎಲೆಯ ಸ್ಪಷ್ಟ ಫೋಟೋ ತೆಗೆಯಿರಿ.",
+      "resultTitle": "ಬೆಳೆ ಫೋಟೋ ಪರಿಶೀಲನೆ",
+      "plant": "ಸಸ್ಯ",
+      "possibleIssue": "ಸಂಭಾವ್ಯ ಸಮಸ್ಯೆ",
+      "leafCondition": "ಎಲೆಯ ಸ್ಥಿತಿ",
+      "askNila": "ಇದರ ಬಗ್ಗೆ ನೀಲಾಗೆ ಕೇಳಿ"
+    },
+    "market": {
+      "askNila": "ಇದರ ಬಗ್ಗೆ ನೀಲಾಗೆ ಕೇಳಿ"
+    },
+    "copy": {
+      "aLittleGuidanceABetterFarmingDay": "ಸ್ವಲ್ಪ ಮಾರ್ಗದರ್ಶನ. ಉತ್ತಮ ಕೃಷಿ ದಿನ.",
+      "cropCareMarketInformationAndPracticalHelpIn": "ಬೆಳೆ ರಕ್ಷಣೆ, ಮಾರುಕಟ್ಟೆ ಮಾಹಿತಿ ಮತ್ತು ಪ್ರಾಯೋಗಿಕ ಸಹಾಯ, ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ.",
+      "askInTheLanguageYouUse": "ನೀವು ಬಳಸುವ ಭಾಷೆಯಲ್ಲಿ ಕೇಳಿ",
+      "findYourNextStepInTheField": "ಹೊಲದಲ್ಲಿ ನಿಮ್ಮ ಮುಂದಿನ ಹೆಜ್ಜೆಯನ್ನು ಹುಡುಕಿ",
+      "builtForFarmersAcrossIndia": "ಭಾರತದಾದ್ಯಂತ ಇರುವ ರೈತರಿಗಾಗಿ ನಿರ್ಮಿಸಲಾಗಿದೆ",
+      "createYourAccount": "ನಿಮ್ಮ ಖಾತೆಯನ್ನು ರಚಿಸಿ",
+      "welcomeBack": "ಮತ್ತೆ ಸ್ವಾಗತ",
+      "keepYourFarmDetailsAndGuidanceTogether": "ನಿಮ್ಮ ಜಮೀನಿನ ವಿವರಗಳು ಮತ್ತು ಮಾರ್ಗದರ್ಶನವನ್ನು ಒಟ್ಟಿಗೆ ಇರಿಸಿ.",
+      "logInToContinueWithYourFarm": "ನಿಮ್ಮ ಜಮೀನಿನೊಂದಿಗೆ ಮುಂದುವರಿಯಲು ಲಾಗಿನ್ ಮಾಡಿ.",
+      "name": "ಹೆಸರು",
+      "yourName": "ನಿಮ್ಮ ಹೆಸರು",
+      "enterYourEmail": "ನಿಮ್ಮ ಇಮೇಲ್ ನಮೂದಿಸಿ",
+      "createAPassword": "ಪಾಸ್‌ವರ್ಡ್ ರಚಿಸಿ",
+      "enterYourPassword": "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ",
+      "creatingAccount": "ಖಾತೆ ರಚಿಸಲಾಗುತ್ತಿದೆ...",
+      "loggingIn": "ಲಾಗಿನ್ ಆಗುತ್ತಿದೆ...",
+      "alreadyHaveAnAccountLogIn": "ಈಗಾಗಲೇ ಖಾತೆ ಇದೆಯೇ? ಲಾಗಿನ್ ಮಾಡಿ",
+      "createAnAccount": "ಖಾತೆ ರಚಿಸಿ",
+      "newToNilaShoshsho": "ನೀಲಾ ಶೋಶ್ಶೋಗೆ ಹೊಸಬರೇ?",
+      "yourProfile": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್",
+      "photoPersonalDetailsAndLanguages": "ಫೋಟೋ, ವೈಯಕ್ತಿಕ ವಿವರಗಳು ಮತ್ತು ಭಾಷೆಗಳು",
+      "carrierApprovalRequired": "ವಾಹಕದರ ಅನುಮೋದನೆ ಅಗತ್ಯವಿದೆ",
+      "aStaffReviewIsNeededBeforeYouCan": "ಪಿಕಪ್‌ಗಳನ್ನು ವೀಕ್ಷಿಸಲು ಅಥವಾ ಸ್ವೀಕರಿಸುವ ಮೊದಲು ಸಿಬ್ಬಂದಿ ಪರಿಶೀಲನೆ ಅಗತ್ಯವಿದೆ.",
+      "yourFarmAndWork": "ನಿಮ್ಮ ಜಮೀನು ಮತ್ತು ಕೆಲಸ",
+      "myFarms": "ನನ್ನ ಜಮೀನುಗಳು",
+      "cropsLocationsAndSowingDates": "ಬೆಳೆಗಳು, ಸ್ಥಳಗಳು ಮತ್ತು ಬಿತ್ತನೆ ದಿನಾಂಕಗಳು",
+      "uploadViewAndTranslate": "ಅಪ್‌ಲೋಡ್ ಮಾಡಿ, ವೀಕ್ಷಿಸಿ ಮತ್ತು ಅನುವಾದಿಸಿ",
+      "transportJobs": "ಸಾರಿಗೆ ಕೆಲಸಗಳು",
+      "postOrAcceptAPickup": "ಪಿಕಪ್ ಪೋಸ್ಟ್ ಮಾಡಿ ಅಥವಾ ಸ್ವೀಕರಿಸಿ",
+      "staffReview": "ಸಿಬ್ಬಂದಿ ಪರಿಶೀಲನೆ",
+      "forAuthorizedReviewers": "ಅಧಿಕೃತ ಪರಿಶೀಲಕರಿಗಾಗಿ",
+      "preferences": "ಆದ್ಯತೆಗಳು",
+      "language": "ಭಾಷೆ",
+      "appLanguageAndVoice": "ಅಪ್ಲಿಕೇಶನ್ ಭಾಷೆ ಮತ್ತು ಧ್ವನಿ",
+      "changeYourAccountPassword": "ನಿಮ್ಮ ಖಾತೆಯ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾಯಿಸಿ",
+      "chooseWhichUpdatesYouReceive": "ನೀವು ಯಾವ ನವೀಕರಣಗಳನ್ನು ಸ್ವೀಕರಿಸಬೇಕೆಂದು ಆಯ್ಕೆಮಾಡಿ",
+      "loggingOut": "ಲಾಗ್ ಔಟ್ ಆಗುತ್ತಿದೆ...",
+      "logOut": "ಲಾಗ್ ಔಟ್",
+      "photoOrIllustrationIsOptional": "ಫೋಟೋ ಅಥವಾ ವಿವರಣೆ ಐಚ್ಛಿಕವಾಗಿದೆ",
+      "editProfile": "ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ",
+      "yourPictureYourChoice": "ನಿಮ್ಮ ಚಿತ್ರ, ನಿಮ್ಮ ಆಯ್ಕೆ",
+      "useInitialsChooseAnIllustrationOrUploadA": "ಮೊದಲಕ್ಷರಗಳನ್ನು ಬಳಸಿ, ಚಿತ್ರಣವನ್ನು ಆರಿಸಿ ಅಥವಾ ಫೋಟೋವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ. ನಿಮ್ಮ ಭಾಷೆಯು ಎಂದಿಗೂ ನಿಮ್ಮ ನೋಟವನ್ನು ಆಯ್ಕೆ ಮಾಡುವುದಿಲ್ಲ.",
+      "changePicture": "ಚಿತ್ರ ಬದಲಾಯಿಸಿ",
+      "initialsIllustrationOrPhoto": "ಮೊದಲಕ್ಷರಗಳು, ಚಿತ್ರಣ ಅಥವಾ ಫೋಟೋ",
+      "personalDetails": "ವೈಯಕ್ತಿಕ ವಿವರಗಳು",
+      "accountRole": "ಖಾತೆ ಪಾತ್ರ",
+      "select": "ಆಯ್ಕೆಮಾಡಿ",
+      "dateOfBirth": "ಹುಟ್ಟಿದ ದಿನಾಂಕ",
+      "ddMmYyyy": "DD / MM / YYYY",
+      "aLittleAboutYourFarm": "ನಿಮ್ಮ ಜಮೀನಿನ ಬಗ್ಗೆ ಸ್ವಲ್ಪ",
+      "languagesAndAddress": "ಭಾಷೆಗಳು ಮತ್ತು ವಿಳಾಸ",
+      "editSpokenLanguagesAndLocation": "ಮಾತನಾಡುವ ಭಾಷೆಗಳು ಮತ್ತು ಸ್ಥಳವನ್ನು ಸಂಪಾದಿಸಿ",
+      "languagesYouSpeak": "ನೀವು ಮಾತನಾಡುವ ಭಾಷೆಗಳು",
+      "findingLocation": "ಸ್ಥಳವನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ...",
+      "useCurrentLocation": "ಪ್ರಸ್ತುತ ಸ್ಥಳ ಬಳಸಿ",
+      "locationCapturedSaveChangesToUseItFor": "ಸ್ಥಳವನ್ನು ಸೆರೆಹಿಡಿಯಲಾಗಿದೆ. ಜಮೀನಿನ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಇದನ್ನು ಬಳಸಲು ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ.",
+      "optionalDetails": "ಐಚ್ಛಿಕ ವಿವರಗಳು",
+      "socialLinksAndVerificationDetails": "ಸಾಮಾಜಿಕ ಲಿಂಕ್‌ಗಳು ಮತ್ತು ಪರಿಶೀಲನೆ ವಿವರಗಳು",
+      "socialLinks": "ಸಾಮಾಜಿಕ ಲಿಂಕ್‌ಗಳು",
+      "verifiedAccount": "ಪರಿಶೀಲಿಸಿದ ಖಾತೆ",
+      "verificationDetails": "ಪರಿಶೀಲನೆ ವಿವರಗಳು",
+      "governmentIdType": "ಸರ್ಕಾರಿ ಐಡಿ ಪ್ರಕಾರ",
+      "governmentIdNumber": "ಸರ್ಕಾರಿ ಐಡಿ ಸಂಖ್ಯೆ",
+      "reloadingReplacesTheChangesYouHaveEnteredOn": "ಪುನಃ ಲೋಡ್ ಮಾಡುವುದರಿಂದ ಈ ಪರದೆಯಲ್ಲಿ ನೀವು ನಮೂದಿಸಿದ ಬದಲಾವಣೆಗಳನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.",
+      "reloadSavedProfile": "ಉಳಿಸಿದ ಪ್ರೊಫೈಲ್ ಅನ್ನು ಮರುಲೋಡ್ ಮಾಡಿ",
+      "saving": "ಉಳಿಸಲಾಗುತ್ತಿದೆ...",
+      "saveChanges": "ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ",
+      "useNilaYourWay": "ನೀಲಾ ಅವರನ್ನು ನಿಮ್ಮ ರೀತಿಯಲ್ಲಿ ಬಳಸಿ",
+      "chooseTheLanguageYouWantToReadAnd": "ನೀವು ಓದಲು ಮತ್ತು ಮಾತನಾಡಲು ಬಯಸುವ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+      "appLanguage": "ಅಪ್ಲಿಕೇಶನ್ ಭಾಷೆ",
+      "voiceLanguage": "ಧ್ವನಿ ಭಾಷೆ",
+      "saveLanguage": "ಭಾಷೆಯನ್ನು ಉಳಿಸಿ",
+      "yourProfileStaysYours": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ನಿಮ್ಮದಾಗೇ ಇರುತ್ತದೆ",
+      "changingLanguageDoesNotChangeYourPictureOr": "ಭಾಷೆಯನ್ನು ಬದಲಾಯಿಸುವುದರಿಂದ ನಿಮ್ಮ ಚಿತ್ರ ಅಥವಾ ವೈಯಕ್ತಿಕ ವಿವರಗಳು ಬದಲಾಗುವುದಿಲ್ಲ.",
+      "addOrRemoveLanguagesInYourProfile": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಭಾಷೆಗಳನ್ನು ಸೇರಿಸಿ ಅಥವಾ ತೆಗೆದುಹಾಕಿ",
+      "enterCurrentPassword": "ಪ್ರಸ್ತುತ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ",
+      "enterNewPassword": "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ",
+      "confirmPassword": "ಪಾಸ್‌ವರ್ಡ್ ಖಚಿತಪಡಿಸಿ",
+      "enterItAgain": "ಅದನ್ನು ಮತ್ತೆ ನಮೂದಿಸಿ",
+      "updating": "ನವೀಕರಿಸಲಾಗುತ್ತಿದೆ...",
+      "yourPicture": "ನಿಮ್ಮ ಚಿತ್ರ",
+      "makeItYours": "ಅದನ್ನು ನಿಮ್ಮದಾಗಿಸಿಕೊಳ್ಳಿ",
+      "keepYourInitialsChooseAnIllustrationOrUse": "ನಿಮ್ಮ ಮೊದಲಕ್ಷರಗಳನ್ನು ಇರಿಸಿ, ಚಿತ್ರಣವನ್ನು ಆರಿಸಿ ಅಥವಾ ಫೋಟೋ ಬಳಸಿ.",
+      "useInitials": "ಮೊದಲಕ್ಷರಗಳನ್ನು ಬಳಸಿ",
+      "selected": "ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ",
+      "artworkUnavailable": "ಕಲಾಕೃತಿ ಲಭ್ಯವಿಲ್ಲ",
+      "usePhoto": "ಫೋಟೋ ಬಳಸಿ",
+      "useSavedPhoto": "ಉಳಿಸಿದ ಫೋಟೋ ಬಳಸಿ",
+      "uploadAPhoto": "ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+      "youCanChangeYourPictureAtAnyTime": "ನೀವು ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ನಿಮ್ಮ ಚಿತ್ರವನ್ನು ಬದಲಾಯಿಸಬಹುದು. ಮೊದಲಕ್ಷರಗಳು ಮತ್ತು ಚಿತ್ರಗಳನ್ನು ಈ ಸಾಧನದಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ.",
+      "savePicture": "ಚಿತ್ರವನ್ನು ಉಳಿಸಿ",
+      "chooseYourUpdates": "ನಿಮ್ಮ ನವೀಕರಣಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      "turnOnOnlyTheInformationYouWant": "ನಿಮಗೆ ಬೇಕಾದ ಮಾಹಿತಿಯನ್ನು ಮಾತ್ರ ಆನ್ ಮಾಡಿ.",
+      "yourChoice": "ನಿಮ್ಮ ಆಯ್ಕೆ",
+      "youCanChangeThesePreferencesAtAnyTime": "ನೀವು ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ಈ ಪ್ರಾಶಸ್ತ್ಯಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು. ಇವುಗಳನ್ನು ಈ ಸಾಧನದಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ. ಬೆಳೆ ಮತ್ತು ಮಾರುಕಟ್ಟೆ ವಿತರಣೆಗೆ ಸೇವಾ ಬೆಂಬಲದ ಅಗತ್ಯವಿರುತ್ತದೆ.",
+      "savePreferences": "ಆದ್ಯತೆಗಳನ್ನು ಉಳಿಸಿ",
+      "yourFarmUpdates": "ನಿಮ್ಮ ಜಮೀನಿನ ನವೀಕರಣಗಳು",
+      "noUpdatesYet": "ಇನ್ನೂ ಯಾವುದೇ ನವೀಕರಣಗಳಿಲ್ಲ",
+      "addYourFarmToReceiveRelevantWeatherAnd": "ಸಂಬಂಧಿತ ಹವಾಮಾನ ಮತ್ತು ಬೆಳೆ ಮಾಹಿತಿಯನ್ನು ಸ್ವೀಕರಿಸಲು ನಿಮ್ಮ ಜಮೀನನ್ನು ಸೇರಿಸಿ.",
+      "addYourFarm": "ನಿಮ್ಮ ಜಮೀನು ಸೇರಿಸಿ",
+      "unread": "ಓದಿಲ್ಲದ",
+      "rainAndWindGuidance": "ಮಳೆ ಮತ್ತು ಗಾಳಿಯ ಮಾರ್ಗದರ್ಶನ",
+      "cropMonitoring": "ಬೆಳೆ ಮೇಲ್ವಿಚಾರಣೆ",
+      "updatesWhenAUsableObservationIsAvailable": "ಬಳಸಬಹುದಾದ ವೀಕ್ಷಣೆ ಲಭ್ಯವಿರುವಾಗ ನವೀಕರಣಗಳು",
+      "markets": "ಮಾರುಕಟ್ಟೆಗಳು",
+      "updatesForTheMarketsYouFollow": "ನೀವು ಅನುಸರಿಸುವ ಮಾರುಕಟ್ಟೆಗಳ ನವೀಕರಣಗಳು",
+      "youChooseWhichUpdatesToReceiveInPreferences": "ಪ್ರಾಶಸ್ತ್ಯಗಳಲ್ಲಿ ಯಾವ ನವೀಕರಣಗಳನ್ನು ಸ್ವೀಕರಿಸಬೇಕೆಂದು ನೀವು ಆರಿಸುತ್ತೀರಿ.",
+      "preferTyping": "ಟೈಪ್ ಮಾಡಲು ಬಯಸುತ್ತೀರಾ?",
+      "switchToAWrittenQuestion": "ಬರೆದ ಪ್ರಶ್ನೆಗೆ ಬದಲಿಸಿ",
+      "liveDataIsUnavailable": "ಲೈವ್ ಡೇಟಾ ಲಭ್ಯವಿಲ್ಲ",
+      "yourQuestionIsSafeHere": "ನಿಮ್ಮ ಪ್ರಶ್ನೆ ಇಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿದೆ",
+      "yourQuestionIsSavedHereYouCanTry": "ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಇಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ. ನೀವು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಬಹುದು ಅಥವಾ ಅದನ್ನು ಸಂಪಾದಿಸಬಹುದು.",
+      "weCouldNotGetAnAnswerYouCan": "ಮಗೆ ಯಾವುದೇ ಉತ್ತರ ಸಿಗಲಿಲ್ಲ. ನೀವು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಬಹುದು ಅಥವಾ ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಬದಲಾಯಿಸಬಹುದು.",
+      "recordAgain": "ಮತ್ತೆ ರೆಕಾರ್ಡ್ ಮಾಡಿ",
+      "replaceThisRecording": "ಈ ರೆಕಾರ್ಡಿಂಗ್ ಅನ್ನು ಬದಲಾಯಿಸಿ",
+      "youCanChangeTheCropOrMarketIn": "ನಿಮ್ಮ ಪ್ರಶ್ನೆಯಲ್ಲಿ ನೀವು ಬೆಳೆ ಅಥವಾ ಮಾರುಕಟ್ಟೆಯನ್ನು ಬದಲಾಯಿಸಬಹುದು.",
+      "askNilaNeedsYourAttention": "ನೀಲಾ ಅವರಿಗೆ ನಿಮ್ಮ ಗಮನ ಬೇಕು",
+      "telephoneCallbackPilot": "ದೂರವಾಣಿ ಕರೆಬ್ಯಾಕ್ ಪ್ರಾಯೋಗಿಕ ಯೋಜನೆ",
+      "requestOneCallOnYourEnrolledNumber": "ನೋಂದಾಯಿತ ಸಂಖ್ಯೆಗೆ ಒಂದು ಕರೆಗಾಗಿ ವಿನಂತಿಸಿ",
+      "weCannotIdentifyThisReliably": "ನಮಗೆ ಇದನ್ನು ವಿಶ್ವಾಸಾರ್ಹವಾಗಿ ಗುರುತಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ",
+      "thisPhotoDidNotGiveAClearEnough": "ಈ ಫೋಟೋದಿಂದ ಸ್ಪಷ್ಟ ಫಲಿತಾಂಶ ಸಿಕ್ಕಿಲ್ಲ. ಯಾವುದೇ ರೋಗನಿರ್ಣಯ ಮಾಡಲಾಗಿಲ್ಲ.",
+      "tryAClearerPhoto": "ಸ್ಪಷ್ಟವಾದ ಫೋಟೋ ಪ್ರಯತ್ನಿಸಿ",
+      "photographTheAffectedLeafInDaylightKeepIt": "ಹಗಲಿನಲ್ಲಿ ಬಾಧಿತ ಎಲೆಯ ಫೋಟೋ ತೆಗೆಯಿರಿ. ಅದು ಅಸ್ಪಷ್ಟವಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ ಮತ್ತು ಫ್ರೇಮ್ ಅನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ತುಂಬಿಸಿ.",
+      "couldNotOpenAPhoto": "ಫೋಟೋ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",
+      "getLocalHelp": "ಸ್ಥಳೀಯ ಸಹಾಯ ಪಡೆಯಿರಿ",
+      "askYourLocalAgriculturalExtensionCentre": "ನಿಮ್ಮ ಸ್ಥಳೀಯ ಕೃಷಿ ವಿಸ್ತರಣಾ ಕೇಂದ್ರವನ್ನು ಕೇಳಿ",
+      "keepTheOriginalPhotoToShowAnExpert": "ತಜ್ಞರಿಗೆ ತೋರಿಸಲು ಮೂಲ ಫೋಟೋವನ್ನು ಹಾಗೆಯೇ ಇರಿಸಿ.",
+      "source": "ಮೂಲ:",
+      "beforeYouSend": "ನೀವು ಕಳುಹಿಸುವ ಮೊದಲು",
+      "chooseAClearPictureOfTheAffectedLeaf": "ಬಾಧಿತ ಎಲೆಯ ಸ್ಪಷ್ಟ ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ. ಪರಿಶೀಲನೆ ನಡೆಸಲು ಸಿದ್ಧರಾದಾಗ ಮಾತ್ರ ಅದನ್ನು ಕಳುಹಿಸಿ.",
+      "whatHappensNext": "ಮುಂದೆ ಏನಾಗುತ್ತದೆ",
+      "reviewYourPhotoThenSeeWhatCanBe": "ನಿಮ್ಮ ಫೋಟೋವನ್ನು ಪರಿಶೀಲಿಸಿ, ನಂತರ ಏನು ಗುರುತಿಸಬಹುದು ಮತ್ತು ಮುಂದಿನ ಹಂತಗಳನ್ನು ನೋಡಿ. ಅಸ್ಪಷ್ಟ ಫಲಿತಾಂಶಗಳಿದ್ದರೆ ಹಾಗೆಯೇ ತಿಳಿಸಲಾಗುತ್ತದೆ.",
+      "previousCropChecks": " ಹಿಂದಿನ ಬೆಳೆ ಪರಿಶೀಲನೆಗಳು",
+      "yourSavedChecksWillAppearHereWhenCrop": "ಬೆಳೆಯ ಇತಿಹಾಸ ಲಭ್ಯವಿದ್ದಾಗ ನಿಮ್ಮ ಉಳಿಸಿದ ಪರಿಶೀಲನೆಗಳು ಇಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ.",
+      "editPlot": "ಪ್ಲಾಟ್ ಸಂಪಾದಿಸಿ",
+      "addAPlot": "ಪ್ಲಾಟ್ ಸೇರಿಸಿ",
+      "areaInAcres": "ಎಕರೆಗಳಲ್ಲಿ ವಿಸ್ತೀರ್ಣ",
+      "sowingDate": "ಬಿತ್ತನೆ ದಿನಾಂಕ",
+      "yyyyMmDd": "ವವವವ-ತಿತಿ-ದದ",
+      "approximatePlotCenter": "ಅಂದಾಜು ಪ್ಲಾಟ್ ಕೇಂದ್ರ",
+      "theseCoordinatesAreSavedToYourAccountWith": "ಈ ನಿರ್ದೇಶಾಂಕಗಳನ್ನು ಈ ಪ್ಲಾಟ್‌ನೊಂದಿಗೆ ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ.",
+      "latitude": "ಅಕ್ಷಾಂಶ",
+      "longitude": "ರೇಖಾಂಶ",
+      "useMyCurrentLocation": "ನನ್ನ ಪ್ರಸ್ತುತ ಸ್ಥಳವನ್ನು ಬಳಸಿ",
+      "connectToSavePlotChanges": "ಪ್ಲಾಟ್ ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಲು ಸಂಪರ್ಕಿಸಿ",
+      "savePlotToAccount": "ಖಾತೆಗೆ ಪ್ಲಾಟ್ ಉಳಿಸಿ",
+      "deleteThisPlotFromYourAccount": "ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಈ ಪ್ಲಾಟ್ ಅನ್ನು ಅಳಿಸಬೇಕೆ?",
+      "confirmDeletion": "ಅಳಿಸುವಿಕೆಯನ್ನು ದೃಢೀಕರಿಸಿ",
+      "keepPlot": "ಪ್ಲಾಟ್ ಉಳಿಸಿ",
+      "deletePlot": "ಪ್ಲಾಟ್ ಅಳಿಸಿ",
+      "yourFarm": "ನಿಮ್ಮ ಜಮೀನು",
+      "farmerAccountRequired": "ರೈತ ಖಾತೆ ಅಗತ್ಯವಿದೆ",
+      "plotManagementIsAvailableForFarmerAccounts": "ರೈತ ಖಾತೆಗಳಿಗೆ ಪ್ಲಾಟ್ ನಿರ್ವಹಣೆ ಲಭ್ಯವಿದೆ.",
+      "plotUnavailable": "ಪ್ಲಾಟ್ ಲಭ್ಯವಿಲ್ಲ",
+      "goBackAndRefreshYourPlots": "ಹಿಂದಕ್ಕೆ ಹೋಗಿ ನಿಮ್ಮ ಪ್ಲಾಟ್‌ಗಳನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ.",
+      "savedPlots": "ಉಳಿಸಿದ ಪ್ಲಾಟ್‌ಗಳು",
+      "youAreOffline": "ನೀವು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ",
+      "connectToLoadAndEditYourAccountS": "ನಿಮ್ಮ ಖಾತೆಯ ಪ್ಲಾಟ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲು ಮತ್ತು ಸಂಪಾದಿಸಲು ಸಂಪರ್ಕಿಸಿ.",
+      "acresSown": "ಎಕರೆ · ಬಿತ್ತನೆ ಮಾಡಲಾಗಿದೆ",
+      "usedInFarmTools": "ಜಮೀನು ಉಪಕರಣಗಳಲ್ಲಿ ಬಳಸಲಾಗಿದೆ",
+      "useInFarmTools": "ಜಮೀನು ಉಪಕರಣಗಳಲ್ಲಿ ಬಳಸಿ",
+      "noPlotsSavedToYourAccountYet": "ನಿಮ್ಮ ಖಾತೆಗೆ ಇನ್ನುಯಾವ ಪ್ಲಾಟ್‌ಗಳನ್ನೂ ಉಳಿಸಿಲ್ಲ",
+      "refreshPlots": "ಪ್ಲಾಟ್‌ಗಳನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ",
+      "farmDetailsSavedOnThisDevice": "ಈ ಸಾಧನದಲ್ಲಿ ಜಮೀನಿನ ವಿವರಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ",
+      "useTheseDetailsForANewPlot": "ಹೊಸ ಪ್ಲಾಟ್‌ಗಾಗಿ ಈ ವಿವರಗಳನ್ನು ಬಳಸಿ",
+      "satelliteMonitoringIsUnavailable": "ಉಪಗ್ರಹ ಮೇಲ್ವಿಚಾರಣೆ ಲಭ್ಯವಿಲ್ಲ",
+      "plotDetailsComeFromYouYouCanCheck": "ಪ್ಲಾಟ್ ವಿವರಗಳು ನಿಮ್ಮಿಂದ ಬಂದವು. ಪ್ರತ್ಯೇಕ ಮೌಲ್ಯಮಾಪನಕ್ಕಾಗಿ ನೀವು ಬೆಳೆ ಫೋಟೋವನ್ನು ಪರಿಶೀಲಿಸಬಹುದು.",
+      "checkACropPhoto": "ಬೆಳೆ ಫೋಟೋವನ್ನು ಪರಿಶೀಲಿಸಿ",
+      "noSavedUpdatesYet": "ಯಾವುದೇ ಉಳಿಸಿದ ನವೀಕರಣಗಳಿಲ್ಲ",
+      "yourLocalPicture": "ನಿಮ್ಮ ಸ್ಥಳೀಯ ಚಿತ್ರ",
+      "saved": "ಉಳಿಸಲಾಗಿದೆ",
+      "extremeWeatherAlert": "ಅತಿSEVERE ಹವಾಮಾನ ಎಚ್ಚರಿಕೆ",
+      "tapToReviewWeatherAlertsAndPrecautions": "ಹವಾಮಾನ ಎಚ್ಚರಿಕೆಗಳು ಮತ್ತು ಮುನ್ನೆಚ್ಚರಿಕೆಗಳನ್ನು ಪರಿಶೀಲಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ",
+      "weatherDataLicense": "ಹವಾಮಾನ ಡೇಟಾ ಪರವಾನಗಿ",
+      "currentWeatherIsUnavailableRightNow": "ಪ್ರಸ್ತುತ ಹವಾಮಾನವು ಸದ್ಯಕ್ಕೆ ಲಭ್ಯವಿಲ್ಲ.",
+      "dailyWeatherOutlook": "ದೈನಂದಿನ ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ",
+      "dailyWeatherOutlookIsUnavailableRightNow": "ದೈನಂದಿನ ಹವಾಮಾನ ಮುನ್ಸೂಚನೆಯು ಸದ್ಯಕ್ಕೆ ಲಭ್ಯವಿಲ್ಲ.",
+      "officialWeatherWarningsAreUnavailable": "ಅಧಿಕೃತ ಹವಾಮಾನ ಎಚ್ಚರಿಕೆಗಳು ಲಭ್ಯವಿಲ್ಲ.",
+      "noMandiRecordsWereReturnedForThisSearch": "ಈ ಹುಡುಕಾಟಕ್ಕೆ ಯಾವುದೇ ಮಂಡಿ ದಾಖಲೆಗಳು ಸಿಗಲಿಲ್ಲ.",
+      "mandiPriceDataIsUnavailableRightNow": "ಮಂಡಿ ಬೆಲೆ ಡೇಟಾ ಸದ್ಯಕ್ಕೆ ಲಭ್ಯವಿಲ್ಲ.",
+      "connectToLoadLocalWeatherAndMarketInformation": "ಸ್ಥಳೀಯ ಹವಾಮಾನ ಮತ್ತು ಮಾರುಕಟ್ಟೆ ಮಾಹಿತಿಯನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಂಪರ್ಕಿಸಿ.",
+      "addALocationToSeeWeatherAndMandi": "ಹವಾಮಾನ ಮತ್ತು ಮಂಡಿ ಮಾಹಿತಿ ನೋಡಲು ಸ್ಥಳವನ್ನು ಸೇರಿಸಿ.",
+      "loadingLocalUpdates": "ಸ್ಥಳೀಯ ನವೀಕರಣಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+      "liveAdviceAndVoiceNeedAConnectionSaved": "ನೇರ ಸಲಹೆ ಮತ್ತು ಧ್ವನಿಗೆ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಬೇಕು. ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ನಂತರ ಉಳಿಸಿದ ಮಾಹಿತಿ ಲಭ್ಯವಿರುತ್ತದೆ.",
+      "addACropAndVillageForLocalGuidance": "ಸ್ಥಳೀಯ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಬೆಳೆ ಮತ್ತು ಗ್ರಾಮವನ್ನು ಸೇರಿಸಿ.",
+      "continueWithYourFarm": "ನಿಮ್ಮ ಜಮೀನಿನೊಂದಿಗೆ ಮುಂದುವರಿಸಿ",
+      "viewYourFarm": "ನಿಮ್ಮ ಜಮೀನು ನೋಡಿ",
+      "findAFarmTool": "ಜಮೀನು ಉಪಕರಣವನ್ನು ಹುಡುಕಿ",
+      "searchResults": "ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳು",
+      "onlineSearchIsUnavailableShowingMatchesFromThis": "ಆನ್‌ಲೈನ್ ಹುಡುಕಾಟ ಲಭ್ಯವಿಲ್ಲ. ಈ ಅಪ್ಲಿಕೇಶನ್‌ನಿಂದ ಹೊಂದಾಣಿಕೆಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತಿದೆ.",
+      "noToolsMatchThisSearch": "ಈ ಹುಡುಕಾಟಕ್ಕೆ ಯಾವುದೇ ಉಪಕರಣಗಳು ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ.",
+      "searchingFarmTools": "ಜಮೀನು ಉಪಕರಣಗಳನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ...",
+      "toolsForTheSeason": "ಈ season ನ ಉಪಕರಣಗಳು",
+      "couldNotVerifyYourSignIn": "ನಿಮ್ಮ ಸೈನ್-ಇನ್ ಅನ್ನು ಪರಿಶೀಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",
+      "clearSavedSignInOnThisDevice": "ಈ ಸಾಧನದಲ್ಲಿ ಉಳಿಸಿದ ಸೈನ್-ಇನ್ ಅನ್ನು ತೆರವುಗೊಳಿಸಿ",
+      "gettingYourFarmReady": "ನಿಮ್ಮ ಜಮೀನನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ...",
+      "analyzePricesOnThisPage": "ಈ ಪುಟದಲ್ಲಿ ಬೆಲೆಗಳನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+      "useActivePlot": "ಸಕ್ರಿಯ ಪ್ಲಾಟ್ ಬಳಸಿ",
+      "useTheAccountUuidFromYourStaffReview": "ನಿಮ್ಮ ಸಿಬ್ಬಂದಿ ಪರಿಶೀಲನಾ ಪ್ರಕ್ರಿಯೆಯಿಂದ ಖಾತೆ UUID ಬಳಸಿ. ಸರ್ವರ್ ಪರಿಶೀಲನಾಧಿಕಾರಿ ಪ್ರವೇಶವನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ ಮತ್ತು ನಿರ್ಧಾರವನ್ನು ದಾಖಲಿಸುತ್ತದೆ.",
+      "accountUuid": "ಖಾತೆ UUID",
+      "reviewType": "ಪರಿಶೀಲನಾ ಪ್ರಕಾರ",
+      "decision": "ನಿರ್ಧಾರ",
+      "reason": "ಕಾರಣ",
+      "confirmThisReview": "ಈ ಪರಿಶೀಲನೆಯನ್ನು ದೃಢೀಕರಿಸಿ",
+      "approve": "ಅನುಮೋದಿಸಿ",
+      "denyOrRevokeApprovalFor": "ಇದಕ್ಕಾಗಿ ಅನುಮೋದನೆಯನ್ನು ನಿರಾಕರಿಸಿ ಅಥವಾ ಹಿಂಪಡೆಯಿರಿ",
+      "recordDecision": "ನಿರ್ಧಾರವನ್ನು ದಾಖಲಿಸಿ",
+      "editDecision": "ನಿರ್ಧಾರ ಸಂಪಾದಿಸಿ",
+      "reviewDecision": "ಪರಿಶೀಲನಾ ನಿರ್ಧಾರ",
+      "decisionRecorded": "ನಿರ್ಧಾರವನ್ನು ದಾಖಲಿಸಲಾಗಿದೆ",
+      "oneAutomatedCall": "ಒಂದು ಸ್ವಯಂಚಾಲಿತ ಕರೆ",
+      "pilotUnavailable": "ಪ್ರಾಯೋಗಿಕ ಯೋಜನೆ ಲಭ್ಯವಿಲ್ಲ",
+      "thisPilotUsesTheNumberEnrolledByYour": "ಈ ಪ್ರಾಯೋಗಿಕ ಯೋಜನೆಯು ನಿಮ್ಮ ಆಪರೇಟರ್ ನೋಂದಾಯಿಸಿದ ಸಂಖ್ಯೆಯನ್ನು ಬಳಸುತ್ತದೆ. ಹೊಸ ವಿನಂತಿಯು ಆ ಸಂಖ್ಯೆಗೆ ಒಂದು ಸ್ವಯಂಚಾಲಿತ ಕರೆಯನ್ನು ಅಧಿಕೃತಗೊಳಿಸುತ್ತದೆ.",
+      "connectToCheckOrRequestACallback": "ಪರಿಶೀಲಿಸಲು ಅಥವಾ ಕರೆಬ್ಯಾಕ್‌ಗಾಗಿ ವಿನಂತಿಸಲು ಸಂಪರ್ಕಿಸಿ",
+      "checkWithYourPilotOperatorBeforeRequestingAnother": "ಮತ್ತೊಂದು ಕರೆಗೆ ವಿನಂತಿಸುವ ಮೊದಲು ನಿಮ್ಮ ಪ್ರಾಯೋಗಿಕ ಆಪರೇಟರ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+      "consentGiven": "ಸಮ್ಮತಿ ನೀಡಲಾಗಿದೆ",
+      "iAgreeToReceiveOneCall": "ನಾನು ಒಂದು ಕರೆಯನ್ನು ಸ್ವೀಕರಿಸಲು ಒಪ್ಪುತ್ತೇನೆ",
+      "retrySameCallbackRequest": "ಅದೇ ಕರೆಬ್ಯಾಕ್ ವಿನಂತಿಯನ್ನು ಮರುಪ್ರಯತ್ನಿಸಿ",
+      "requestOneCall": "ಒಂದು ಕರೆಗೆ ವಿನಂತಿಸಿ",
+      "startANewRequest": "ಹೊಸ ವಿನಂತಿಯನ್ನು ಪ್ರಾರಂಭಿಸಿ",
+      "reuseCropAndLocationInEveryTask": "ಪ್ರತಿ ಕಾರ್ಯದಲ್ಲೂ ಬೆಳೆ ಮತ್ತು ಸ್ಥಳವನ್ನು ಮರುಬಳಕೆ ಮಾಡಿ",
+      "editProfileLocation": "ಪ್ರೊಫೈಲ್ ಸ್ಥಳವನ್ನು ಸಂಪಾದಿಸಿ",
+      "fieldSpecificApplicationRatesAreUnavailable": "ಜಮೀನಿಗೆ ನಿರ್ದಿಷ್ಟವಾದ ಬಳಕೆಯ ದರಗಳು ಲಭ್ಯವಿಲ್ಲ.",
+      "weatherOutlook": "ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ",
+      "sowing": "ಬಿತ್ತನೆ ·",
+      "harvest": "ಕೊಯ್ಲು ·",
+      "followYourCropSSeason": "ನಿಮ್ಮ ಬೆಳೆಯ ಕಾಲಾವಧಿಯನ್ನು ಅನುಸರಿಸಿ",
+      "chooseACrop": "ಬೆಳೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      "yourSeasonalGuide": "ನಿಮ್ಮ ಕಾಲೋಚಿತ ಮಾರ್ಗದರ್ಶಿನಿ",
+      "seeAvailableSowingAndHarvestPeriodsAlongsideWeather": "ನಿಮ್ಮ ಸ್ಥಳದ ಹವಾಮಾನ ಮಾಹಿತಿಯೊಂದಿಗೆ ಲಭ್ಯವಿರುವ ಬಿತ್ತನೆ ಮತ್ತು ಕೊಯ್ಲು ಅವಧಿಗಳನ್ನು ನೋಡಿ.",
+      "changeCrop": "ಬೆಳೆಯನ್ನು ಬದಲಾಯಿಸಿ",
+      "returnToCropOptions": "ಬೆಳೆ ಆಯ್ಕೆಗಳಿಗೆ ಹಿಂತಿರುಗಿ",
+      "planForYourPlace": "ನಿಮ್ಮ ಸ್ಥಳಕ್ಕಾಗಿ ಯೋಜನೆ ಮಾಡಿ",
+      "yourCity": "ನಿಮ್ಮ ನಗರ",
+      "yourState": "ನಿಮ್ಮ ರಾಜ್ಯ",
+      "noCropOptionsAvailable": "ಯಾವುದೇ ಬೆಳೆ ಆಯ್ಕೆಗಳು ಲಭ್ಯವಿಲ್ಲ",
+      "fromChoiceToCalendar": "ಆಯ್ಕೆಯಿಂದ ಕ್ಯಾಲೆಂಡರ್‌ವರೆಗೆ",
+      "tryTheCalendarForACropYouAlready": "ನೀವು ಈಗಾಗಲೇ ಬೆಳೆಯುವ ಬೆಳೆಗೆ ಕ್ಯಾಲೆಂಡರ್ ಬಳಸಿ ನೋಡಿ.",
+      "chooseACropFromYourResultsToSee": "ಅದರ ಬಿತ್ತನೆ ಮತ್ತು ಕೊಯ್ಲು ಕ್ಯಾಲೆಂಡರ್ ನೋಡಲು ನಿಮ್ಮ ಫಲಿತಾಂಶಗಳಿಂದ ಬೆಳೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+      "cropName": "ಬೆಳೆಯ ಹೆಸರು",
+      "acres": "ಎಕರೆಗಳು",
+      "weatherBasedGuidanceCheckSoilMoistureInThe": "ಹವಾಮಾನ ಆಧಾರಿತ ಮಾರ್ಗದರ್ಶನ. ಹೊಲದಲ್ಲಿ ಮಣ್ಣಿನ ತೇವಾಂಶವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "irrigationGuidance": "ನೀರಾವರಿ ಮಾರ್ಗದರ್ಶನ",
+      "forExampleJowar": "ಉದಾಹರಣೆಗೆ, ಜೋಳ",
+      "soilDetailsOptional": "ಮಣ್ಣಿನ ವಿವರಗಳು · ಐಚ್ಛಿಕ",
+      "copyTheseValuesFromYourSoilHealthCard": "ನಿಮ್ಮ ಮಣ್ಣಿನ ಆರೋಗ್ಯ ಕಾರ್ಡ್‌ನಿಂದ ಈ ಮೌಲ್ಯಗಳನ್ನು ನಕಲಿಸಿ.",
+      "soilhealthDacGovIn": "soilhealth.dac.gov.in",
+      "planWhatHappensNext": "ಮುಂದೆ ಏನು ಮಾಡಬೇಕೆಂದು ಯೋಜನೆ ಮಾಡಿ",
+      "forExampleWheat": "ಉದಾಹರಣೆಗೆ, ಗೋಧಿ",
+      "chooseYourRegion": "ನಿಮ್ಮ ಪ್ರದೇಶವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      "guidanceUsesYourCropDetailsAndAvailableWeather": "ಮಾರ್ಗದರ್ಶನವು ನಿಮ್ಮ ಬೆಳೆಯ ವಿವರಗಳು ಮತ್ತು ಲಭ್ಯವಿರುವ ಹವಾಮಾನ ಮಾಹಿತಿಯನ್ನು ಬಳಸುತ್ತದೆ.",
+      "postATransportJob": "ಸಾರಿಗೆ ಕೆಲಸವನ್ನು ಪೋಸ್ಟ್ ಮಾಡಿ",
+      "yourAccountNeedsStaffApprovalBeforeYouCan": "ಸರಕು ಸ್ವೀಕರಿಸುವಿಕೆಯನ್ನು ವೀಕ್ಷಿಸಲು ಅಥವಾ ಸ್ವೀಕರಿಸಲು ನಿಮ್ಮ ಖಾತೆಗೆ ಸಿಬ್ಬಂದಿ ಅನುಮೋದನೆ ಅಗತ್ಯವಿದೆ.",
+      "checkApproval": "ಅನುಮೋದನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ",
+      "findYourNextPickup": "ನಿಮ್ಮ ಮುಂದಿನ ಪಿಕಪ್ ಹುಡುಕಿ",
+      "acceptedPickups": "ಸ್ವೀಕರಿಸಿದ ಪಿಕಪ್‌ಗಳು",
+      "chooseArea": "ಪ್ರದೇಶವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      "kilograms": "ಕಿಲೋಗ್ರಾಂಗಳು",
+      "cityOrVillage": "ನಗರ ಅಥವಾ ಗ್ರಾಮ",
+      "refreshJobs": "ಕೆಲಸಗಳನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ",
+      "keepTrackOfTheJobsYouTake": "ನೀವು ಮಾಡುವ ಕೆಲಸಗಳ ಬಗ್ಗೆ ಗಮನವಿಡಿ",
+      "yourFarmPaperworkTogether": "ನಿಮ್ಮ ಕೃಷಿ ದಾಖಲೆಗಳು ಒಂದೇ ಕಡೆ ಇರಲಿ",
+      "keepADocumentHereThenOpenOrTranslate": "ದಾಖಲೆಯನ್ನು ಇಲ್ಲಿ ಇರಿಸಿ, ನಂತರ ನಿಮಗೆ ಅಗತ್ಯವಿದ್ದಾಗ ಅದನ್ನು ತೆರೆಯಿರಿ ಅಥವಾ ಅನುವಾದಿಸಿ.",
+      "addADocument": "ದಾಖಲೆಯನ್ನು ಸೇರಿಸಿ",
+      "refreshDocuments": "ದಾಖಲೆಗಳನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ",
+      "openOriginal": "ಮೂಲವನ್ನು ತೆರೆಯಿರಿ",
+      "noDocumentsYet": "ಇತರ ಯಾವುದೇ ದಾಖಲೆಗಳಿಲ್ಲ",
+      "chooseAFileFromYourDevice": "ನಿಮ್ಮ ಸಾಧನದಿಂದ ಫೈಲ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+      "translateFromADocument": "ದಾಖಲೆಯಿಂದ ಅನುವಾದಿಸಿ",
+      "openASavedFileAndChooseTranslateYou": "ಉಳಿಸಿದ ಫೈಲ್ ಅನ್ನು ತೆರೆಯಿಸಿ ಮತ್ತು ಅನುವಾದಿಸು ಆಯ್ಕೆಮಾಡಿ. ನೀವು ಅದನ್ನು ಮತ್ತೆ ಅಪ್‌ಲೋಡ್ ಮಾಡುವ ಅಗತ್ಯವಿಲ್ಲ.",
+      "chooseAFileToUpload": "ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಫೈಲ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      "documentSaved": "ದಾಖಲೆಯನ್ನು ಉಳಿಸಲಾಗಿದೆ.",
+      "translateAPdfFromThisDevice": "ಈ ಸಾಧನದಿಂದ PDF ಅನ್ನು ಅನುವಾದಿಸಿ",
+      "oneDocumentAnotherLanguage": "ಒಂದು ದಾಖಲೆ, ಮತ್ತೊಂದು ಭಾಷೆ",
+      "document": "ದಾಖಲೆ",
+      "chooseAPdfFromThisDevice": "ಈ ಸಾಧನದಿಂದ PDF ಆಯ್ಕೆಮಾಡಿ",
+      "translateInto": "ಇದಕ್ಕೆ ಅನುವಾದಿಸಿ",
+      "selectLanguage": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      "keepTheOriginal": "ಮೂಲವನ್ನು ಹಾಗೆಯೇ ಇರಿಸಿ",
+      "yourOriginalStaysAvailableBesideItsTranslation": "ನಿಮ್ಮ ಮೂಲ ದಾಖಲೆಯು ಅದರ ಅನುವಾದದ ಪಕ್ಕದಲ್ಲಿ ಲಭ್ಯವಿರುತ್ತದೆ.",
+      "openOriginalPdf": "ಮೂಲ PDF ತೆರೆಯಿರಿ",
+      "checkImportantNamesDatesAndFiguresAgainstThe": "ಮೂಲ ದಾಖಲೆಯ ವಿರುದ್ಧ ಪ್ರಮುಖ ಹೆಸರುಗಳು, ದಿನಾಂಕಗಳು ಮತ್ತು ಅಂಕಿಅಂಶಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "noOptionsAvailable": "ಯಾವುದೇ ಆಯ್ಕೆಗಳು ಲಭ್ಯವಿಲ್ಲ.",
+      "couldNotLoadThisInformation": "ಈ ಮಾಹಿತಿಯನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",
+      "guidance": "ಮಾರ್ಗದರ್ಶನ",
+      "speakOrType": "ಮಾತನಾಡಿ ಅಥವಾ ಟೈಪ್ ಮಾಡಿ"
+    },
+    "homeTools": {
+      "CropPlanning": {
+        "title": "ಬೆಳೆ ಯೋಜನೆ",
+        "description": "ಋತುಗಳು ಮತ್ತು ಕ್ಯಾಲೆಂಡರ್"
+      },
+      "WaterSoil": {
+        "title": "ನೀರು ಮತ್ತು ಮಣ್ಣು",
+        "description": " ನೀರಾವರಿ ಮತ್ತು ಪೋಷಕಾಂಶಗಳು"
+      },
+      "AfterHarvest": {
+        "title": "ಕೊಯ್ಲಿನ ನಂತರ",
+        "description": "ಸಂಗ್ರಹಣೆ ಮತ್ತು ಸಾರಿಗೆ"
+      },
+      "Documents": {
+        "title": "ದಾಖಲೆಗಳು",
+        "description": "ಉಳಿಸಿ ಮತ್ತು ಅನುವಾದಿಸಿ"
+      },
+      "CropCare": {
+        "title": "ಬೆಳೆ ರಕ್ಷಣೆ",
+        "description": "ಬೆಳೆಯ ಫೋಟೋವನ್ನು ಪರಿಶೀಲಿಸಿ"
+      },
+      "Market": {
+        "title": "ಮಾರುಕಟ್ಟೆ",
+        "description": "ಬೆಲೆಗಳು, ಹೋಲಿಕೆಗಳು ಮತ್ತು ಹತ್ತಿರದ ಅಂಗಡಿಗಳು"
+      },
+      "Schemes": {
+        "title": "ಯೋಜನೆಗಳು",
+        "description": "ಸರ್ಕಾರಿ ಬೆಂಬಲ"
+      },
+      "FarmMonitoring": {
+        "title": "ನಿಮ್ಮ ಜಮೀನು",
+        "description": "ಪ್ಲಾಟ್ ವಿವರಗಳು ಮತ್ತು ಮೇಲ್ವಿಚಾರಣೆ"
+      },
+      "News": {
+        "title": "ಕೃಷಿ ಸುದ್ದಿ",
+        "description": "ಸುದ್ದಿ ಮತ್ತು ಅಧಿಕೃತ ಪ್ರಕಟಣೆಗಳು"
+      },
+      "AskNila": {
+        "title": "ನೀಲಾ ಅವರನ್ನು ಕೇಳಿ",
+        "description": "ಮಾತನಾಡಿ ಅಥವಾ ಟೈಪ್ ಮಾಡಿ"
+      },
+      "profile": "ಪ್ರೊಫೈಲ್ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+      "makeFarm": "ನಿಮ್ಮ ಕೃಷಿ ಭೂಮಿಯಂತೆ ಮಾಡಿಕೊಳ್ಳಿ"
+    }
   }
 }

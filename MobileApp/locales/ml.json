@@ -49,20 +49,20 @@
     "pincode_placeholder": "പിൻകോഡ്",
     "facebook_placeholder": "ഫേസ്ബുക്ക് URL",
     "instagram_placeholder": "ഇൻസ്റ്റാഗ്രാം URL",
-    "gov_id_name_placeholder": "Government ID Name (e.g., Aadhaar)",
-    "gov_id_value_placeholder": "Government ID Value",
-    "change_picture_text": "Change Picture",
-    "edit_profile_pic_error": "Image Picker Error",
-    "image_picker_error_msg": "Something went wrong while selecting the image.",
+    "gov_id_name_placeholder": "सरकारी തിരിച്ചറിയൽ രേഖയുടെ പേര് (ഉദാ: ആധാർ)",
+    "gov_id_value_placeholder": "सरकारी തിരിച്ചറിയൽ രേഖയുടെ നമ്പർ",
+    "change_picture_text": "ചിത്രം മാറ്റുക",
+    "edit_profile_pic_error": "ചിത്രം തിരഞ്ഞെടുക്കുന്നതിൽ പിശക്",
+    "image_picker_error_msg": "ചിത്രം തിരഞ്ഞെടുക്കുന്നതിൽ എന്തോ പ്രശ്നം സംഭവിച്ചു.",
     "profile_pic_updated": "പ്രൊഫൈൽ ചിത്രം അപ്‌ഡേറ്റ് ചെയ്തു.",
-    "update_failed": "Update Failed",
-    "update_profile_button": "Update Profile",
-    "loading_text": "Updating...",
-    "profile_updated_success_msg": "Profile updated successfully",
-    "profile_updated_error_msg": "An error occurred during profile update",
+    "update_failed": "അപ്ഡേറ്റ് പരാജയപ്പെട്ടു",
+    "update_profile_button": "പ്രൊഫൈൽ അപ്ഡേറ്റ് ചെയ്യുക",
+    "loading_text": "അപ്ഡേറ്റ് ചെയ്യുന്നു...",
+    "profile_updated_success_msg": "പ്രൊഫൈൽ വിജയകരമായി അപ്ഡേറ്റ് ചെയ്തു",
+    "profile_updated_error_msg": "പ്രൊഫൈൽ അപ്ഡേറ്റ് ചെയ്യുന്നതിൽ പിശക് സംഭവിച്ചു",
     "language_added_msg": "ഭാഷ പ്രൊഫൈലിലേക്ക് ചേർത്തു.",
     "language_remove_msg": "ഭാഷ നീക്കം ചെയ്യുക",
-    "add": "Add",
+    "add": "ചേർക്കുക",
     "twitter_placeholder": "ട്വിറ്റർ URL",
     "linkedIn_placeholder": "ലിങ്ക്ഡ്ഇൻ URL",
     "save_btn": "സേവ് ചെയ്യുക",
@@ -84,93 +84,93 @@
   },
   "HomePage": {
     "greetings": {
-      "morning": "Good Morning",
-      "afternoon": "Good Afternoon",
-      "evening": "Good Evening",
-      "night": "Good Night"
+      "morning": "സുപ്രഭാതം",
+      "afternoon": "শুভ ഉച്ചയ്ക്ക്",
+      "evening": "শুভ വൈകുന്നേരം",
+      "night": "শুভ രാത്രി"
     },
     "searchBar": {
-      "placeholder": "Check out you Harvest Stock 🌾",
+      "placeholder": "നിങ്ങളുടെ വിളവെടുപ്പ് സ്റ്റോക്ക് പരിശോധിക്കുക 🌾",
       "caption": "ഈ ആപ്പിലെ ഒരു ഉപകരണത്തിലേക്ക് പോകുന്നു. ഇത് വെബ് സെർച്ച് അല്ല."
     },
     "weather": {
-      "fetching": "Fetching weather...",
-      "location": "Location",
-      "windSpeed": "km/h",
+      "fetching": "കാലാവസ്ഥ വിവരങ്ങൾ ശേഖരിക്കുന്നു...",
+      "location": "സ്ഥലം",
+      "windSpeed": "കി.മീ/മണിക്കൂർ",
       "openMeteo": "Open-Meteo",
       "imdChip": "IMD",
       "forecast": {
-        "title": "Weather Forecast"
+        "title": "കാലാവസ്ഥ പ്രവചനം"
       },
       "codes": {
-        "0": "Clear",
-        "1": "Mainly Clear",
-        "2": "Partly Cloudy",
-        "3": "Overcast",
-        "45": "Fog",
-        "48": "Depositing Rime Fog",
-        "51": "Drizzle: Light",
-        "53": "Drizzle: Moderate",
-        "55": "Drizzle: Dense",
-        "56": "Freezing Drizzle: Light",
-        "57": "Freezing Drizzle: Dense",
-        "61": "Rain: Slight",
-        "63": "Rain: Moderate",
-        "65": "Rain: Heavy",
-        "66": "Freezing Rain: Light",
-        "67": "Freezing Rain: Heavy",
-        "71": "Snow fall: Slight",
-        "73": "Snow fall: Moderate",
-        "75": "Snow fall: Heavy",
-        "77": "Snow grains",
-        "80": "Rain showers: Slight",
-        "81": "Rain showers: Moderate",
-        "82": "Rain showers: Violent",
-        "85": "Snow showers: Slight",
-        "86": "Snow showers: Heavy",
-        "95": "Thunderstorm: Slight/Moderate",
-        "96": "Thunderstorm: Hail",
-        "99": "Thunderstorm: Heavy Hail"
+        "0": "തെളിഞ്ഞ കാലാവസ്ഥ",
+        "1": "പ്രധാനമായും തെളിഞ്ഞത്",
+        "2": "ഭാഗികമായി മേഘാവൃതം",
+        "3": "പൂർണ്ണമായും മേഘാവൃതം",
+        "45": "മൂടൽമഞ്ഞ്",
+        "48": "മഞ്ഞുവീഴ്ചയോടെയുള്ള മൂടൽമഞ്ഞ്",
+        "51": "ചാറ്റൽ മഴ: നേരിയത്",
+        "53": "ചാറ്റൽ മഴ: മിതമായത്",
+        "55": "ചാറ്റൽ മഴ: കനത്തത്",
+        "56": "തണുത്തുറഞ്ഞ ചാറ്റൽ മഴ: നേരിയത്",
+        "57": "തണുത്തുറഞ്ഞ ചാറ്റൽ മഴ: കനത്തത്",
+        "61": "മഴ: നേരിയത്",
+        "63": "മഴ: മിതമായത്",
+        "65": "മഴ: കനത്തത്",
+        "66": "തണുത്തുറഞ്ഞ മഴ: നേരിയത്",
+        "67": "തണുത്തുറഞ്ഞ മഴ: കനത്തത്",
+        "71": "മഞ്ഞുവീഴ്ച: നേരിയത്",
+        "73": "മഞ്ഞുവീഴ്ച: മിതമായത്",
+        "75": "മഞ്ഞുവീഴ്ച: കനത്തത്",
+        "77": "മഞ്ഞുകണങ്ങൾ",
+        "80": "മഴക്കാറ്റ്: ചെറിയ തോതിൽ",
+        "81": "മഴക്കാറ്റ്: മിതമായ തോതിൽ",
+        "82": "മഴക്കാറ്റ്: അതിശക്തമായി",
+        "85": "മഞ്ഞുവീഴ്ച: ചെറിയ തോതിൽ",
+        "86": "മഞ്ഞുവീഴ്ച: കനത്ത തോതിൽ",
+        "95": "ഇടിമിന്നലോട് കൂടിയ മഴ: ചെറിയ/മിതമായ തോതിൽ",
+        "96": "ഇടിമിന്നലോട് കൂടിയ ആലിപ്പഴ വർഷം",
+        "99": "കനത്ത ആലിപ്പഴ വർഷത്തോടുകൂടിയ ഇടിമിന്നൽ"
       }
     },
     "sections": {
-      "farmServices": "Farm Services",
-      "govSchemes": "Government Schemes",
-      "learnMore": "Learn More"
+      "farmServices": "കാർഷിക സേവനങ്ങൾ",
+      "govSchemes": "സർക്കാർ പദ്ധതികൾ",
+      "learnMore": "കൂടുതൽ അറിയുക"
     },
     "features": {
-      "cropCare": "Crop Care",
-      "postHarvest": "Post Harvest",
-      "market": "Market",
-      "schemes": "Schemes",
-      "fertilize": "Fertilize",
-      "news": "News",
-      "sprinkler": "Manage Water",
-      "cropSuggestion": "Crop calendar"
+      "cropCare": "വിള പരിപാലനം",
+      "postHarvest": "വിളവെടുപ്പിന് ശേഷമുള്ള പരിചരണം",
+      "market": "വിപണി",
+      "schemes": "പദ്ധതികൾ",
+      "fertilize": "വളപ്രയോഗം",
+      "news": "വാർത്തകൾ",
+      "sprinkler": "ജലപരിപാലനം",
+      "cropSuggestion": "വിള കലണ്ടർ"
     },
     "suggestion": {
-      "title": "Want suggestions on which crops to grow?",
-      "btn": "Suggest"
+      "title": "ഏത് കൃഷിയാണ് ചെയ്യേണ്ടത് എന്നതിനെക്കുറിച്ച് നിർദ്ദേശങ്ങൾ വേണമെന്നുണ്ടോ?",
+      "btn": "നിർദ്ദേശിക്കുക"
     },
     "chatbot": {
-      "needHelp": "Ask Nila about weather, schemes, crops, or prices.",
-      "chatButton": "Ask Nila"
+      "needHelp": "കാലാവസ്ഥ, പദ്ധതികൾ, കൃഷി, അല്ലെങ്കിൽ വില എന്നിവയെക്കുറിച്ച് നിലയോട് ചോദിക്കുക.",
+      "chatButton": "നിലയോട് ചോദിക്കുക"
     },
     "branding": {
-      "nilaName": "Nila",
-      "shoshshoName": "Shoshsho",
-      "tagline": "Crafted with ❤️ in Bengaluru, India"
+      "nilaName": "നില",
+      "shoshshoName": "ശോഷ്ഷോ",
+      "tagline": "ഇന്ത്യയിലെ ബെംഗളൂരുവിൽ ❤️ കൊണ്ട് നിർമ്മിച്ചത്"
     },
     "loading": {
-      "userInfo": "Loading user information..."
+      "userInfo": "ഉപയോക്തൃ വിവരങ്ങൾ ലോഡ് ചെയ്യുന്നു..."
     },
     "errors": {
-      "weatherPermission": "Permission to access location was denied",
-      "weatherFetch": "Could not fetch weather data.",
-      "locationError": "Location error: ",
-      "weatherLocationFetch": "Could not fetch weather/location.",
-      "addVillage": "Add your village in Update Profile.",
-      "openProfile": "Open Update Profile"
+      "weatherPermission": "ലൊക്കേഷൻ പരിശോധിക്കുന്നതിനുള്ള അനുമതി നിഷേധിക്കപ്പെട്ടു",
+      "weatherFetch": "കാലാവസ്ഥാ വിവരങ്ങൾ ലഭ്യമാക്കാൻ കഴിഞ്ഞില്ല.",
+      "locationError": "ലൊക്കേഷൻ പിശക്: ",
+      "weatherLocationFetch": "കാലാവസ്ഥയോ ലൊക്കേഷനോ ലഭ്യമാക്കാൻ കഴിഞ്ഞില്ല.",
+      "addVillage": "പ്രൊഫൈൽ അപ്‌ഡേറ്റ് ചെയ്യുക എന്നതിൽ നിങ്ങളുടെ ഗ്രാമം ചേർക്കുക.",
+      "openProfile": "പ്രൊഫൈൽ അപ്‌ഡേറ്റ് തുറക്കുക"
     },
     "forecast": {
       "rain": "മഴ",
@@ -178,181 +178,181 @@
     }
   },
   "chatbot": {
-    "headerTitle": "Ask Nila",
-    "initialMessage": "Ask about weather, schemes, crops, or mandi prices.",
-    "loadingMessage": "Hold on, we're taking you there...",
+    "headerTitle": "നിലയോട് ചോദിക്കുക",
+    "initialMessage": "കാലാവസ്ഥ, പദ്ധതികൾ, കൃഷി അല്ലെങ്കിൽ ചന്തയിലെ വില എന്നിവയെക്കുറിച്ച് ചോദിക്കുക.",
+    "loadingMessage": "കാത്തിരിക്കൂ, ഞങ്ങൾ നിങ്ങളെ അവിടേക്ക് കൊണ്ടുപോകുന്നു...",
     "prompts": {
       "schemes": "ഏത് സർക്കാർ പദ്ധതികൾ ചെറുകിട കർഷകനെ സഹായിക്കും?",
       "cropCare": "രോഗമുള്ള ഇല എങ്ങനെ നോക്കാം?",
       "market": "മണ്ഡി വില എങ്ങനെ വായിക്കാം?"
     },
     "options": {
-      "governmentSchemes": "Check Government Schemes",
-      "cropCare": "Crop Care & Disease Detection",
-      "accessMarket": "Access Market",
-      "settings": "Go to Settings",
-      "viewProfile": "View My Profile",
-      "updateProfile": "Update My Profile"
+      "governmentSchemes": "സർക്കാർ പദ്ധതികൾ പരിശോധിക്കുക",
+      "cropCare": "വിള പരിപാലനവും രോഗ നിർണ്ണയവും",
+      "accessMarket": "വിപണി പ്രവേശിക്കുക",
+      "settings": "ക്രമീകരണങ്ങളിലേക്ക് പോവുക",
+      "viewProfile": "എന്റെ പ്രൊഫൈൽ കാണുക",
+      "updateProfile": "എന്റെ പ്രൊഫൈൽ അപ്‌ഡേറ്റ് ചെയ്യുക"
     }
   },
   "profile": {
-    "title": "Profile",
-    "description": "Your profile details are displayed below.",
+    "title": "പ്രൊഫൈൽ",
+    "description": "നിങ്ങളുടെ പ്രൊഫൈൽ വിവരങ്ങൾ താഴെ നൽകിയിരിക്കുന്നു.",
     "fields": {
-      "username": "Username",
-      "role": "Role",
-      "gender": "Gender",
-      "bio": "Bio",
-      "address": "Address",
-      "city": "City",
-      "state": "State",
-      "country": "Country",
-      "pincode": "Pincode",
-      "facebookUrl": "Facebook URL",
-      "instagramUrl": "Instagram URL",
-      "governmentIdName": "Government ID Name",
-      "governmentIdValue": "Government ID Value",
-      "email": "Email",
-      "phoneNumber": "Phone Number",
-      "verificationStatus": "Verification Status",
-      "languagesSpoken": "Languages Spoken",
-      "createdAt": "Created At",
-      "updatedAt": "Updated At"
+      "username": "ഉപയോക്തൃനാമം",
+      "role": "ചുമതല",
+      "gender": "ലിംഗം",
+      "bio": "ജീവചരിത്രം",
+      "address": "വിലാസം",
+      "city": "നഗരം",
+      "state": "സംസ്ഥാനം",
+      "country": "രാജ്യം",
+      "pincode": "പിൻകോഡ്",
+      "facebookUrl": "ഫേസ്ബുക്ക് വിലാസം",
+      "instagramUrl": "ഇൻസ്റ്റാഗ്രാം വിലാസം",
+      "governmentIdName": "സർക്കാർ തിരിച്ചറിയൽ രേഖയുടെ പേര്",
+      "governmentIdValue": "सरकारी തിരിച്ചറിയൽ രേഖയുടെ നമ്പർ",
+      "email": "ഇമെയിൽ",
+      "phoneNumber": "ഫോൺ നമ്പർ",
+      "verificationStatus": "പരിശോധന നില",
+      "languagesSpoken": "സംസാരിക്കുന്ന ഭാഷകൾ",
+      "createdAt": "സൃഷ്ടിച്ച തീയതി",
+      "updatedAt": "അവസാനം പുതുക്കിയ തീയതി"
     },
     "status": {
-      "verified": "Verified",
-      "notVerified": "Not Verified",
+      "verified": "പരിശോധിച്ചു",
+      "notVerified": "പരിശോധിച്ചിട്ടില്ല",
       "notAvailable": "N/A"
     }
   },
   "postHarvest": {
-    "title": "Post Harvest",
-    "description": "Enter crop details to get post-harvest instructions for your region.",
+    "title": "വിളവെടുപ്പിന് ശേഷമുള്ള പരിചരണം",
+    "description": "നിങ്ങളുടെ പ്രദേശത്തെ വിളവെടുപ്പിനു ശേഷമുള്ള നിർദ്ദേശങ്ങൾ ലഭിക്കുന്നതിന് വിളയുടെ വിവരങ്ങൾ നൽകുക.",
     "fields": {
-      "crop": "Crop (e.g., Wheat)",
-      "harvestDate": "Harvest Date (YYYY-MM-DD)",
-      "region": "Region (e.g., Maharashtra)",
-      "dob": "Date of Birth (YYYY-MM-DD)"
+      "crop": "വിള (ഉദാഹരണത്തിന്, ഗോതമ്പ്)",
+      "harvestDate": "വിളവെടുപ്പ് തീയതി (YYYY-MM-DD)",
+      "region": "പ്രദേശം (ഉദാഹരണത്തിന്, മഹാരാഷ്ട്ര)",
+      "dob": "ജനന തീയതി (YYYY-MM-DD)"
     },
     "buttons": {
-      "getInstructions": "Get Instructions",
-      "loading": "Loading..."
+      "getInstructions": "നിർദ്ദേശങ്ങൾ നേടുക",
+      "loading": "ലഭ്യമാക്കിക്കൊണ്ടിരിക്കുന്നു..."
     },
     "results": {
-      "success": "Success",
-      "successMessage": "Instructions retrieved successfully",
-      "error": "Error",
-      "noInstructions": "No instructions received",
-      "errorOccurred": "An error occurred"
+      "success": "വിജയകരമാണ്",
+      "successMessage": "നിർദ്ദേശങ്ങൾ വിജയകരമായി ലഭിച്ചു",
+      "error": "പിശക്",
+      "noInstructions": "നിർദ്ദേശങ്ങളൊന്നും ലഭ്യമല്ല",
+      "errorOccurred": "ഒരു പിശക് സംഭവിച്ചിരിക്കുന്നു"
     },
     "sections": {
-      "postHarvestPlan": "Post-Harvest Plan",
-      "weatherForecast": "Weather Forecast"
+      "postHarvestPlan": "വിളവെടുപ്പിനു ശേഷമുള്ള പദ്ധതി",
+      "weatherForecast": "കാലാവസ്ഥ പ്രവചനം"
     },
     "weather": {
       "temperature": "°C",
       "humidity": "%",
-      "precipitation": "mm",
-      "windSpeed": "km/h"
+      "precipitation": "മില്ലീമീറ്റർ",
+      "windSpeed": "കി.മീ/മണിക്കൂർ"
     },
-    "disclaimer": "Weather plus advice, not a sensor."
+    "disclaimer": "കാലാവസ്ഥയും ഒപ്പം ഉപദേശങ്ങളും, സെൻസർ അല്ല."
   },
   "schemes": {
-    "header": "Schemes",
-    "botGreeting": "Hello! Ask me about government schemes for farmers.",
-    "inputPlaceholder": "Ask about a scheme...",
-    "send": "Send",
+    "header": "പദ്ധതികൾ",
+    "botGreeting": "ഹലോ! കർഷകർക്കായുള്ള സർക്കാർ പദ്ധതികളെക്കുറിച്ച് എന്നോട് ചോദിക്കൂ.",
+    "inputPlaceholder": "ഒരു പദ്ധതിയെക്കുറിച്ച് ചോദിക്കുക...",
+    "send": "അയക്കുക",
     "error": {
-      "network": "Network error. Please try again.",
-      "noData": "Sorry, I could not find any information."
+      "network": "നെറ്റ്‌വർക്ക് പിഴവ്. ദയവായി വീണ്ടും ശ്രമിക്കുക.",
+      "noData": "ക്ഷമിക്കണം, എനിക്ക് വിവരങ്ങളൊന്നും കണ്ടെത്താനായില്ല."
     },
-    "openMyscheme": "Open myScheme.gov.in",
-    "sourceLabel": "Source",
-    "noSchemes": "No matching schemes. You can search on myScheme."
+    "openMyscheme": "myScheme.gov.in തുറക്കുക",
+    "sourceLabel": "ഉറവിടം",
+    "noSchemes": "പൊരുത്തപ്പെടുന്ന പദ്ധതികളൊന്നുമില്ല. നിങ്ങൾക്ക് myScheme-ൽ തിരയാവുന്നതാണ്."
   },
   "cropCare": {
-    "header": "Crop Care",
-    "uploadImage": "Upload Image",
-    "changeImage": "Change Image",
-    "takePhoto": "Take Photo",
-    "analyzing": "Analyzing plant image...",
-    "unknownPlant": "Unknown Plant",
-    "noDisease": "No Disease Detected",
+    "header": "വിള പരിപാലനം",
+    "uploadImage": "ചിത്രം അപ്‌ലോഡ് ചെയ്യുക",
+    "changeImage": "ചിത്രം മാറ്റുക",
+    "takePhoto": "ഫോട്ടോ എടുക്കുക",
+    "analyzing": "ചെടിയുടെ ചിത്രം വിശകലനം ചെയ്യുന്നു...",
+    "unknownPlant": "അറിയപ്പെടാത്ത ചെടി",
+    "noDisease": "രോഗമൊന്നും കണ്ടെത്തിയില്ല",
     "treatment": {
-      "required": "Treatment Required",
-      "type": "Disease Type: {{type}}",
-      "procedure": "Treatment Procedure"
+      "required": "ചികിത്സ ആവശ്യമാണ്",
+      "type": "രോഗത്തിന്റെ തരം: {{type}}",
+      "procedure": "ചികിത്സാ രീതി"
     },
     "health": {
-      "plantHealth": "Plant Health:",
-      "leafHealth": "Leaf Health:",
+      "plantHealth": "ചെടിയുടെ ആരോഗ്യം:",
+      "leafHealth": "ഇലയുടെ ആരോഗ്യം:",
       "statuses": {
-        "healthy": "Healthy",
-        "mildlyAffected": "Mildly Affected",
-        "severelyAffected": "Severely Affected",
-        "dead": "Dead"
+        "healthy": "ആരോഗ്യമുള്ളത്",
+        "mildlyAffected": "ചെറിയ തോതിൽ ബാധിച്ചത്",
+        "severelyAffected": "ഗുരുതരമായി ബാധിച്ചത്",
+        "dead": "ചത്തുപോയി"
       }
     },
-    "symptoms": "Symptoms",
+    "symptoms": "ലക്ഷണങ്ങൾ",
     "errors": {
-      "imagePicker": "Image picker error: {{message}}",
-      "failedImagePicker": "Failed to open image picker",
-      "camera": "Camera error: {{message}}",
-      "failedCamera": "Failed to open camera",
-      "invalidResponse": "Invalid response from server",
-      "serverError": "Server error: {{status}}. {{message}}",
-      "noResponse": "No response from server. Please check your connection.",
-      "requestError": "Request error: {{message}}"
+      "imagePicker": "ഇമേജ് പിക്കർ പിഴവ്: {{message}}",
+      "failedImagePicker": "ഇമേജ് പിക്കർ തുറക്കുന്നതിൽ പരാജയപ്പെട്ടു",
+      "camera": "ക്യാമറ പിഴവ്: {{message}}",
+      "failedCamera": "ക്യാമറ തുറക്കുന്നതിൽ പരാജയപ്പെട്ടു",
+      "invalidResponse": "സെർവറിൽ നിന്ന് അസാധുവായ പ്രതികരണം",
+      "serverError": "സെർവർ പിഴവ്: {{status}}. {{message}}",
+      "noResponse": "സെർവറിൽ നിന്ന് പ്രതികരണമില്ല. ദയവായി നിങ്ങളുടെ കണക്ഷൻ പരിശോധിക്കുക.",
+      "requestError": "അഭ്യർത്ഥന പിഴവ്: {{message}}"
     }
   },
   "news": {
-    "header": "Agriculture News",
-    "search": "Search news...",
-    "category": "Category",
-    "selectCategory": "Select category",
-    "state": "State",
-    "selectState": "Select state",
-    "searchState": "Search state",
-    "retry": "Try Again",
-    "noResults": "No news found",
+    "header": "കാർഷിക വാർത്തകൾ",
+    "search": "വാർത്തകൾ തിരയുക...",
+    "category": "വിഭാഗം",
+    "selectCategory": "വിഭാഗം തിരഞ്ഞെടുക്കുക",
+    "state": "സംസ്ഥാനം",
+    "selectState": "സംസ്ഥാനം തിരഞ്ഞെടുക്കുക",
+    "searchState": "സംസ്ഥാനം തിരയുക",
+    "retry": "വീണ്ടും ശ്രമിക്കുക",
+    "noResults": "വാർത്തകളൊന്നും കണ്ടെത്തിയില്ല",
     "errors": {
-      "fetchError": "Failed to load news",
-      "noResults": "No news matching your criteria"
+      "fetchError": "വാർത്തകൾ ലോഡ് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു",
+      "noResults": "നിങ്ങളുടെ മാനദണ്ഡങ്ങളുമായി പൊരുത്തപ്പെടുന്ന വാർത്തകളില്ല"
     },
     "categories": {
-      "all": "All Categories",
-      "crops": "Crops",
-      "weather": "Weather",
-      "market": "Market",
-      "technology": "Technology",
-      "government": "Government"
+      "all": "എല്ലാ വിഭാഗങ്ങളും",
+      "crops": "വിളകൾ",
+      "weather": "കാലാവസ്ഥ",
+      "market": "വിപണി",
+      "technology": "സാങ്കേതികവിദ്യ",
+      "government": "സർക്കാർ"
     },
     "states": {
-      "all": "All States",
-      "andhraPradesh": "Andhra Pradesh",
-      "punjab": "Punjab",
-      "haryana": "Haryana",
-      "maharashtra": "Maharashtra",
-      "karnataka": "Karnataka",
-      "madhyaPradesh": "Madhya Pradesh",
-      "gujarat": "Gujarat",
-      "rajasthan": "Rajasthan",
-      "uttarPradesh": "Uttar Pradesh",
-      "tamilNadu": "Tamil Nadu",
-      "westBengal": "West Bengal",
-      "bihar": "Bihar",
-      "telangana": "Telangana"
+      "all": "എല്ലാ സംസ്ഥാനങ്ങളും",
+      "andhraPradesh": "ആന്ധ്രാപ്രദേശ്",
+      "punjab": "പഞ്ചാബ്",
+      "haryana": "ഹരിയാന",
+      "maharashtra": "മഹാരാഷ്ട്ര",
+      "karnataka": "കർണാടക",
+      "madhyaPradesh": "മധ്യപ്രദേശ്",
+      "gujarat": "ഗുജറാത്ത്",
+      "rajasthan": "രാജസ്ഥാൻ",
+      "uttarPradesh": "ഉത്തർപ്രദേശ്",
+      "tamilNadu": "തമിഴ്‌നാട്",
+      "westBengal": "പശ്ചിമ ബംഗാൾ",
+      "bihar": "ബിഹാർ",
+      "telangana": "തെലങ്കാന"
     }
   },
   "navigation": {
-    "home": "Home",
+    "home": "ഹോം",
     "scheme": "Scheme",
-    "cropCare": "Crop Care",
-    "market": "Market",
-    "news": "News"
+    "cropCare": "വിള പരിപാലനം",
+    "market": "വിപണി",
+    "news": "വാർത്തകൾ"
   },
   "offlineBanner": {
-    "text": "You're offline"
+    "text": "നിങ്ങൾ ഓഫ്‌ലൈനിലാണ്"
   },
   "notifications": {
     "header": "सूचनाएँ",
@@ -362,260 +362,260 @@
     "emptyBody": "गाँव प्रोफ़ाइल पर होने के बाद मौसम चेतावनियाँ यहाँ आएंगी।"
   },
   "fertilizer": {
-    "header": "Fertilizer Recommendation",
-    "description": "Enter crop and soil details to get tailored fertilizer recommendations.",
+    "header": "വളപ്രർദ്ദേശങ്ങൾ",
+    "description": "അനുയോജ്യമായ വളം ശുപാർശകൾ ലഭിക്കുന്നതിന് വിളയുടെയും മണ്ണിന്റെയും വിശദാംശങ്ങൾ നൽകുക.",
     "inputs": {
-      "cropName": "Crop Name (e.g., Jwari)",
-      "soilPh": "Soil pH (e.g., 6.5)",
-      "soilNitrogen": "Soil Nitrogen (%)",
-      "carbon": "Carbon (%)",
-      "carbonStock": "Carbon Stock (Mg/ha)",
-      "soilClay": "Soil Clay (%)"
+      "cropName": "വിളയുടെ പേര് (ഉദാ., ചോലം)",
+      "soilPh": "മണ്ണിന്റെ pH (ഉദാ., 6.5)",
+      "soilNitrogen": "മണ്ണിലെ നൈട്രജൻ (%)",
+      "carbon": "കാർബൺ (%)",
+      "carbonStock": "കാർബൺ സ്റ്റോക്ക് (Mg/ha)",
+      "soilClay": "മണ്ണിലെ കളിമണ്ണ് (%)"
     },
     "button": {
-      "getRecommendations": "Get Recommendations",
-      "loading": "Loading..."
+      "getRecommendations": "ശുപാർശകൾ നേടുക",
+      "loading": "ലഭ്യമാക്കിക്കൊണ്ടിരിക്കുന്നു..."
     },
     "results": {
-      "fertilizerRecommendations": "Fertilizer Recommendations",
-      "weatherConditions": "Weather Conditions",
-      "currentWeather": "Current Weather",
-      "summaryTable": "Summary Table"
+      "fertilizerRecommendations": "വള ശുപാർശകൾ",
+      "weatherConditions": "കാലാവസ്ഥാ വ്യവസ്ഥകൾ",
+      "currentWeather": "നിലവിലെ കാലാവസ്ഥ",
+      "summaryTable": "ചുരുക്കപ്പട്ടിക"
     },
     "errors": {
-      "fillAllFields": "Please fill all fields",
-      "invalidInput": "Invalid Input",
-      "mustBeValidNumber": "must be a valid positive number",
-      "noRecommendations": "No fertilizer recommendations available",
-      "anErrorOccurred": "An error occurred"
+      "fillAllFields": "ദയവായി എല്ലാ ഫീൽഡുകളും പൂരിപ്പിക്കുക",
+      "invalidInput": "തെറ്റായ ഇൻപുട്ട്",
+      "mustBeValidNumber": "സാധുവായ പോസിറ്റീവ് നമ്പർ ആയിരിക്കണം",
+      "noRecommendations": "വള ശുപാർശകൾ ഒന്നും ലഭ്യമല്ല",
+      "anErrorOccurred": "ഒരു പിശക് സംഭവിച്ചിരിക്കുന്നു"
     },
     "success": {
-      "recommendationsGenerated": "Fertilizer recommendations generated successfully"
+      "recommendationsGenerated": "വള ശുപാർശകൾ വിജയകരമായി സൃഷ്ടിച്ചു"
     },
     "sections": {
-      "soilAnalysis": "Soil Analysis Interpretation",
-      "recommendedFertilizer": "Recommended Fertilizer Types & Ratios",
-      "applicationRates": "Application Rates & Units",
-      "timingMethod": "Timing & Method",
+      "soilAnalysis": "മണ്ണ് വിശകലന വ്യാഖ്യാനം",
+      "recommendedFertilizer": "ശുപാർശ ചെയ്യുന്ന വളത്തിന്റെ തരങ്ങളും അനുപാതങ്ങളും",
+      "applicationRates": "പ്രയോഗ നിരക്കുകളും യൂണിറ്റുകളും",
+      "timingMethod": "സമയവും രീതിയും",
       "localContext": "Local Context & Cost Considerations",
-      "environmentalSafety": "Environmental & Safety Precautions",
-      "additionalAmendments": "Additional Soil Amendments",
-      "expectedOutcomes": "Expected Outcomes"
+      "environmentalSafety": "പാരിസ്ഥിതികവും സുരക്ഷാ മുൻകരുതലുകളും",
+      "additionalAmendments": "അധിക മണ്ണ് ഭേദഗതികൾ",
+      "expectedOutcomes": "പ്രതീക്ഷിക്കുന്ന ഫലങ്ങൾ"
     },
-    "soilSource": "Soil source",
-    "soilCardHelp": "Optional. Copy numbers from your Soil Health Card.",
-    "soilCardLink": "Open soilhealth.dac.gov.in"
+    "soilSource": "മണ്ണിന്റെ ഉറവിടം",
+    "soilCardHelp": "ഓപ്ഷണൽ. നിങ്ങളുടെ സോയിൽ ഹെൽത്ത് കാർഡിൽ നിന്ന് നമ്പറുകൾ പകർത്തുക.",
+    "soilCardLink": "soilhealth.dac.gov.in തുറക്കുക"
   },
   "cropSuggestion": {
-    "header": "Crop Suggestion",
+    "header": "വിള നിർദ്ദേശം",
     "description": "Enter your location and land size to get personalized crop recommendations for the current season.",
     "calendarDescription": "Enter a crop name to generate a detailed crop calendar plan.",
     "inputs": {
-      "city": "City",
-      "state": "State",
-      "landAcres": "Land Size (Acres)",
-      "cropName": "Crop Name"
+      "city": "നഗരം",
+      "state": "സംസ്ഥാനം",
+      "landAcres": "ഭൂമിയുടെ വിസ്തീർണ്ണം (ഏക്കറിൽ)",
+      "cropName": "വിളയുടെ പേര്"
     },
     "button": {
-      "getRecommendations": "Get Crop Recommendations",
-      "generateCalendar": "Generate Crop Calendar",
-      "loading": "Loading..."
+      "getRecommendations": "വിള ശുപാർശകൾ നേടുക",
+      "generateCalendar": "വിള കലണ്ടർ തയ്യാറാക്കുക",
+      "loading": "ലഭ്യമാക്കിക്കൊണ്ടിരിക്കുന്നു..."
     },
     "errors": {
-      "invalidInput": "Invalid Input",
-      "fillAllFields": "Please fill all fields.",
-      "landAcresInvalid": "Land acres must be a valid positive number.",
-      "noRecommendations": "No crop recommendations available.",
-      "noCalendarData": "No calendar data available for the selected crop.",
-      "enterCropName": "Please enter a crop name.",
-      "anErrorOccurred": "An error occurred. Please try again."
+      "invalidInput": "തെറ്റായ ഇൻപുട്ട്",
+      "fillAllFields": "ദയവായി എല്ലാ ഫീൽഡുകളും പൂരിപ്പിക്കുക.",
+      "landAcresInvalid": "ഭൂമിയുടെ ഏക്കർ കൃത്യമായ ഒരു പോസിറ്റീവ് സംഖ്യയായിരിക്കണം.",
+      "noRecommendations": "വിള ശുപാർശകൾ ലഭ്യമല്ല.",
+      "noCalendarData": "തിരഞ്ഞെടുത്ത വിളയ്ക്ക് കലണ്ടർ ഡാറ്റ ലഭ്യമല്ല.",
+      "enterCropName": "ദയവായി ഒരു കൃഷിയുടെ പേര് നൽകുക.",
+      "anErrorOccurred": "ഒരു പിഴവ് സംഭവിച്ചു. വീണ്ടും ശ്രമിക്കുക."
     },
     "success": {
-      "recommendationsGenerated": "Fertilizer recommendations generated successfully",
-      "calendarGenerated": "Crop calendar generated successfully"
+      "recommendationsGenerated": "വള ശുപാർശകൾ വിജയകരമായി സൃഷ്ടിച്ചു",
+      "calendarGenerated": "വിള കലണ്ടർ വിജയകരമായി തയ്യാറാക്കി"
     },
     "results": {
-      "cropRecommendations": "Crop Recommendations",
-      "reason": "Reason for Recommendations",
-      "recommendations": "Recommended Crops",
-      "regionSeason": "Region and Season",
-      "region": "Region",
-      "season": "Season",
-      "weatherConditions": "Weather Conditions",
-      "weatherPlaceholder": "Weather Information",
-      "noWeatherData": "Weather data not available.",
-      "calendarFor": "Crop Calendar for {{crop}}",
-      "duration": "Duration",
-      "weeks": "Weeks",
-      "weatherSummary": "Weather Summary",
-      "week": "Week",
+      "cropRecommendations": "വിള ശുപാർശകൾ",
+      "reason": "ശുപാർശ ചെയ്യാനുള്ള കാരണം",
+      "recommendations": "ശുപാർശ ചെയ്യുന്ന വിളകൾ",
+      "regionSeason": "മേഖലയും സീസണും",
+      "region": "മേഖല",
+      "season": "സീസൺ",
+      "weatherConditions": "കാലാവസ്ഥാ വ്യവസ്ഥകൾ",
+      "weatherPlaceholder": "കാലാവസ്ഥാ വിവരങ്ങൾ",
+      "noWeatherData": "കാലാവസ്ഥാ വിവരങ്ങൾ ലഭ്യമല്ല.",
+      "calendarFor": "{{crop}}-നുള്ള വിള കലണ്ടർ",
+      "duration": "കാലയളവ്",
+      "weeks": "ആഴ്ചകൾ",
+      "weatherSummary": "കാലാവസ്ഥാ സംഗ്രഹം",
+      "week": "ആഴ്ച",
       "table": {
-        "crop": "Crop",
-        "totalYield": "Total Yield",
-        "yieldPerAcre": "Yield per Acre",
-        "risk": "Risk",
-        "action": "Action"
+        "crop": "വിള",
+        "totalYield": "ആകെ വിളവ്",
+        "yieldPerAcre": "ഏക്കറിന് ലഭിക്കുന്ന വിളവ്",
+        "risk": "സാധ്യതയുള്ള നഷ്ടം",
+        "action": "നടപടി"
       },
-      "seasonWindows": "Season windows",
-      "nationalTypical": "National typical, local KVK may differ",
-      "landSize": "Land size",
-      "acres": "acres",
-      "sowMonths": "Sow",
-      "harvestMonths": "Harvest"
+      "seasonWindows": "സീസൺ കാലയളവ്",
+      "nationalTypical": "ദേശീയ ശരാശരി, പ്രാദേശിക കെ.വി.കെ (KVK) അനുസരിച്ച് വ്യത്യാസപ്പെടാം",
+      "landSize": "ഭൂമിയുടെ വിസ്തൃതി",
+      "acres": "ഏക്കർ",
+      "sowMonths": "വിത്തു പാകേണ്ടത്",
+      "harvestMonths": "വിളവെടുപ്പ്"
     },
     "tabs": {
-      "suggest": "Suggest Crops",
-      "calendar": "Crop Calendar"
+      "suggest": "വിളകൾ നിർദ്ദേശിക്കുക",
+      "calendar": "വിള കലണ്ടർ"
     }
   },
   "documents": {
-    "header": "Documents",
+    "header": "രേഖകൾ",
     "tabs": {
-      "myDocs": "MyDocs",
-      "translate": "Translate"
+      "myDocs": "എന്റെ രേഖകൾ",
+      "translate": "പരിഭാഷപ്പെടുത്തുക"
     },
     "upload": {
-      "description": "Upload your documents here.",
-      "noFileSelected": "No file selected",
-      "uploadButton": "Upload",
-      "loading": "Loading.."
+      "description": "നിങ്ങളുടെ രേഖകൾ ഇവിടെ അപ്‌ലോഡ് ചെയ്യുക.",
+      "noFileSelected": "പ്രമാണങ്ങളൊന്നും തിരഞ്ഞെടുത്തിട്ടില്ല",
+      "uploadButton": "അപ്‌ലോഡ് ചെയ്യുക",
+      "loading": "ലോഡ് ചെയ്യുന്നു.."
     },
     "previousDocs": {
-      "title": "'s Previous Documents"
+      "title": "'ന്റെ മുൻകാല രേഖകൾ"
     },
     "translate": {
-      "title": "Translate Document",
-      "description": "Choose a document to translate.",
-      "button": "Translate",
-      "translating": "Translating..",
-      "noFileSelected": "No file selected",
-      "translatedDocument": "Translated Document"
+      "title": "പ്രമാണം പരിഭാഷപ്പെടുത്തുക",
+      "description": "പരിഭാഷപ്പെടുത്താൻ ഒരു പ്രമാണം തിരഞ്ഞെടുക്കുക.",
+      "button": "പരിഭാഷപ്പെടുത്തുക",
+      "translating": "പരിഭാഷപ്പെടുത്തുന്നു..",
+      "noFileSelected": "പ്രമാണങ്ങളൊന്നും തിരഞ്ഞെടുത്തിട്ടില്ല",
+      "translatedDocument": "പരിഭാഷപ്പെടുത്തിയ പ്രമാണം"
     },
     "alerts": {
       "invalidFile": {
-        "title": "Invalid File",
-        "message": "Only PDF files are allowed."
+        "title": "അസാധുവായ പ്രമാണം",
+        "message": "PDF ഫയലുകൾ മാത്രമേ അനുവദിക്കൂ."
       },
       "docNotSelected": {
-        "title": "Document not selected",
-        "message": "Please select a document first"
+        "title": "പ്രമാണം തിരഞ്ഞെടുത്തിട്ടില്ല",
+        "message": "ദയവായി ആദ്യം ഒരു പ്രമാണം തിരഞ്ഞെടുക്കുക"
       },
       "uploadSuccess": {
-        "title": "Document uploaded",
-        "message": "Document has been uploaded successfully"
+        "title": "പ്രമാണം അപ്‌ലോഡ് ചെയ്തു",
+        "message": "പ്രമാണം വിജയകരമായി അപ്‌ലോഡ് ചെയ്തു"
       },
       "uploadFailed": {
-        "title": "Document uploading failed",
-        "message": "Failed to upload document"
+        "title": "പ്രമാണം അപ്‌ലോഡ് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു",
+        "message": "പ്രമാണം അപ്‌ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല"
       },
       "viewFailed": {
-        "title": "View Failed",
-        "message": "Unable to open document"
+        "title": "കാണാൻ കഴിഞ്ഞില്ല",
+        "message": "പ്രമാണം തുറക്കാൻ കഴിയുന്നില്ല"
       },
       "fileFormatFailed": {
-        "title": "File format failed",
-        "message": "Only PDF document is allowed"
+        "title": "ഫയൽ ഫോർമാറ്റ് പരാജയപ്പെട്ടു",
+        "message": "PDF പ്രമാണങ്ങൾ മാത്രമേ അനുവദിക്കൂ"
       },
       "translateNotSelected": {
-        "title": "Document not selected",
-        "message": "Please select a document to translate"
+        "title": "പ്രമാണം തിരഞ്ഞെടുത്തിട്ടില്ല",
+        "message": "പരിഭാഷപ്പെടുത്താൻ ദയവായി ഒരു പ്രമാണം തിരഞ്ഞെടുക്കുക"
       },
       "translateSuccess": {
-        "title": "Translation Successful",
-        "message": "Document has been translated"
+        "title": "പരിഭാഷ വിജയകരമാണ്",
+        "message": "പ്രമാണം പരിഭാഷപ്പെടുത്തിയിരിക്കുന്നു"
       },
       "translateFailed": {
-        "title": "Translation Failed",
-        "message": "Unable to translate document"
+        "title": "പരിഭാഷ പരാജയപ്പെട്ടു",
+        "message": "പ്രമാണം പരിഭാഷപ്പെടുത്താൻ കഴിഞ്ഞില്ല"
       }
     }
   },
-  "voice": "Tap here to listen to the information.",
+  "voice": "വിവരങ്ങൾ കേൾക്കാൻ ഇവിടെ ടാപ്പ് ചെയ്യുക.",
   "waterManagement": {
-    "title": "Water Management",
-    "description": "Plan your irrigation schedule based on crop type, field size, and irrigation method for efficient water use.",
+    "title": "ജല മാനേജ്മെന്റ്",
+    "description": "ഫലപ്രദമായി വെള്ളം ഉപയോഗിക്കുന്നതിനായി വിളയുടെ തരം, വയലിന്റെ വലിപ്പം, നനയ്ക്കുന്ന രീതി എന്നിവ അടിസ്ഥാനമാക്കി ജലസേചന ഷെഡ്യൂൾ ആസൂത്രണം ചെയ്യുക.",
     "fields": {
-      "crop": "Crop Name",
-      "fieldSize": "Field Size (Acres)",
-      "irrigationMethod": "Select Irrigation Method"
+      "crop": "വിളയുടെ പേര്",
+      "fieldSize": "വയലിന്റെ വിസ്തൃതി (ഏക്കറിൽ)",
+      "irrigationMethod": "ജലസേചന രീതി തിരഞ്ഞെടുക്കുക"
     },
     "buttons": {
-      "loading": "Loading...",
-      "getPlan": "Get Irrigation Plan"
+      "loading": "ലഭ്യമാക്കിക്കൊണ്ടിരിക്കുന്നു...",
+      "getPlan": "ജലസേചന പദ്ധതി ലഭിക്കുക"
     },
     "results": {
-      "error": "Error",
-      "noInstructions": "Please fill all fields to get the irrigation plan.",
-      "success": "Success",
-      "successMessage": "Irrigation plan generated successfully.",
-      "errorOccurred": "An error occurred while fetching the plan.",
-      "totalWater": "Total Water"
+      "error": "പിശക്",
+      "noInstructions": "ജലസേചന പദ്ധതി ലഭിക്കുന്നതിന് ദയവായി എല്ലാ വിവരങ്ങളും പൂരിപ്പിക്കുക.",
+      "success": "വിജയകരമാണ്",
+      "successMessage": "ജലസേചന പദ്ധതി വിജയകരമായി തയ്യാറാക്കി.",
+      "errorOccurred": "പദ്ധതി ലഭ്യമാക്കുന്നതിൽ ഒരു പിഴവ് സംഭവിച്ചു.",
+      "totalWater": "ആകെ ജലം"
     },
     "sections": {
-      "irrigationSchedule": "Irrigation Schedule",
-      "waterSavingTips": "Water-Saving Tips"
+      "irrigationSchedule": "ജലസേചന സമയക്രമം",
+      "waterSavingTips": "ജലസംരക്ഷണ ടിപ്പുകൾ"
     },
-    "disclaimer": "Weather plus advice, not a sensor."
+    "disclaimer": "കാലാവസ്ഥയും ഒപ്പം ഉപദേശങ്ങളും, സെൻസർ അല്ല."
   },
   "marketPrices": {
-    "title": "Market Prices",
-    "description": "View the latest market prices for agricultural commodities across India.",
+    "title": "വിപണി വിലകൾ",
+    "description": "ഇന്ത്യയിലുടനീളമുള്ള കാർഷിക ഉൽപ്പന്നങ്ങളുടെ ഏറ്റവും പുതിയ വിപണി വിലകൾ കാണുക.",
     "filters": {
-      "allStates": "All States",
-      "allDistricts": "All Districts",
-      "allCommodities": "All Commodities",
-      "state": "State",
-      "district": "District",
-      "commodity": "Commodity",
-      "selectState": "Select state",
-      "selectDistrict": "Select district",
-      "selectCommodity": "Select commodity",
-      "search": "Search..."
+      "allStates": "എല്ലാ സംസ്ഥാനങ്ങളും",
+      "allDistricts": "എല്ലാ ജില്ലകളും",
+      "allCommodities": "എല്ലാ ഉൽപ്പന്നങ്ങളും",
+      "state": "സംസ്ഥാനം",
+      "district": "ജില്ല",
+      "commodity": "ഉൽപ്പന്നം",
+      "selectState": "സംസ്ഥാനം തിരഞ്ഞെടുക്കുക",
+      "selectDistrict": "ജില്ല തിരഞ്ഞെടുക്കുക",
+      "selectCommodity": "ഉൽപ്പന്നം തിരഞ്ഞെടുക്കുക",
+      "search": "തിരയുക..."
     },
     "fields": {
-      "commodity": "Commodity",
-      "lastUpdated": "Last Updated",
-      "currentPrice": "Current Price",
-      "minPrice": "Min Price",
-      "modalPrice": "Modal Price",
-      "maxPrice": "Max Price",
-      "priceTrend": "Price Trend",
-      "aiAnalysis": "AI Market Analysis",
-      "tips": "Tips",
-      "liveComment": "Comment on these live rows only"
+      "commodity": "ഉൽപ്പന്നം",
+      "lastUpdated": "അവസാനമായി പുതുക്കിയത്",
+      "currentPrice": "നിലവിലെ വില",
+      "minPrice": "കുറഞ്ഞ വില",
+      "modalPrice": "കൂടുതൽ ഇടപാടുകൾ നടന്ന വില",
+      "maxPrice": "ഉയർന്ന വില",
+      "priceTrend": "വിലയുടെ ട്രെൻഡ്",
+      "aiAnalysis": "AI വിപണി വിശകലനം",
+      "tips": "നുറുങ്ങുകൾ",
+      "liveComment": "ഈ തത്സമയ നിരക്കുകളെക്കുറിച്ച് മാത്രം അഭിപ്രായപ്പെടുക"
     },
     "status": {
       "notAvailable": "N/A",
-      "noData": "No data available",
-      "updatedOn": "Updated on",
-      "commodity": "Commodity",
-      "loading": "Loading market data...",
-      "aiLoading": "Generating AI analysis...",
-      "noChartData": "No price trend data available"
+      "noData": "വിവരങ്ങൾ ലഭ്യമല്ല",
+      "updatedOn": "പുതുക്കിയ തീയതി",
+      "commodity": "ഉൽപ്പന്നം",
+      "loading": "വിപണി വിവരങ്ങൾ ലോഡ് ചെയ്യുന്നു...",
+      "aiLoading": "AI വിശകലനം തയ്യാറാക്കുന്നു...",
+      "noChartData": "വിലകളുടെ ട്രെൻഡ് ഡാറ്റ ലഭ്യമല്ല"
     },
     "errors": {
-      "title": "Error",
-      "message": "Failed to fetch market data. Please try again later.",
-      "fetchFailed": "Failed to fetch data",
-      "noData": "No data available for the selected filters.",
-      "tryChangingFilters": "Try changing your filter options.",
-      "aiNotAvailable": "AI analysis not available at this moment.",
-      "aiFailed": "Unable to generate AI analysis"
+      "title": "പിശക്",
+      "message": "വിപണി വിവരങ്ങൾ ലഭ്യമാക്കുന്നതിൽ പരാജയപ്പെട്ടു. ദയവായി പിന്നീട് വീണ്ടും ശ്രമിക്കുക.",
+      "fetchFailed": "വിവരങ്ങൾ ലഭ്യമാക്കാൻ കഴിഞ്ഞില്ല",
+      "noData": "തിരഞ്ഞെടുത്ത ഫിൽട്ടറുകൾക്കായി വിവരങ്ങൾ ലഭ്യമല്ല.",
+      "tryChangingFilters": "നിങ്ങളുടെ ഫിൽട്ടർ ഓപ്ഷനുകൾ മാറ്റി നോക്കുക.",
+      "aiNotAvailable": "ഈ സമയത്ത് AI വിശകലനം ലഭ്യമല്ല.",
+      "aiFailed": "AI വിശകലനം സൃഷ്ടിക്കാൻ കഴിഞ്ഞില്ല"
     },
     "actions": {
-      "retry": "Retry",
-      "previous": "Prev",
-      "next": "Next"
+      "retry": "വീണ്ടും ശ്രമിക്കുക",
+      "previous": "മുമ്പത്തെ",
+      "next": "അടുത്തത്"
     },
     "pagination": {
-      "page": "Page",
-      "of": "of"
+      "page": "പേജ്",
+      "of": "/"
     },
     "tips": {
-      "comparePrices": "Compare prices across different markets for better deals",
-      "transportCosts": "Check transportation costs before deciding where to sell",
-      "storageOptions": "Consider storage options if current prices are unfavorable",
-      "weatherForecasts": "Stay updated with weather forecasts as they affect prices"
+      "comparePrices": "മികച്ച വിലയ്ക്കായി വിവിധ വിപണികളിലെ വിലകൾ താരതമ്യം ചെയ്യുക",
+      "transportCosts": "എവിടെ വിൽക്കണം എന്ന് തീരുമാനിക്കുന്നതിന് മുൻപ് യാത്രാച്ചെലവ് പരിശോധിക്കുക",
+      "storageOptions": "നിലവിലെ വില അനുകൂലമല്ലെങ്കിൽ സംഭരണ സൗകര്യങ്ങളെക്കുറിച്ച് ചിന്തിക്കുക",
+      "weatherForecasts": "വിലകളെ ബാധിച്ചേക്കാവുന്ന കാലാവസ്ഥാ പ്രവചനങ്ങൾ അറിഞ്ഞിരിക്കുക"
     }
   },
   "logistics": {
@@ -733,7 +733,7 @@
     "unavailable": "जानकारी उपलब्ध नहीं है",
     "emptyTitle": "केवल जीवित पंक्तियाँ",
     "emptyBody": "जानकारी उसी फसल और राज्य की मंडी पंक्तियों से बनती है।",
-    "liveComment": "Comment on these live rows only"
+    "liveComment": "ഈ തത്സമയ നിരക്കുകളെക്കുറിച്ച് മാത്രം അഭിപ്രായപ്പെടുക"
   },
   "header": {
     "back": "തിരികെ"
@@ -836,5 +836,419 @@
     "confirm": "സ്ഥിരീകരിക്കുക",
     "yes": "അതെ",
     "no": "ഇല്ല"
+  },
+  "refined": {
+    "askNila": {
+      "title": "നീലയോട് ചോദിക്കുക",
+      "whatHelps": "ഇന്ന് എന്ത് സഹായമാണ് വേണ്ടത്?",
+      "subtitle": "നിങ്ങളുടെ വിള, കാലാവസ്ഥ, വിപണി വില അല്ലെങ്കിൽ സർക്കാർ സഹായം എന്നിവയെക്കുറിച്ച് ചോദിക്കുക.",
+      "speak": "സംസാരിക്കുക",
+      "type": "ടൈപ്പ് ചെയ്യുക",
+      "speakingLanguage": "സംസാരിക്കുന്ന ഭാഷ",
+      "yourQuestion": "നിങ്ങളുടെ ചോദ്യം",
+      "typePlaceholder": "നിങ്ങളുടെ ചോദ്യം ടൈപ്പ് ചെയ്യുക",
+      "sendQuestion": "ചോദ്യം അയയ്ക്കുക",
+      "editQuestion": "ചോദ്യം തിരുത്തുക",
+      "editWords": "വാക്കുകൾ തിരുത്തുക",
+      "tryAgain": "വീണ്ടും ശ്രമിക്കുക",
+      "nilaAnswer": "നീലയുടെ മറുപടി",
+      "readAloud": "കേൾക്കുക",
+      "stopReading": "വായന നിർത്തുക",
+      "preparingAudio": "ഓഡിയോ തയ്യാറാകുന്നു…",
+      "listening": "കേൾക്കുന്നു",
+      "listeningHint": "സ്വാഭാവികമായി സംസാരിക്കുക. പരിശോധിക്കാൻ തയ്യാറാകുമ്പോൾ നിർത്തുക.",
+      "micOn": "മൈക്ക് ഓൺ ആണ്",
+      "notSentYet": "നിങ്ങളുടെ ചോദ്യം ഇതുവരെ അയച്ചിട്ടില്ല",
+      "stopRecording": "റെക്കോർഡിംഗ് നിർത്തുക",
+      "cancelRecording": "റെക്കോർഡിംഗ് റദ്ദാക്കുക",
+      "tryAQuestion": "ഒരു ചോദ്യം പരീക്ഷിക്കുക",
+      "stayInControl": "നിയന്ത്രണം നിങ്ങളുടെ കൈയിലാണ്",
+      "controlHint": "അയയ്ക്കുന്നതിന് മുമ്പ് പറഞ്ഞ വാക്കുകൾ പരിശോധിക്കുക.",
+      "reviewTitle": "നിങ്ങളുടെ ചോദ്യം പരിശോധിക്കുക",
+      "meantThis": "ഇതാണോ നിങ്ങൾ ഉദ്ദേശിച്ചത്?",
+      "correctWords": "അയയ്ക്കുന്നതിന് മുമ്പ് വാക്കുകൾ തിരുത്തുക.",
+      "yourWords": "നിങ്ങളുടെ വാക്കുകൾ",
+      "promptCropTitle": "ഈ വിള എങ്ങനെ പരിപാലിക്കാം?",
+      "promptCropDesc": "നിങ്ങളുടെ വിളയും കാണുന്ന ലക്ഷണങ്ങളും പറയുക",
+      "promptPriceTitle": "വിപണി വില എത്രയാണ്?",
+      "promptPriceDesc": "വിളയും വിപണിയും തിരഞ്ഞെടുക്കുക",
+      "promptSchemeTitle": "ഏതൊക്കെ പദ്ധതികൾക്ക് എനിക്ക് അപേക്ഷിക്കാം?",
+      "promptSchemeDesc": "നിങ്ങളുടെ സംസ്ഥാനവും കൃഷിയിട വിവരങ്ങളും ഉപയോഗിക്കുക",
+      "matchQuestion": "എന്റെ ചോദ്യത്തിന്റെ ഭാഷയിൽ",
+      "answerLanguage": "ഉത്തരത്തിന്റെ ഭാഷ",
+      "mixedHint": "നിങ്ങൾക്ക് ഭാഷകൾ മാറ്റി ഉപയോഗിക്കാം. അയക്കുന്നതിന് മുൻപ് വാക്കുകൾ പരിശോധിക്കുക.",
+      "backgroundStopped": "ആപ്പ് പശ്ചാത്തലത്തിൽ ആയിരുന്നപ്പോൾ റെക്കോർഡിംഗ് നിന്നുപോയി. വീണ്ടും ശ്രമിക്കുക അല്ലെങ്കിൽ ടൈപ്പ് ചെയ്യുക.",
+      "connectionNeeded": "ശബ്ദത്തിന് ഇന്റർനെറ്റ് കണക്ഷൻ ആവശ്യമാണ്. നിങ്ങളുടെ ചോദ്യം ഇപ്പോൾ ടൈപ്പ് ചെയ്ത് പിന്നീട് അയക്കുക.",
+      "startingMic": "മൈക്രോഫോൺ ആരംഭിക്കുന്നു...",
+      "transcribing": "എഴുതിയെടുക്കുന്നു...",
+      "noSpeech": "സംസാരിച്ചത് കേൾക്കാൻ കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക അല്ലെങ്കിൽ നിങ്ങളുടെ ചോദ്യം ടൈപ്പ് ചെയ്യുക.",
+      "retrySeconds": "{{seconds}} സെക്കൻഡിന് ശേഷം വീണ്ടും ശ്രമിക്കുക.",
+      "sending": "ചോദ്യം അയക്കുന്നു...",
+      "emptyAnswer": "നിലയ്ക്ക് ഉത്തരം ലഭിച്ചില്ല. നിങ്ങൾക്ക് വീണ്ടും ശ്രമിക്കാം.",
+      "feedMarket": "ചന്തവിലകൾ",
+      "feedWeather": "കാലാവസ്ഥ",
+      "unavailableFeeds": "ലഭ്യമല്ലാത്ത ഫീഡുകൾ: {{feeds}}.",
+      "followUp": {
+        "crop": "ഈ വിളയ്ക്കായി ഞാൻ അടുത്തതായി എന്താണ് പരിശോധിക്കേണ്ടത്?",
+        "document": "രേഖ ഞാൻ ശരിയായി മനസ്സിലാക്കിയോ എന്ന് എനിക്ക് എങ്ങനെ പരിശോധിക്കാം?",
+        "market": "ഈ റിപ്പോർട്ട് ചെയ്ത ചന്തവിലകൾ എനിക്ക് എന്ത് സൂചനയാണ് നൽകുന്നത്?",
+        "scheme": "എനിക്ക് അർഹതയുണ്ടോ എന്ന് എങ്ങനെ പരിശോധിക്കാം, എവിടെയാണ് അപേക്ഷിക്കേണ്ടത്?",
+        "soil": "ഈ പോഷക മാർഗ്ഗനിർദ്ദേശം നടപ്പിലാക്കുന്നതിന് മുൻപ് ഞാൻ എന്തൊക്കെ പരിശോധിക്കണം?",
+        "storage": "ഈ വിള സുരക്ഷിതമായി സൂക്ഷിക്കാൻ ഞാൻ അടുത്തതായി എന്തുചെയ്യണം?",
+        "weather": "പ്രാദേശിക കാലാവസ്ഥ എന്റെ കൃഷിയെ എങ്ങനെ ബാധിക്കും?",
+        "water": "നനയ്ക്കുന്നതിന് മുൻപ് ഞാൻ എന്താണ് പരിശോധിക്കേണ്ടത്?"
+      }
+    },
+    "cropCare": {
+      "takePhoto": "ഫോട്ടോ എടുക്കുക",
+      "takeAnotherPhoto": "മറ്റൊരു ഫോട്ടോ എടുക്കുക",
+      "choosePhoto": "ഫോട്ടോ തിരഞ്ഞെടുക്കുക",
+      "chooseAnotherPhoto": "മറ്റൊരു ഫോട്ടോ തിരഞ്ഞെടുക്കുക",
+      "reviewPhoto": "നിങ്ങളുടെ ഫോട്ടോ പരിശോധിക്കുക",
+      "checkPhoto": "ഈ ഫോട്ടോ പരിശോധിക്കുക",
+      "checkingPhoto": "ഫോട്ടോ പരിശോധിക്കുന്നു…",
+      "closerLook": "വിള അടുത്തുനിന്ന് കാണുക",
+      "closerLookHint": "പകൽ വെളിച്ചത്തിൽ ബാധിച്ച ഇലയുടെ വ്യക്തമായ ഫോട്ടോ എടുക്കുക.",
+      "resultTitle": "വിള ഫോട്ടോ പരിശോധന",
+      "plant": "ചെടി",
+      "possibleIssue": "സാധ്യമായ പ്രശ്നം",
+      "leafCondition": "ഇലയുടെ അവസ്ഥ",
+      "askNila": "ഇതിനെക്കുറിച്ച് നീലയോട് ചോദിക്കുക"
+    },
+    "market": {
+      "askNila": "ഇതിനെക്കുറിച്ച് നീലയോട് ചോദിക്കുക"
+    },
+    "homeTools": {
+      "Documents": {
+        "title": "രേഖകൾ",
+        "description": "സൂക്ഷിക്കുക & വിവർത്തനം ചെയ്യുക"
+      },
+      "CropCare": {
+        "description": "ഒരു വിളയുടെ ഫോട്ടോ പരിശോധിക്കുക",
+        "title": "വിള പരിപാലനം"
+      },
+      "FarmMonitoring": {
+        "title": "നിങ്ങളുടെ കൃഷിയിടം",
+        "description": "പ്ലോട്ട് വിവരങ്ങളും നിരീക്ഷണവും"
+      },
+      "AskNila": {
+        "description": "സംസാരിക്കുക അല്ലെങ്കിൽ ടൈപ്പ് ചെയ്യുക",
+        "title": "നിലയോട് ചോദിക്കുക"
+      },
+      "Market": {
+        "title": "വിപണി",
+        "description": "വിലകളും താരതമ്യങ്ങളും അടുത്തുള്ള കടകളും"
+      },
+      "Schemes": {
+        "title": "പദ്ധതികൾ",
+        "description": "സർക്കാർ പിന്തുണ"
+      },
+      "CropPlanning": {
+        "title": "വിള ആസൂത്രണം",
+        "description": "സീസണുകളും കലണ്ടറും"
+      },
+      "WaterSoil": {
+        "title": "വെള്ളവും മണ്ണും",
+        "description": "നനവും പോഷകങ്ങളും"
+      },
+      "AfterHarvest": {
+        "title": "വിളവെടുപ്പിന് ശേഷം",
+        "description": "സംഭരണവും ഗതാഗതവും"
+      },
+      "News": {
+        "title": "കൃഷി വാർത്തകൾ",
+        "description": "വാർത്തകളും ഔദ്യോഗിക അറിയിപ്പുകളും"
+      },
+      "profile": "പ്രൊഫൈലും ക്രമീകരണങ്ങളും",
+      "makeFarm": "നിങ്ങളുടെ ഫാമിൽ ഇത് ചെയ്യൂ"
+    },
+    "copy": {
+      "checkACropPhoto": "ഒരു വിളയുടെ ഫോട്ടോ പരിശോധിക്കുക",
+      "yourFarm": "നിങ്ങളുടെ കൃഷിയിടം",
+      "speakOrType": "സംസാരിക്കുക അല്ലെങ്കിൽ ടൈപ്പ് ചെയ്യുക",
+      "aLittleGuidanceABetterFarmingDay": "ചെറിയൊരു മാർഗ്ഗനിർദ്ദേശം. മെച്ചപ്പെട്ടൊരു കൃഷി ദിവസം.",
+      "cropCareMarketInformationAndPracticalHelpIn": "വിള പരിചരണം, വിപണി വിവരങ്ങൾ, പ്രായോഗിക സഹായം എന്നിവ ഒരിടത്ത്.",
+      "askInTheLanguageYouUse": "നിങ്ങൾ ഉപയോഗിക്കുന്ന ഭാഷയിൽ ചോദിക്കുക",
+      "findYourNextStepInTheField": "പാടശേഖരത്തിലെ അടുത്ത ഘട്ടം കണ്ടെത്തുക",
+      "builtForFarmersAcrossIndia": "ഇന്ത്യയിലെ കർഷകർക്കായി നിർമ്മിച്ചത്",
+      "createYourAccount": "നിങ്ങളുടെ അക്കൗണ്ട് സൃഷ്ടിക്കുക",
+      "welcomeBack": "സ്വാഗതം",
+      "keepYourFarmDetailsAndGuidanceTogether": "നിങ്ങളുടെ കൃഷിസ്ഥലത്തിന്റെ വിവരങ്ങളും നിർദ്ദേശങ്ങളും ഒരുമിച്ച് സൂക്ഷിക്കുക.",
+      "logInToContinueWithYourFarm": "നിങ്ങളുടെ കൃഷിസ്ഥലവുമായി മുന്നോട്ട് പോകാൻ ലോഗിൻ ചെയ്യുക.",
+      "name": "പേര്",
+      "yourName": "നിങ്ങളുടെ പേര്",
+      "enterYourEmail": "നിങ്ങളുടെ ഇമെയിൽ നൽകുക",
+      "createAPassword": "ഒരു പാസ്‌വേഡ് സൃഷ്ടിക്കുക",
+      "enterYourPassword": "നിങ്ങളുടെ പാസ്‌വേഡ് നൽകുക",
+      "creatingAccount": "അക്കൗണ്ട് സൃഷ്ടിക്കുന്നു…",
+      "loggingIn": "ലോഗിൻ ചെയ്യുന്നു…",
+      "alreadyHaveAnAccountLogIn": "ഇതിനകം അക്കൗണ്ട് ഉണ്ടോ? ലോഗിൻ ചെയ്യുക",
+      "createAnAccount": "ഒരു അക്കൗണ്ട് സൃഷ്ടിക്കുക",
+      "newToNilaShoshsho": "നീല ശോഷ്ശോയിൽ പുതിയതാണോ?",
+      "yourProfile": "നിങ്ങളുടെ പ്രൊഫൈൽ",
+      "photoPersonalDetailsAndLanguages": "ഫോട്ടോ, വ്യക്തിഗത വിവരങ്ങൾ, ഭാഷകൾ",
+      "carrierApprovalRequired": "കരിയർ അനുമതി ആവശ്യമാണ്",
+      "aStaffReviewIsNeededBeforeYouCan": "പിക്കപ്പുകൾ കാണുന്നതിനോ സ്വീകരിക്കുന്നതിനോ മുമ്പ് ജീവനക്കാരുടെ പരിശോധന ആവശ്യമാണ്.",
+      "yourFarmAndWork": "നിങ്ങളുടെ കൃഷിയിടവും ജോലിയും",
+      "myFarms": "എന്റെ കൃഷിയിടങ്ങൾ",
+      "cropsLocationsAndSowingDates": "വിളകൾ, സ്ഥലങ്ങൾ, വിതച്ച തീയതികൾ",
+      "uploadViewAndTranslate": "അപ്‌ലോഡ് ചെയ്യുക, കാണുക, വിവർത്തനം ചെയ്യുക",
+      "transportJobs": "ട്രാൻസ്പോർട്ട് ജോലികൾ",
+      "postOrAcceptAPickup": "ഒരു പിക്കപ്പ് പോസ്റ്റ് ചെയ്യുക അല്ലെങ്കിൽ സ്വീകരിക്കുക",
+      "staffReview": "ജീവനക്കാരുടെ പരിശോധന",
+      "forAuthorizedReviewers": "അംഗീകൃത പരിശോധകർക്കായി",
+      "preferences": " മുൻഗണനകൾ",
+      "language": "ഭാഷ",
+      "appLanguageAndVoice": "ആപ്പ് ഭാഷയും ശബ്ദവും",
+      "changeYourAccountPassword": "നിങ്ങളുടെ അക്കൗണ്ട് പാസ്‌വേഡ് മാറ്റുക",
+      "chooseWhichUpdatesYouReceive": "നിങ്ങൾക്ക് ലഭിക്കേണ്ട അപ്‌ഡേറ്റുകൾ തിരഞ്ഞെടുക്കുക",
+      "loggingOut": "ലോഗ് ഔട്ട് ചെയ്യുന്നു…",
+      "logOut": "ലോഗ് ഔട്ട് ചെയ്യുക",
+      "photoOrIllustrationIsOptional": "ഫോട്ടോയോ ചിത്രീകരണമോ ഓപ്ഷണൽ ആണ്",
+      "editProfile": "പ്രൊഫൈൽ എഡിറ്റ് ചെയ്യുക",
+      "yourPictureYourChoice": "നിങ്ങളുടെ ചിത്രം, നിങ്ങളുടെ ഇഷ്ടം",
+      "useInitialsChooseAnIllustrationOrUploadA": "പേരിന്റെ ആദ്യാക്ഷരങ്ങൾ ഉപയോഗിക്കുക, ഒരു ചിത്രീകരണം തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ ഒരു ഫോട്ടോ അപ്‌ലോഡ് ചെയ്യുക. നിങ്ങളുടെ ഭാഷ ഒരിക്കലും നിങ്ങളുടെ രൂപം തിരഞ്ഞെടുക്കുന്നില്ല.",
+      "changePicture": "ചിത്രം മാറ്റുക",
+      "initialsIllustrationOrPhoto": "ആദ്യാക്ഷരങ്ങൾ, ചിത്രീകരണം അല്ലെങ്കിൽ ഫോട്ടോ",
+      "personalDetails": "വ്യക്തിഗത വിവരങ്ങൾ",
+      "accountRole": "അക്കൗണ്ട് റോൾ",
+      "select": "തിരഞ്ഞെടുക്കുക",
+      "dateOfBirth": "ജനന തീയതി",
+      "ddMmYyyy": "DD / MM / YYYY",
+      "aLittleAboutYourFarm": "നിങ്ങളുടെ കൃഷിയിടത്തെക്കുറിച്ച് അല്പം",
+      "languagesAndAddress": "ഭാഷകളും വിലാസവും",
+      "editSpokenLanguagesAndLocation": "സംസാരിക്കുന്ന ഭാഷകളും സ്ഥാനവും എഡിറ്റ് ചെയ്യുക",
+      "languagesYouSpeak": "നിങ്ങൾ സംസാരിക്കുന്ന ഭാഷകൾ",
+      "findingLocation": "സ്ഥലം കണ്ടെത്തുന്നു…",
+      "useCurrentLocation": "നിലവിലെ സ്ഥലം ഉപയോഗിക്കുക",
+      "locationCapturedSaveChangesToUseItFor": "സ്ഥലം എടുത്തു. കൃഷിസ്ഥല മാർഗ്ഗനിർദ്ദേശത്തിനായി ഇത് ഉപയോഗിക്കാൻ മാറ്റങ്ങൾ സംരക്ഷിക്കുക.",
+      "optionalDetails": "ഓപ്ഷണൽ വിവരങ്ങൾ",
+      "socialLinksAndVerificationDetails": "സോഷ്യൽ ലിങ്കുകളും സ്ഥിരീകരണ വിവരങ്ങളും",
+      "socialLinks": "സോഷ്യൽ ലിങ്കുകൾ",
+      "verifiedAccount": "സ്ഥിരീകരിച്ച അക്കൗണ്ട്",
+      "verificationDetails": "സ്ഥിരീകരണ വിവരങ്ങൾ",
+      "governmentIdType": "സർക്കാർ ഐഡി തരം",
+      "governmentIdNumber": "സർക്കാർ ഐഡി നമ്പർ",
+      "reloadingReplacesTheChangesYouHaveEnteredOn": "റീലോഡ് ചെയ്യുന്നത് ഈ സ്ക്രീനിൽ നിങ്ങൾ നൽകിയ മാറ്റങ്ങൾക്ക് പകരമാകും.",
+      "reloadSavedProfile": "സംഭരിച്ച പ്രൊഫൈൽ വീണ്ടും ലോഡ് ചെയ്യുക",
+      "saving": "സംരക്ഷിക്കുന്നു…",
+      "saveChanges": "മാറ്റങ്ങൾ സംരക്ഷിക്കുക",
+      "useNilaYourWay": "നിങ്ങളുടെ രീതിയിൽ നീല ഉപയോഗിക്കുക",
+      "chooseTheLanguageYouWantToReadAnd": "നിങ്ങൾക്ക് വായിക്കാനും സംസാരിക്കാനും ആഗ്രഹിക്കുന്ന ഭാഷ തിരഞ്ഞെടുക്കുക.",
+      "appLanguage": "ആപ്പ് ഭാഷ",
+      "voiceLanguage": "ശബ്ദ ഭാഷ",
+      "saveLanguage": "ഭാഷ സംരക്ഷിക്കുക",
+      "yourProfileStaysYours": "നിങ്ങളുടെ പ്രൊഫൈൽ നിങ്ങളുടേത് മാത്രമായി തുടരുന്നു",
+      "changingLanguageDoesNotChangeYourPictureOr": "ഭാഷ മാറ്റുന്നത് നിങ്ങളുടെ ചിത്രത്തെയോ വ്യക്തിഗത വിവരങ്ങളെയോ മാറ്റില്ല.",
+      "addOrRemoveLanguagesInYourProfile": "നിങ്ങളുടെ പ്രൊഫൈലിൽ ഭാഷകൾ ചേർക്കുകയോ നീക്കം ചെയ്യുകയോ ചെയ്യുക",
+      "enterCurrentPassword": "നിലവിലെ പാസ്‌വേഡ് നൽകുക",
+      "enterNewPassword": "പുതിയ പാസ്‌വേഡ് നൽകുക",
+      "confirmPassword": "പാസ്‌വേഡ് സ്ഥിരീകരിക്കുക",
+      "enterItAgain": "ഇത് വീണ്ടും നൽകുക",
+      "updating": "അപ്ഡേറ്റ് ചെയ്യുന്നു…",
+      "yourPicture": "നിങ്ങളുടെ ചിത്രം",
+      "makeItYours": "ഇത് നിങ്ങളുടേതാക്കുക",
+      "keepYourInitialsChooseAnIllustrationOrUse": "നിങ്ങളുടെ ആദ്യാക്ഷരങ്ങൾ സൂക്ഷിക്കുക, ഒരു ചിത്രീകരണം തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ ഒരു ഫോട്ടോ ഉപയോഗിക്കുക.",
+      "useInitials": "ആദ്യാക്ഷരങ്ങൾ ഉപയോഗിക്കുക",
+      "selected": "തിരഞ്ഞെടുത്തു",
+      "artworkUnavailable": "ആർട്ട് വർക്ക് ലഭ്യമല്ല",
+      "usePhoto": "ഫോട്ടോ ഉപയോഗിക്കുക",
+      "useSavedPhoto": "സംഭരിച്ച ഫോട്ടോ ഉപയോഗിക്കുക",
+      "uploadAPhoto": "ഒരു ഫോട്ടോ അപ്‌ലോഡ് ചെയ്യുക",
+      "youCanChangeYourPictureAtAnyTime": "നിങ്ങൾക്ക് എപ്പോൾ വേണമെങ്കിലും നിങ്ങളുടെ ചിത്രം മാറ്റാം. ആദ്യാക്ഷരങ്ങളും ചിത്രീകരണങ്ങളും ഈ ഉപകരണത്തിൽ സംരക്ഷിക്കപ്പെടുന്നു.",
+      "savePicture": "ചിത്രം സംരക്ഷിക്കുക",
+      "chooseYourUpdates": "നിങ്ങളുടെ അപ്‌ഡേറ്റുകൾ തിരഞ്ഞെടുക്കുക",
+      "turnOnOnlyTheInformationYouWant": "നിങ്ങൾക്ക് ആവശ്യമുള്ള വിവരങ്ങൾ മാത്രം ഓണാക്കുക.",
+      "yourChoice": "നിങ്ങളുടെ ഇഷ്ടം",
+      "youCanChangeThesePreferencesAtAnyTime": "നിങ്ങൾക്ക് എപ്പോൾ വേണമെങ്കിലും ഈ മുൻഗണനകൾ മാറ്റാം. അവ ഈ ഉപകരണത്തിൽ സംരക്ഷിക്കപ്പെടുന്നു. വിളകളും മാർക്കറ്റ് ഡെലിവറിയും സേവന പിന്തുണ ആവശ്യമാണ്.",
+      "savePreferences": "മുൻഗണനകൾ സംരക്ഷിക്കുക",
+      "yourFarmUpdates": "നിങ്ങളുടെ കൃഷിയിട അപ്‌ഡേറ്റുകൾ",
+      "noUpdatesYet": "അപ്‌ഡേറ്റുകൾ ഒന്നും ഇതുവരെയില്ല",
+      "addYourFarmToReceiveRelevantWeatherAnd": "പ്രസക്തമായ കാലാവസ്ഥയും വിള വിവരങ്ങളും ലഭിക്കുന്നതിന് നിങ്ങളുടെ കൃഷിയിടം ചേർക്കുക.",
+      "addYourFarm": "നിങ്ങളുടെ കൃഷിയിടം ചേർക്കുക",
+      "unread": "വായിക്കാത്തത്",
+      "rainAndWindGuidance": "മഴയും കാറ്റും സംബന്ധിച്ച മാർഗ്ഗനിർദ്ദേശം",
+      "cropMonitoring": "വിള നിരീക്ഷണം",
+      "updatesWhenAUsableObservationIsAvailable": "ഉപയോഗപ്രദമായ നിരീക്ഷണം ലഭ്യമാകുമ്പോൾ അപ്‌ഡേറ്റുകൾ",
+      "markets": "മാർക്കറ്റുകൾ",
+      "updatesForTheMarketsYouFollow": "നിങ്ങൾ പിന്തുടരുന്ന മാർക്കറ്റുകൾക്കായുള്ള അപ്‌ഡേറ്റുകൾ",
+      "youChooseWhichUpdatesToReceiveInPreferences": "മുൻഗണനകളിൽ ഏതൊക്കെ അപ്‌ഡേറ്റുകൾ ലഭിക്കണമെന്ന് നിങ്ങൾ തിരഞ്ഞെടുക്കുന്നു.",
+      "preferTyping": "ടൈപ്പ് ചെയ്യാൻ താല്പര്യപ്പെടുന്നുവോ?",
+      "switchToAWrittenQuestion": "എഴുതിയ ചോദ്യത്തിലേക്ക് മാറുക",
+      "liveDataIsUnavailable": "ലൈവ് ഡാറ്റ ലഭ്യമല്ല",
+      "yourQuestionIsSafeHere": "നിങ്ങളുടെ ചോദ്യം ഇവിടെ സുരക്ഷിതമാണ്",
+      "yourQuestionIsSavedHereYouCanTry": "നിങ്ങളുടെ ചോദ്യം ഇവിടെ സംരക്ഷിച്ചിരിക്കുന്നു. നിങ്ങൾക്ക് പിന്നീട് വീണ്ടും ശ്രമിക്കാം അല്ലെങ്കിൽ അത് എഡിറ്റ് ചെയ്യാം.",
+      "weCouldNotGetAnAnswerYouCan": "ഞങ്ങൾക്ക് ഉത്തരം ലഭിച്ചില്ല. നിങ്ങൾക്ക് വീണ്ടും ശ്രമിക്കാം അല്ലെങ്കിൽ ചോദ്യം മാറ്റാം.",
+      "recordAgain": "വീണ്ടും റെക്കോർഡ് ചെയ്യുക",
+      "replaceThisRecording": "ഈ റെക്കോർഡിംഗ് മാറ്റുക",
+      "youCanChangeTheCropOrMarketIn": "നിങ്ങളുടെ ചോദ്യത്തിലെ വിളയോ മാർക്കറ്റോ മാറ്റാവുന്നതാണ്.",
+      "askNilaNeedsYourAttention": "നീലയോട് ചോദിക്കുക എന്നതിന് നിങ്ങളുടെ ശ്രദ്ധ ആവശ്യമാണ്",
+      "telephoneCallbackPilot": "ടെലിഫോൺ കോൾബാക്ക് പൈലറ്റ്",
+      "requestOneCallOnYourEnrolledNumber": "നിങ്ങൾ നൽകിയ നമ്പറിലേക്ക് ഒരു കോൾ ആവശ്യപ്പെടുക",
+      "weCannotIdentifyThisReliably": "ഇത് കൃത്യമായി തിരിച്ചറിയാൻ ഞങ്ങൾക്ക് കഴിഞ്ഞില്ല",
+      "thisPhotoDidNotGiveAClearEnough": "ഈ ഫോട്ടോയിൽ നിന്ന് വ്യക്തമായ ഫലം ലഭിച്ചില്ല. രോഗനിർണ്ണയം നടത്തിയിട്ടില്ല.",
+      "tryAClearerPhoto": "വ്യക്തമായ മറ്റൊരു ഫോട്ടോ ശ്രമിക്കുക",
+      "photographTheAffectedLeafInDaylightKeepIt": "രോഗബാധയുള്ള ഇല പകൽ വെളിച്ചത്തിൽ ഫോട്ടോയെടുക്കുക. വ്യക്തതയോടെ ഫ്രെയിം നിറഞ്ഞുനിൽക്കുന്ന രീതിയിൽ എടുക്കുക.",
+      "couldNotOpenAPhoto": "ഫോട്ടോ തുറക്കാൻ കഴിഞ്ഞില്ല",
+      "getLocalHelp": "പ്രാദേശിക സഹായം തേടുക",
+      "askYourLocalAgriculturalExtensionCentre": "നിങ്ങളുടെ അടുത്തുള്ള കൃഷിഭവനുമായി ബന്ധപ്പെടുക",
+      "keepTheOriginalPhotoToShowAnExpert": "ഒരു വിദഗ്ദ്ധനെ കാണിക്കാൻ ഒറിജിനൽ ഫോട്ടോ സൂക്ഷിക്കുക.",
+      "source": "ഉറവിടം:",
+      "beforeYouSend": "അയക്കുന്നതിന് മുൻപ്",
+      "chooseAClearPictureOfTheAffectedLeaf": "രോഗബാധയുള്ള ഇലയുടെ വ്യക്തമായ ഒരു ചിത്രം തിരഞ്ഞെടുക്കുക. പരിശോധന നടത്തുമ്പോൾ മാത്രം അത് അയക്കുക.",
+      "whatHappensNext": "അടുത്തതായി എന്ത് സംഭവിക്കും",
+      "reviewYourPhotoThenSeeWhatCanBe": "നിങ്ങളുടെ ഫോട്ടോ പരിശോധിച്ച്, എന്താണ് കണ്ടെത്താനായതെന്നും അടുത്ത ഘട്ടങ്ങൾ എന്തൊക്കെയാണെന്നും കാണുക. ഉറപ്പില്ലാത്ത ഫലങ്ങൾ വ്യക്തമാക്കുന്നതാണ്.",
+      "previousCropChecks": "മുൻകാല വിള പരിശോധനകൾ",
+      "yourSavedChecksWillAppearHereWhenCrop": "വിളയുടെ വിവരങ്ങൾ ലഭ്യമാകുമ്പോൾ നിങ്ങൾ സേവ് ചെയ്ത പരിശോധനകൾ ഇവിടെ കാണാം.",
+      "editPlot": "പ്ലോട്ട് എഡിറ്റ് ചെയ്യുക",
+      "addAPlot": "ഒരു പ്ലോട്ട് ചേർക്കുക",
+      "areaInAcres": "വിസ്തീർണ്ണം ഏക്കറിൽ",
+      "sowingDate": "വിത്തിറക്കിയ തീയതി",
+      "yyyyMmDd": "YYYY-MM-DD",
+      "approximatePlotCenter": "പ്ലോട്ടിന്റെ ഏകദേശ മധ്യഭാഗം",
+      "theseCoordinatesAreSavedToYourAccountWith": "ഈ കോർഡിനേറ്റുകൾ നിങ്ങളുടെ അൗണ്ടിലെ ഈ പ്ലോട്ടിനൊപ്പം സേവ് ചെയ്യപ്പെട്ടിരിക്കുന്നു.",
+      "latitude": "അക്ഷാംശം",
+      "longitude": "രേഖാംശം",
+      "useMyCurrentLocation": "എന്റെ നിലവിലുള്ള സ്ഥാനം ഉപയോഗിക്കുക",
+      "connectToSavePlotChanges": "പ്ലോട്ട് മാറ്റങ്ങൾ സേവ് ചെയ്യാൻ കണക്റ്റ് ചെയ്യുക",
+      "savePlotToAccount": "പ്ലോട്ട് അൗണ്ടിൽ സേവ് ചെയ്യുക",
+      "deleteThisPlotFromYourAccount": "നിങ്ങളുടെ അൗണ്ടിൽ നിന്ന് ഈ പ്ലോട്ട് ഡിലീറ്റ് ചെയ്യണോ?",
+      "confirmDeletion": "ഡിലീറ്റ് ചെയ്യുന്നത് സ്ഥിരീകരിക്കുക",
+      "keepPlot": "പ്ലോട്ട് സൂക്ഷിക്കുക",
+      "deletePlot": "പ്ലോട്ട് ഡിലീറ്റ് ചെയ്യുക",
+      "farmerAccountRequired": "കർഷക അൗണ്ട് ആവശ്യമാണ്",
+      "plotManagementIsAvailableForFarmerAccounts": "കർഷക അൗണ്ടുകൾക്കായി പ്ലോട്ട് മാനേജ്മെന്റ് ലഭ്യമാണ്.",
+      "plotUnavailable": "പ്ലോട്ട് ലഭ്യമല്ല",
+      "goBackAndRefreshYourPlots": "തിരികെ പോയി നിങ്ങളുടെ പ്ലോട്ടുകൾ റിഫ്രഷ് ചെയ്യുക.",
+      "savedPlots": "സേവ് ചെയ്ത പ്ലോട്ടുകൾ",
+      "youAreOffline": "നിങ്ങൾ ഓഫ്‌ലൈനിലാണ്",
+      "connectToLoadAndEditYourAccountS": "നിങ്ങളുടെ അൗണ്ടിലെ പ്ലോട്ടുകൾ ലോഡ് ചെയ്യാനും എഡിറ്റ് ചെയ്യാനും കണക്റ്റ് ചെയ്യുക.",
+      "acresSown": "ഏക്കർ · വിത്തിറക്കി",
+      "usedInFarmTools": "ഫാം ടൂളുകളിൽ ഉപയോഗിച്ചു",
+      "useInFarmTools": "ഫാം ടൂളുകളിൽ ഉപയോഗിക്കുക",
+      "noPlotsSavedToYourAccountYet": "നിങ്ങളുടെ അൗണ്ടിൽ പ്ലോട്ടുകളൊന്നും ഇതുവരെ സേവ് ചെയ്തിട്ടില്ല",
+      "refreshPlots": "പ്ലോട്ടുകൾ റിഫ്രഷ് ചെയ്യുക",
+      "farmDetailsSavedOnThisDevice": "ഈ ഉപകരണത്തിൽ ഫാം വിവരങ്ങൾ സേവ് ചെയ്തിട്ടുണ്ട്",
+      "useTheseDetailsForANewPlot": "പുതിയ പ്ലോട്ടിനായി ഈ വിവരങ്ങൾ ഉപയോഗിക്കുക",
+      "satelliteMonitoringIsUnavailable": "സാറ്റലൈറ്റ് നിരീക്ഷണം ലഭ്യമല്ല",
+      "plotDetailsComeFromYouYouCanCheck": "പ്ലോട്ട് വിവരങ്ങൾ നൽകുന്നത് നിങ്ങളാണ്. പ്രത്യേക വിലയിരുത്തലിനായി നിങ്ങൾക്ക് ഒരു വിളയുടെ ഫോട്ടോ പരിശോധിക്കാം.",
+      "noSavedUpdatesYet": "സേവ് ചെയ്ത അപ്‌ഡേറ്റുകൾ ഒന്നും ലഭ്യമല്ല",
+      "yourLocalPicture": "നിങ്ങളുടെ പ്രാദേശിക ചിത്രം",
+      "saved": "സേവ് ചെയ്തു",
+      "extremeWeatherAlert": "അതീവ കാലാവസ്ഥാ മുന്നറിയിപ്പ്",
+      "tapToReviewWeatherAlertsAndPrecautions": "കാലാവസ്ഥാ മുന്നറിയിപ്പുകളും മുൻകരുതലുകളും പരിശോധിക്കാൻ ടാപ്പ് ചെയ്യുക",
+      "weatherDataLicense": "കാലാവസ്ഥാ ഡാറ്റ ലൈസൻസ്",
+      "currentWeatherIsUnavailableRightNow": "നിലവിലെ കാലാവസ്ഥ ഇപ്പോൾ ലഭ്യമല്ല.",
+      "dailyWeatherOutlook": "പ്രതിദിന കാലാവസ്ഥാ പ്രവചനം",
+      "dailyWeatherOutlookIsUnavailableRightNow": "പ്രതിദിന കാലാവസ്ഥാ പ്രവചനം ഇപ്പോൾ ലഭ്യമല്ല.",
+      "officialWeatherWarningsAreUnavailable": "ഔദ്യോഗിക കാലാവസ്ഥാ മുന്നറിയിപ്പുകൾ ലഭ്യമല്ല.",
+      "noMandiRecordsWereReturnedForThisSearch": "ഈ തിരയലിൽ ചന്ത വിവരങ്ങൾ ഒന്നും ലഭ്യമല്ല.",
+      "mandiPriceDataIsUnavailableRightNow": "ചന്തയിലെ വില വിവരങ്ങൾ ഇപ്പോൾ ലഭ്യമല്ല.",
+      "connectToLoadLocalWeatherAndMarketInformation": "പ്രാദേശിക കാലാവസ്ഥയും മാർക്കറ്റ് വിവരങ്ങളും ലോഡ് ചെയ്യാൻ കണക്റ്റ് ചെയ്യുക.",
+      "addALocationToSeeWeatherAndMandi": "കാലാവസ്ഥയും ചന്ത വിവരങ്ങളും കാണാൻ ഒരു സ്ഥാനം ചേർക്കുക.",
+      "loadingLocalUpdates": "പ്രാദേശിക വിവരങ്ങൾ ലോഡ് ചെയ്യുന്നു…",
+      "liveAdviceAndVoiceNeedAConnectionSaved": "തത്സമയ ഉപദേശങ്ങൾക്കും വോയ്‌സിനും കണക്ഷൻ ആവശ്യമാണ്. ഡൗൺലോഡ് ചെയ്‌ത സേവ് ചെയ്ത വിവരങ്ങൾ ലഭ്യമായി തുടരും.",
+      "addACropAndVillageForLocalGuidance": "പ്രാദേശിക മാർഗ്ഗനിർദ്ദേശത്തിനായി ഒരു വിളയും ഗ്രാമവും ചേർക്കുക.",
+      "continueWithYourFarm": "നിങ്ങളുടെ കൃഷിയിടവുമായി തുടരുക",
+      "viewYourFarm": "നിങ്ങളുടെ കൃഷിയിടം കാണുക",
+      "findAFarmTool": "ഒരു ഫാം ടൂൾ കണ്ടെത്തുക",
+      "searchResults": "തിരച്ചിൽ ഫലങ്ങൾ",
+      "onlineSearchIsUnavailableShowingMatchesFromThis": "ഓൺലൈൻ തിരയൽ ലഭ്യമല്ല. ഈ ആപ്പിൽ നിന്നുള്ള ഫലങ്ങൾ കാണിക്കുന്നു.",
+      "noToolsMatchThisSearch": "ഈ തിരയലുമായി പൊരുത്തപ്പെടുന്ന ടൂളുകൾ ഒന്നുമില്ല.",
+      "searchingFarmTools": "ഫാം ടൂളുകൾക്കായി തിരയുന്നു…",
+      "toolsForTheSeason": "ഈ സീസണിലേക്കുള്ള ടൂളുകൾ",
+      "couldNotVerifyYourSignIn": "നിങ്ങളുടെ സൈൻ-ഇൻ പരിശോധിക്കാൻ കഴിഞ്ഞില്ല",
+      "clearSavedSignInOnThisDevice": "ഈ ഉപകരണത്തിലെ സേവ് ചെയ്ത സൈൻ-ഇൻ ഒഴിവാക്കുക",
+      "gettingYourFarmReady": "നിങ്ങളുടെ കൃഷിയിടം തയ്യാറാക്കുന്നു…",
+      "analyzePricesOnThisPage": "ഈ പേജിലെ വിലകൾ വിശകലനം ചെയ്യുക",
+      "useActivePlot": "സജീവമായ പ്ലോട്ട് ഉപയോഗിക്കുക",
+      "useTheAccountUuidFromYourStaffReview": "നിങ്ങളുടെ സ്റ്റാഫ് റിവ്യൂ പ്രക്രിയയിൽ നിന്നുള്ള അൗണ്ട് UUID ഉപയോഗിക്കുക. സെർവർ റിവ്യൂവർ ആക്‌സസ് പരിശോധിച്ച് തീരുമാനം രേഖപ്പെടുത്തുന്നു.",
+      "accountUuid": "അൗണ്ട് UUID",
+      "reviewType": "പരിശോധനാ തരം",
+      "decision": "തീരുമാനം",
+      "reason": "കാരണം",
+      "confirmThisReview": "ഈ പരിശോധന സ്ഥിരീകരിക്കുക",
+      "approve": "അംഗീകരിക്കുക",
+      "denyOrRevokeApprovalFor": "ഇതിനുള്ള അനുമതി നിരസിക്കുക അല്ലെങ്കിൽ പിൻവലിക്കുക",
+      "recordDecision": "തീരുമാനം രേഖപ്പെടുത്തുക",
+      "editDecision": "തീരുമാനം എഡിറ്റ് ചെയ്യുക",
+      "reviewDecision": "തീരുമാനം പരിശോധിക്കുക",
+      "decisionRecorded": "തീരുമാനം രേഖപ്പെടുത്തി",
+      "oneAutomatedCall": "ഒരു ഓട്ടോമേറ്റഡ് കോൾ",
+      "pilotUnavailable": "പൈലറ്റ് ലഭ്യമല്ല",
+      "thisPilotUsesTheNumberEnrolledByYour": "ഈ പൈലറ്റ് നിങ്ങളുടെ ഓപ്പറേറ്റർ രജിസ്റ്റർ ചെയ്ത നമ്പർ ഉപയോഗിക്കുന്നു. പുതിയ അഭ്യർത്ഥന ആ നമ്പറിലേക്ക് ഒരു ഓട്ടോമേറ്റഡ് കോളിന് അനുമതി നൽകുന്നു.",
+      "connectToCheckOrRequestACallback": "കോൾബാക്ക് പരിശോധിക്കാൻ അല്ലെങ്കിൽ അഭ്യർത്ഥിക്കാൻ കണക്റ്റ് ചെയ്യുക",
+      "checkWithYourPilotOperatorBeforeRequestingAnother": "മറ്റൊരു കോളിനായി അഭ്യർത്ഥിക്കുന്നതിന് മുൻപ് നിങ്ങളുടെ പൈലറ്റ് ഓപ്പറേറ്ററുമായി ബന്ധപ്പെടുക.",
+      "consentGiven": "സമ്മതം നൽകിയിരിക്കുന്നു",
+      "iAgreeToReceiveOneCall": "ഒരു കോൾ സ്വീകരിക്കാൻ ഞാൻ സമ്മതിക്കുന്നു",
+      "retrySameCallbackRequest": "അതേ കോൾബാക്ക് അഭ്യർത്ഥന വീണ്ടും ശ്രമിക്കുക",
+      "requestOneCall": "ഒരു കോൾ ആവശ്യപ്പെടുക",
+      "startANewRequest": "പുതിയ അഭ്യർത്ഥന ആരംഭിക്കുക",
+      "reuseCropAndLocationInEveryTask": "എല്ലാ ടാസ്കുകളിലും വിളയും സ്ഥലവും വീണ്ടും ഉപയോഗിക്കുക",
+      "editProfileLocation": "പ്രൊഫൈൽ ലൊക്കേഷൻ എഡിറ്റ് ചെയ്യുക",
+      "fieldSpecificApplicationRatesAreUnavailable": "പാടത്തിന് അനുയോജ്യമായ പ്രയോഗ നിരക്കുകൾ ലഭ്യമല്ല.",
+      "weatherOutlook": "കാലാവസ്ഥാ പ്രവചനം",
+      "sowing": "വിത്തുവിതയ്ക്കൽ ·",
+      "harvest": "വിളവെടുപ്പ് ·",
+      "followYourCropSSeason": "നിങ്ങളുടെ വിളയുടെ സീസൺ പിന്തുടരുക",
+      "chooseACrop": "ഒരു വിള തിരഞ്ഞെടുക്കുക",
+      "yourSeasonalGuide": "നിങ്ങളുടെ സീസണൽ ഗൈഡ്",
+      "seeAvailableSowingAndHarvestPeriodsAlongsideWeather": "നിങ്ങളുടെ സ്ഥലത്തെ കാലാവസ്ഥാ വിവരങ്ങൾക്കൊപ്പം ലഭ്യമായ വിത്തുവിതയ്ക്കലും വിളവെടുപ്പ് കാലയളവും കാണുക.",
+      "changeCrop": "വിള മാറ്റുക",
+      "returnToCropOptions": "വിള ഓപ്ഷനുകളിലേക്ക് മടങ്ങുക",
+      "planForYourPlace": "നിങ്ങളുടെ സ്ഥലത്തിനായി ആസൂത്രണം ചെയ്യുക",
+      "yourCity": "നിങ്ങളുടെ നഗരം",
+      "yourState": "നിങ്ങളുടെ സംസ്ഥാനം",
+      "noCropOptionsAvailable": "വിള ഓപ്ഷനുകൾ ലഭ്യമല്ല",
+      "fromChoiceToCalendar": "തിരഞ്ഞെടുപ്പിൽ നിന്ന് കലണ്ടറിലേക്ക്",
+      "tryTheCalendarForACropYouAlready": "നിങ്ങൾ ഇതിനകം കൃഷി ചെയ്യുന്ന ഒരു വിളയുടെ കലണ്ടർ പരീക്ഷിക്കുക.",
+      "chooseACropFromYourResultsToSee": "വിത്തുവിതയ്ക്കൽ, വിളവെടുപ്പ് കലണ്ടർ കാണുന്നതിന് നിങ്ങളുടെ ഫലങ്ങളിൽ നിന്ന് ഒരു വിള തിരഞ്ഞെടുക്കുക.",
+      "cropName": "വിളയുടെ പേര്",
+      "acres": "ഏക്കർ",
+      "weatherBasedGuidanceCheckSoilMoistureInThe": "കാലാവസ്ഥയെ അടിസ്ഥാനമാക്കിയുള്ള മാർഗ്ഗനിർദ്ദേശം. വയലിലെ മണ്ണിന്റെ ഈർപ്പം പരിശോധിക്കുക.",
+      "irrigationGuidance": "ജലസേചന മാർഗ്ഗനിർദ്ദേശം",
+      "forExampleJowar": "ഉദാഹരണത്തിന്, ജോവർ (ചോളം)",
+      "soilDetailsOptional": "മണ്ണിന്റെ വിവരങ്ങൾ · ഓപ്ഷണൽ",
+      "copyTheseValuesFromYourSoilHealthCard": "നിങ്ങളുടെ മണ്ണ് ആരോഗ്യ കാർഡിൽ (Soil Health Card) നിന്ന് ഈ മൂല്യങ്ങൾ പകർത്തുക.",
+      "soilhealthDacGovIn": "soilhealth.dac.gov.in",
+      "planWhatHappensNext": "അടുത്തതായി എന്ത് ചെയ്യണമെന്ന് ആസൂത്രണം ചെയ്യുക",
+      "forExampleWheat": "ഉദാഹരണത്തിന്, ഗോതമ്പ്",
+      "chooseYourRegion": "നിങ്ങളുടെ പ്രദേശം തിരഞ്ഞെടുക്കുക",
+      "guidanceUsesYourCropDetailsAndAvailableWeather": "നിങ്ങളുടെ വിള വിവരങ്ങളും ലഭ്യമായ കാലാവസ്ഥ വിവരങ്ങളും ഉപയോഗിച്ചാണ് മാർഗ്ഗനിർദ്ദേശം നൽകുന്നത്.",
+      "postATransportJob": "ഒരു ട്രാൻസ്പോർട്ട് ജോലി പോസ്റ്റ് ചെയ്യുക",
+      "yourAccountNeedsStaffApprovalBeforeYouCan": "പിക്കപ്പുകൾ കാണുന്നതിനോ സ്വീകരിക്കുന്നതിനോ മുമ്പ് നിങ്ങളുടെ അക്കൗണ്ടിന് ജീവനക്കാരുടെ അനുമതി ആവശ്യമാണ്.",
+      "checkApproval": "അനുമതി പരിശോധിക്കുക",
+      "findYourNextPickup": "നിങ്ങളുടെ അടുത്ത പിക്കപ്പ് കണ്ടെത്തുക",
+      "acceptedPickups": "സ്വീകരിച്ച പിക്കപ്പുകൾ",
+      "chooseArea": "പ്രദേശം തിരഞ്ഞെടുക്കുക",
+      "kilograms": "കിലോഗ്രാം",
+      "cityOrVillage": "നഗരം അല്ലെങ്കിൽ ഗ്രാമം",
+      "refreshJobs": "ജോലികൾ പുതുക്കുക",
+      "keepTrackOfTheJobsYouTake": "നിങ്ങൾ ഏറ്റെടുക്കുന്ന ജോലികളുടെ വിവരങ്ങൾ സൂക്ഷിക്കുക",
+      "yourFarmPaperworkTogether": "നിങ്ങളുടെ കൃഷി സംബന്ധമായ രേഖകൾ ഒരുമിച്ച്",
+      "keepADocumentHereThenOpenOrTranslate": "ഇവിടെ ഒരു രേഖ സൂക്ഷിക്കുക, തുടർന്ന് ആവശ്യാനുസരണം അത് തുറക്കുകയോ വിവർത്തനം ചെയ്യുകയോ ചെയ്യുക.",
+      "addADocument": "ഒരു രേഖ ചേർക്കുക",
+      "refreshDocuments": "രേഖകൾ പുതുക്കുക",
+      "openOriginal": "ഒറിജിനൽ തുറക്കുക",
+      "noDocumentsYet": "ഇതുവരെ രേഖകളൊന്നുമില്ല",
+      "chooseAFileFromYourDevice": "നിങ്ങളുടെ ഉപകരണത്തിൽ നിന്ന് ഒരു ഫയൽ തിരഞ്ഞെടുക്കുക.",
+      "translateFromADocument": "ഒരു രേഖയിൽ നിന്ന് വിവർത്തനം ചെയ്യുക",
+      "openASavedFileAndChooseTranslateYou": "സേവ് ചെയ്ത ഒരു ഫയൽ തുറന്ന് 'വിവർത്തനം ചെയ്യുക' (Translate) തിരഞ്ഞെടുക്കുക. ഇത് വീണ്ടും അപ്‌ലോഡ് ചെയ്യേണ്ടതില്ല.",
+      "chooseAFileToUpload": "അപ്‌ലോഡ് ചെയ്യാൻ ഒരു ഫയൽ തിരഞ്ഞെടുക്കുക",
+      "documentSaved": "രേഖ സേവ് ചെയ്തു.",
+      "translateAPdfFromThisDevice": "ഈ ഉപകരണത്തിൽ നിന്നുള്ള ഒരു PDF വിവർത്തനം ചെയ്യുക",
+      "oneDocumentAnotherLanguage": "ഒരു രേഖ, മറ്റൊരു ഭാഷ",
+      "document": "രേഖ",
+      "chooseAPdfFromThisDevice": "ഈ ഉപകരണത്തിൽ നിന്ന് ഒരു PDF തിരഞ്ഞെടുക്കുക",
+      "translateInto": "ഇതിലേക്ക് വിവർത്തനം ചെയ്യുക",
+      "selectLanguage": "ഭാഷ തിരഞ്ഞെടുക്കുക",
+      "keepTheOriginal": "ഒറിജിനൽ സൂക്ഷിക്കുക",
+      "yourOriginalStaysAvailableBesideItsTranslation": "നിങ്ങളുടെ ഒറിജിനൽ രേഖ അതിന്റെ വിവർത്തനത്തിനൊപ്പം ലഭ്യമായിരിക്കും.",
+      "openOriginalPdf": "ഒറിജിനൽ PDF തുറക്കുക",
+      "checkImportantNamesDatesAndFiguresAgainstThe": "പ്രധാനപ്പെട്ട പേരുകൾ, തീയതികൾ, കണക്കുകൾ എന്നിവ ഒറിജിനൽ രേഖയുമായി ഒത്തുനോക്കി പരിശോധിക്കുക.",
+      "noOptionsAvailable": "ഓപ്ഷനുകൾ ലഭ്യമല്ല.",
+      "couldNotLoadThisInformation": "ഈ വിവരങ്ങൾ ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല",
+      "guidance": "മാർഗ്ഗനിർദ്ദേശം"
+    }
   }
 }
