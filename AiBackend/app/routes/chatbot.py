@@ -23,7 +23,10 @@ def _parse_context(raw):
         **{
             key: value.strip()[:limit]
             for key, limit in (
-                ("crop", 120), ("state", 80), ("district", 100), ("observation", 180)
+                ("crop", 120),
+                ("state", 80),
+                ("district", 100),
+                ("observation", 180),
             )
             if isinstance(value := raw.get(key), str) and value.strip()
         },

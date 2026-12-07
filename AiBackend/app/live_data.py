@@ -251,7 +251,9 @@ def live_facts(question, profile, plot=None, context=None, history=None):
     wants_soil = bool(_SOIL_QUESTION.search(text))
     if not history and not (wants_market or wants_weather or wants_soil):
         wants_market, wants_weather, wants_soil = (
-            topic == "market", topic == "weather", topic == "soil"
+            topic == "market",
+            topic == "weather",
+            topic == "soil",
         )
     elif history and _SHORT_TIME_FOLLOW_UP.fullmatch(text.strip()):
         for previous_question, _ in reversed(history):
@@ -292,7 +294,8 @@ def live_facts(question, profile, plot=None, context=None, history=None):
                     commodity = plot_crop
             try:
                 rows = fetch_mandi_page(
-                    commodity=commodity, state=state,
+                    commodity=commodity,
+                    state=state,
                     district=context.get("district") if topic == "market" else None,
                     limit=8,
                 )["records"]
@@ -304,9 +307,7 @@ def live_facts(question, profile, plot=None, context=None, history=None):
             except MarketError as error:
                 log_failure("agmarknet", error)
         if records:
-            chunks.append(
-                f"Dated mandi observations for {state}: {records[:8]}"
-            )
+            chunks.append(f"Dated mandi observations for {state}: {records[:8]}")
             sources.extend(
                 {"source": "AGMARKNET via data.gov.in", "asOf": day}
                 for day in sorted({r["asOf"] for r in records})

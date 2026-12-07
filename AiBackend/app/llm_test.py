@@ -80,13 +80,17 @@ def test_mirror_uses_current_question_and_does_not_translate_shared_terms(monkey
 
     def gemini(question, language_instruction):
         assert question == "Seed storage कैसे करें?"
-        assert "natural mix of languages used in the current question" in language_instruction
+        assert (
+            "natural mix of languages used in the current question"
+            in language_instruction
+        )
         assert "entirely in English, reply entirely in English" in language_instruction
         assert "native script" in language_instruction
         assert "unclear, use English" in language_instruction
         return "Seeds सूखी जगह रखें।", "gemini"
 
     monkeypatch.setattr(llm, "ask_gemini", gemini)
-    assert llm.route_models(
-        "Seed storage कैसे करें?", "English", mirror_language=True
-    )[1] == "gemini"
+    assert (
+        llm.route_models("Seed storage कैसे करें?", "English", mirror_language=True)[1]
+        == "gemini"
+    )

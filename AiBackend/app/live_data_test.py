@@ -117,7 +117,9 @@ def test_seed_rate_does_not_require_government_prices(monkeypatch):
 
     monkeypatch.setattr("app.live_data.fetch_mandi_page", reject)
     assert live_facts("What seed rates should I use?", {"state": "West Bengal"}) == (
-        "", [], []
+        "",
+        [],
+        [],
     )
 
 
@@ -134,12 +136,17 @@ def test_romanized_weather_and_short_follow_up_use_daily_data(monkeypatch):
     for question, history in (
         ("Kal barish hogi?", []),
         ("What about tomorrow?", [("Will it rain?", "Forecast covers today.")]),
-        ("Next week?", [
-            ("Will it rain?", "Forecast covers today."),
-            ("What about tomorrow?", "Forecast for tomorrow is clear."),
-        ]),
+        (
+            "Next week?",
+            [
+                ("Will it rain?", "Forecast covers today."),
+                ("What about tomorrow?", "Forecast for tomorrow is clear."),
+            ],
+        ),
     ):
-        _, sources, unavailable = live_facts(question, profile, plot=plot, history=history)
+        _, sources, unavailable = live_facts(
+            question, profile, plot=plot, history=history
+        )
         assert sources == [{"source": "Open-Meteo", "asOf": "2026-12-01"}]
         assert not unavailable
     assert calls == [(26, 81)] * 3
@@ -166,7 +173,9 @@ def test_missing_forecast_does_not_use_a_current_observation(monkeypatch):
 
     monkeypatch.setattr("app.live_data.fetch_current_weather", reject)
     assert live_facts("Kal barish hogi?", {"lat": 22, "lon": 88}) == (
-        "", [], ["weather"]
+        "",
+        [],
+        ["weather"],
     )
 
 

@@ -34,16 +34,22 @@ def language_name(raw):
 
 def narration_language(answer, fallback, *, mirror=False):
     fallback_name = language_name(fallback)
-    fallback_code = next(code for code, name in LANGUAGES.items() if name == fallback_name)
+    fallback_code = next(
+        code for code, name in LANGUAGES.items() if name == fallback_name
+    )
     if not mirror:
         return fallback_code
-    counts = {code: len(script.findall(answer)) for code, script in _VOICE_SCRIPTS.items()}
+    counts = {
+        code: len(script.findall(answer)) for code, script in _VOICE_SCRIPTS.items()
+    }
     strongest = max(counts.values())
     if not strongest:
         return "en"
     preferred_script = "hi" if fallback_code == "mr" else fallback_code
-    code = preferred_script if counts.get(preferred_script) == strongest else max(
-        counts, key=counts.get
+    code = (
+        preferred_script
+        if counts.get(preferred_script) == strongest
+        else max(counts, key=counts.get)
     )
     if code == "hi":
         words = {word.strip(".,!?।॥:;()") for word in answer.split()}
