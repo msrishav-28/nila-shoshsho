@@ -467,8 +467,14 @@ test("signed users complete account, carrier approval and private document journ
   );
   const plotWeatherMock = mock.method(globalThis, "fetch", (url, options) => {
     if (url instanceof URL && url.hostname === "api.open-meteo.com") {
-      assert.equal(Number(url.searchParams.get("latitude")), plot.data.plot.lat);
-      assert.equal(Number(url.searchParams.get("longitude")), plot.data.plot.lon);
+      assert.equal(
+        Number(url.searchParams.get("latitude")),
+        plot.data.plot.lat,
+      );
+      assert.equal(
+        Number(url.searchParams.get("longitude")),
+        plot.data.plot.lon,
+      );
       return Promise.resolve(
         Response.json({
           current: { time: weatherTime, temperature_2m: 28, wind_speed_10m: 6 },

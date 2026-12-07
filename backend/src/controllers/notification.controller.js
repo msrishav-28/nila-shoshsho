@@ -146,7 +146,8 @@ export const ingestWeatherAlert = async (req, res) => {
     ) {
       return res.status(400).json({
         success: false,
-        message: "Add your location in profile or farm setup to receive weather alerts",
+        message:
+          "Add your location in profile or farm setup to receive weather alerts",
       });
     }
 
